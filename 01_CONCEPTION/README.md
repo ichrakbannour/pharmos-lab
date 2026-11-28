@@ -15,6 +15,10 @@
 - [Matrice D1–D86 v1.2.1 — copie source archivée](../07_SOURCES_ORIGINALES/EXPORT_SOURCES_AUDIT_PHARMOS_20261127/1_MATRICE_D1_D86/MATRICE_DECISIONS_D1_D86_v1.2.1.md) — retrouvée dans l'export original ; historique, non substitutive à la matrice PO courante v1.3.5.
 - Les autres pièces citées dans l'en-tête de la conception v1.2.1 — journal des modifications, rapport de validation croisée, rapport d'audit de cohérence, matrice de déploiement SaaS/On-Premises et registre des points ouverts — n'ont pas été retrouvées dans l'arborescence actuelle de ce dépôt. Leur absence ici ne prouve pas qu'elles n'existent pas dans une autre source.
 
+## Pièces complémentaires v1.2.1 retrouvées dans l'archive
+
+Les cinq livrables complémentaires cités dans l'en-tête du dossier v1.2.1 ont été retrouvés dans l'archive source du 27/11/2026 et leurs empreintes SHA-256 ont été vérifiées. Ils ne sont pas encore copiés individuellement dans ce dossier GitHub. Voir le [manifeste de récupération](MANIFESTE_RECUPERATION_LIVRABLES_V1_2_1_20261128.md). Leur publication devra conserver exactement les octets d'origine ; leur présence ne vaudra pas validation de la conception.
+
 ## Règle de lecture
 
 La v1.2.1 est la version consolidée la plus récente retrouvée dans les sources actuellement accessibles, mais elle précède les décisions stock P81–P91 de novembre. Elle est archivée ici comme source de référence historique, **pas déclarée automatiquement comme dossier actif**.
