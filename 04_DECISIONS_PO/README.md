@@ -2,6 +2,12 @@
 
 Ce dossier centralise les décisions métier confirmées, les arbitrages en attente et les sources qui établissent leur portée. Les documents de proposition ne valent pas décision ; une décision métier ne vaut pas autorisation de réalisation.
 
+## Décision PO de réconciliation documentaire — 28/11/2026
+
+- **[Décision PO — Réconciliation P84/P86/P87/P88/P92](DECISION_PO_RECONCILIATION_P84_P86_P87_P88_P92_20261128.md)** — référence de décision la plus récente pour les collisions d'identifiants, A2, les portes R3b/R4b/R4e, le gel R4a, la séparation R3b/R7a, la confirmation serveur PERTE et les seuils provisoires TMPDIR.
+- Cette décision préserve les documents historiques ; elle ne vaut pas GO PR-0, GO réalisation R3b, autorisation de tests/builds/migration 0022, intervention DEMO/services, nettoyage supplémentaire ni réparation EXT4.
+- **État au 28/11/2026 : PR-0 NON VALIDÉ ; phase 2 SUSPENDUE ; migration 0022 NON CRÉÉE.** Les réserves et points non vérifiés sont listés dans la décision elle-même.
+
 ## Sources actuellement présentes dans le dossier canonique
 
 - **[Clarification PO TVA du 27/11/2026](CLARIFICATION_PO_TVA_20261127.md)** — champ TVA présent dès l'origine ; 7 % prérempli ; taux modifiable par produit par l'ADMIN-PHARMACIEN titulaire, y compris 0 % ; historisation et taux figé sur chaque vente. Clarification sans création de D87 ; R44 réglementaire reste à confirmer.
