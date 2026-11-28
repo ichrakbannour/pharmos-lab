@@ -140,7 +140,7 @@ Le PO approuve ici la réconciliation **documentaire** et la clarification du p�
 
 La vérification des sources primaires confirme deux valeurs distinctes :
 - **P86 §8.2 / PRQ-2** fixe le plafond documentaire de référence à **300 000 Ko** pour le TMPDIR dédié.
-- **P88 §3 et §6** rapporte un TMPDIR dédié avec un plafond opérationnel de **150 000 Ko** et un arrêt du watchdog si son occupation dépasse 150 000 Ko. P87 §5.2 rappelle que les seuils de P84 sont des planchers de capacité pouvant être renforcés, et P88 applique ici une limite plus stricte.
+- **P88 §3 et P90-4 (dans le rapport P88)** rapportent un TMPDIR dédié avec un plafond opérationnel de **150 000 Ko** et un arrêt du watchdog si son occupation dépasse 150 000 Ko. P87 §5.2 rappelle que les seuils de P84 sont des planchers de capacité pouvant être renforcés, et P88 applique ici une limite plus stricte.
 
 En conséquence :
 - P86 reste inchangé à 300 000 Ko comme plafond de référence du plan ;
@@ -180,7 +180,7 @@ Le complément R0 du 28/11 est antérieur à A2 et à certains relevés ultérie
 | CD-12 — collisions PRQ | Tranché au §11 |
 | CD-13 — P88/P93 historiques | Renvoi futur imposé au §11 ; originaux préservés |
 | CD-14 — actualisation R0/A2 | Traçabilité au §2 et §11 ; les relevés historiques restent datés |
-| CD-15 — seuil TMPDIR 150k/300k | Mesure conservatrice provisoire au §10 ; vérification source P88 encore requise |
+| CD-15 — seuil TMPDIR 150k/300k | Sources P86/P88 recoupées au §10 ; 150 000 Ko retenus comme plafond opérationnel conservateur ; conformité du TMPDIR réel toujours NON VALIDÉE |
 
 **Toujours bloquants ou non vérifiés :**
 - PR-0 : NON VALIDÉ ; ligne de base R0d non obtenue.
