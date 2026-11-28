@@ -1,4 +1,4 @@
-- **[Audit documentaire global v0.39](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.39.md)** — 28/11/2026 ; contrôle post-décision PO des seuils TMPDIR ; renvois P88/P90 corrigés ; conformité réelle du TMPDIR toujours non validée.\n\n## Précontrôle technique STOCK
+- **[Audit documentaire global v0.40](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.40.md)** — 28/11/2026 ; correction du saut de ligne littéral dans l'index de conception ; lacunes architecture/prompts maintenues explicitement ouvertes.\n\n- **[Audit documentaire global v0.39](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.39.md)** — 28/11/2026 ; contrôle post-décision PO des seuils TMPDIR ; renvois P88/P90 corrigés ; conformité réelle du TMPDIR toujours non validée.\n\n## Précontrôle technique STOCK
 
 - **[Complément R0 — restauration Git vérifiée (28/11/2026)](R0_COMPLEMENT_RESTAURATION_GIT_20261128.md)** — bundle complet restauré (341 commits) ; runtime Node 24.11.1 local validé, seuils et journaux préparés ; TMPDIR sur overlayfs non validé pour persistance, dépendances npm et contrôle DEMO non disponibles ; PR-0 reste bloquée.
 
