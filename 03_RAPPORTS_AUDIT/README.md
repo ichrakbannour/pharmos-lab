@@ -1,3 +1,5 @@
+- **[Audit documentaire global v0.47](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.47.md)** — 28/11/2026 ; correction du constat v0.46 : les cinq livrables v1.2.1 ont été retrouvés dans l'archive source et leurs empreintes SHA-256 vérifiées ; publication individuelle dans GitHub restante.
+
 - **[Audit documentaire global v0.46](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.46.md)** — 28/11/2026 ; contrôle exhaustif des cinq livrables v1.2.1 absents de l'arborescence, vérification D2/D3/D15/ARB-01 et mise à jour du dossier Architecture.
 
 - **[Audit documentaire global v0.45](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.45.md)** — 28/11/2026 ; état réel des dossiers Prompts Genspark et Architecture, contrôle des 42 sources originales et correction de la navigation documentaire.
