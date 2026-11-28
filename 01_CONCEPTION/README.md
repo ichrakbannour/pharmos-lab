@@ -8,6 +8,7 @@
 - [Addendum de réconciliation v1.2.1 / matrice PO v1.3.3](ADDENDUM_CONCEPTION_v1.2.1_MATRICE_PO_v1.3.3_20261127.md) — 27/11/2026 ; D40 actualisée (2 jours comptables, sans avance), compteurs courants et statut D37/D44 clarifiés sans réécriture de l'historique.
 - **[Addendum de réconciliation PO v1.3.5](ADDENDUM_CONCEPTION_v1.2.1_MATRICE_PO_v1.3.5_20261127.md)** — 27/11/2026 ; matrice PO courante, correction de compteur sans changement de statut, cohérence des références INC-06 et EXT06.
 - **[Addendum INC-06 / option B](ADDENDUM_CONCEPTION_v1.2.1_INC-06_OPTION_B_20261127.md)** — 27/11/2026 ; D6/D37/D44 arbitrées ; modèle complet, périmètre v1 limité au remboursement par l'assuré et aux conventions privées ; CNAM/mutuelles exclues de la v1 ; R23–R33 restent à instruire.
+- **[Addendum sécurité et réconciliation option B](ADDENDUM_CONCEPTION_V1_2_1_RECONCILIATION_SECURITE_ET_OPTION_B_20261128.md)** — 28/11/2026 ; corrige la lecture obsolète INC-06 du §9.3 et formalise les contrats de sécurité, les preuves attendues et les limites On-Premises sans réécriture du dossier v1.2.1.
 
 ## Pièces associées à la conception v1.2.1 — état de disponibilité
 
