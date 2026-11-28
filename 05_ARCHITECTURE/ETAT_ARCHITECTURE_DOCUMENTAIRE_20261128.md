@@ -84,6 +84,28 @@ Ces éléments sont des exigences et propositions consignées dans le dossier de
 4. L'architecture technique cible (§13.2) et l'organisation du code (§13.4) restent marquées [TECH] ; elles ne doivent pas être interprétées comme l'architecture effectivement déployée.
 5. Le statut D15 et le choix du moteur restent ouverts ; aucun arbitrage ne doit être inféré de la représentation graphique ou des exemples de la conception.
 
+## 5 bis. Pièces v1.2.1 citées mais absentes du dépôt
+
+Le contrôle récursif de l'arborescence complète de la branche `main` (147 chemins, arbre GitHub non tronqué au moment du contrôle) confirme que les cinq fichiers suivants, explicitement cités dans l'en-tête de `CONCEPTION_PHARMOS_v1.2.1.md`, sont absents de l'ensemble du dépôt :
+
+| Fichier cité par la conception | Fonction annoncée | État |
+|---|---|---|
+| `JOURNAL_MODIFICATIONS_v1.2.1.md` | Détail ligne à ligne des modifications v1.2.1 | ABSENT |
+| `RAPPORT_VALIDATION_CROISEE_v1.2.1.md` | Contrôles de validation croisée | ABSENT |
+| `RAPPORT_AUDIT_COHERENCE_v1.2.1.md` | Contradictions INC-01 à INC-41, doublons et risques | ABSENT |
+| `MATRICE_DEPLOIEMENT_SAAS_ONPREMISE_v1.2.1.md` | Adaptations et tests DEP / LOC / LIC / BKP / UPD | ABSENT |
+| `REGISTRE_POINTS_OUVERTS_PHARMOS_v1.2.1.md` | Points réglementaires, documentaires, arbitrages et techniques | ABSENT |
+
+L'absence est établie dans le dépôt documentaire contrôlé ; elle ne prouve pas que ces fichiers n'existent dans aucune autre source ou sauvegarde. Aucun contenu n'a été reconstitué à partir de leur seul titre.
+
+La matrice PO v1.3.5 confirme par ailleurs :
+- D2 : **À RÉEXAMINER** ; le mode local est obligatoire, le choix technique d'hébergement et le moteur ne sont pas clos par cette ligne.
+- D15 : **À RÉEXAMINER (précision)** ; `sites` désigne dépôts/annexes d'une même officine, et non des pharmacies distinctes.
+- D3 : **ARBITRÉE** ; séparation physique d'une base par pharmacie.
+- ARB-01 : **OUVERT** ; le moteur ne peut être choisi sur la seule base de la conception.
+
+La récupération de ces pièces doit se faire depuis une source authentifiée (archive, historique ou export original) avec contrôle d'intégrité et provenance. En l'absence de source, l'écart doit rester déclaré ouvert.
+
 ## 6. Conditions avant toute promotion en architecture active
 
 - retrouver ou reconstruire, à partir de sources authentifiées, la matrice de déploiement et les pièces de validation manquantes ;
