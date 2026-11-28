@@ -11,4 +11,4 @@ Ce dossier centralise :
 
 ## État documentaire disponible
 
-- **[État documentaire de l'architecture cible — 28/11/2026](ETAT_ARCHITECTURE_DOCUMENTAIRE_20261128.md)** — synthèse sourcée des décisions et points ouverts ; D3 arbitrée, D2/D15 à réexaminer, ARB-01 ouvert ; cinq livrables complémentaires cités par la conception v1.2.1 absents de l'arborescence contrôlée ; document non validé comme architecture technique de réalisation.
+- **[État documentaire de l'architecture cible — 28/11/2026](ETAT_ARCHITECTURE_DOCUMENTAIRE_20261128.md)** — synthèse sourcée ; D3 arbitrée, D2/D15 à réexaminer, ARB-01 ouvert ; les cinq livrables v1.2.1 absents de GitHub ont été retrouvés et authentifiés dans l'archive source, publication individuelle restant à faire ; document non validé comme architecture technique de réalisation.
