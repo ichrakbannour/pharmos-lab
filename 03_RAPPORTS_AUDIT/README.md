@@ -1,3 +1,5 @@
+- **[Audit documentaire global v0.45](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.45.md)** — 28/11/2026 ; état réel des dossiers Prompts Genspark et Architecture, contrôle des 42 sources originales et correction de la navigation documentaire.
+
 - **[Audit documentaire global v0.42](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.42.md)** — 28/11/2026 ; état documentaire architecture SaaS/On-Premises ; D3 arbitrée, ARB-01 ouvert, architecture technique non validée.
 
 - **[Audit documentaire global v0.41](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.41.md)** — 28/11/2026 ; inventaire des pièces citées par la conception v1.2.1 ; matrice historique retrouvée dans l'export, cinq pièces non retrouvées dans le dépôt.
