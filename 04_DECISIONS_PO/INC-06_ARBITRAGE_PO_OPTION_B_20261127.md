@@ -27,7 +27,7 @@
 - **D45 à D58 restent PROPOSÉES.** Le choix de l'option B ne vaut pas validation globale de toutes les règles détaillées d'EXT04.
 - **INC-06 est clos au niveau de l'arbitrage de périmètre.** Les vérifications réglementaires, conventionnelles et les exigences restant ouvertes ne sont pas clôturées par cette décision.
 
-La matrice courante est publiée séparément sous MATRICE_DECISIONS_D1_D86_v1.3.4.md. La version source v1.3.3 et le miroir d'archive restent inchangés.
+La matrice courante est publiée séparément sous MATRICE_DECISIONS_D1_D86_v1.3.5.md. La v1.3.5 du 27/11/2026 remplace la v1.3.4 sans modifier les versions historiques. La version source v1.3.3 et le miroir d'archive restent inchangés.
 
 ## 4. Limite d'autorisation
 
