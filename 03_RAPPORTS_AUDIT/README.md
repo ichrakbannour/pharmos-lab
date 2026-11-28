@@ -14,6 +14,8 @@
 
 Rapports d'audit et de suivi PHARM'OS.
 
+- **[Audit documentaire global v0.44](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.44.md)** — 28/11/2026 ; réconciliation sécurité, droits effectifs, isolation, sauvegardes/restaurations, On-Premises et correction de la lecture INC-06 dans la conception v1.2.1.
+
 - **[Audit documentaire global v0.43](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.43.md)** — 28/11/2026 ; réconciliation EXT02–EXT06 / matrice PO v1.3.5 ; corrections des références INC-06 et EXT06 ; réserves CNAM/R23–R33 et TVA/R44 maintenues.
 
 - **[Audit documentaire global v0.38](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.38.md)** — 27/11/2026 ; matrice de traçabilité P92 RES-1/RES-2 publiée ; aucun test ni travail technique exécuté.
