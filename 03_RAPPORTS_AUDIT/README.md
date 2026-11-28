@@ -1,3 +1,5 @@
+- **[Audit documentaire global v0.41](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.41.md)** — 28/11/2026 ; inventaire des pièces citées par la conception v1.2.1 ; matrice historique retrouvée dans l'export, cinq pièces non retrouvées dans le dépôt.
+
 - **[Audit documentaire global v0.40](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.40.md)** — 28/11/2026 ; correction du saut de ligne littéral dans l'index de conception ; lacunes architecture/prompts maintenues explicitement ouvertes.
 
 - **[Audit documentaire global v0.39](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.39.md)** — 28/11/2026 ; contrôle post-décision PO des seuils TMPDIR ; renvois P88/P90 corrigés ; conformité réelle du TMPDIR toujours non validée.
