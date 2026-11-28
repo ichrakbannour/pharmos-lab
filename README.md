@@ -5,7 +5,7 @@ Dépôt documentaire de référence du projet PHARM'OS.
 ## Navigation
 - [Conception](01_CONCEPTION/README.md)
 - [Extensions](02_EXTENSIONS/README.md)
-- [Rapports d'audit](03_RAPPORTS_AUDIT/README.md) — dernier rapport : [audit global v0.46](03_RAPPORTS_AUDIT/AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.46.md) ; [précontrôle technique STOCK R0](03_RAPPORTS_AUDIT/PRECONTROLE_TECHNIQUE_STOCK_R0_AUTORISATION_20261127.md) — PR-0 bloquée, aucun code modifié
+- [Rapports d'audit](03_RAPPORTS_AUDIT/README.md) — dernier rapport : [audit global v0.47](03_RAPPORTS_AUDIT/AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.47.md) ; [précontrôle technique STOCK R0](03_RAPPORTS_AUDIT/PRECONTROLE_TECHNIQUE_STOCK_R0_AUTORISATION_20261127.md) — PR-0 bloquée, aucun code modifié
 - [Décisions PO](04_DECISIONS_PO/README.md) — matrice courante : [D1–D86 v1.3.5](04_DECISIONS_PO/MATRICE_DECISIONS_D1_D86_v1.3.5.md) ; [décision PO de réconciliation P84/P86/P87/P88/P92 du 28/11/2026](04_DECISIONS_PO/DECISION_PO_RECONCILIATION_P84_P86_P87_P88_P92_20261128.md) ; pièces techniques P92 : [addendum](04_DECISIONS_PO/P92_ADDENDUM_RECONCILIATION_TECHNIQUE_STOCK.md), [plan révisé v2](04_DECISIONS_PO/P92_PLAN_UNIQUE_REALISATION_STOCK_REVISION_v2.md), [matrice RES-1/RES-2](04_DECISIONS_PO/P92_MATRICE_TRACABILITE_RES1_RES2_STOCK.md)
 - [Architecture](05_ARCHITECTURE/README.md)
 - [Prompts Genspark](06_PROMPTS_GENSPARK/README.md)
