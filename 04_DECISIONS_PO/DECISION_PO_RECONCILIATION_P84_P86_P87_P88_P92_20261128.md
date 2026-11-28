@@ -136,17 +136,20 @@ Le PO approuve ici la réconciliation **documentaire** et la clarification du p�
 
 **R3b ne démarre pas en réalisation** tant que PR-0 n'est pas validé et que les conditions d'autorisation technique applicables ne sont pas explicitement satisfaites. La phase 2 reste SUSPENDUE ; PC-1 n'est pas exécuté ; la migration 0022 reste NON CRÉÉE.
 
-## 10. Seuil TMPDIR — règle conservatrice provisoire
+## 10. Seuil TMPDIR — plafond opérationnel conservateur vérifié
 
-Le rapport de réconciliation signale une divergence entre un plafond de 150 000 Ko relevé dans un fichier de seuils P88 et le plafond de 300 000 Ko de P86-4, sans avoir revérifié la pièce P88 concernée.
+La vérification des sources primaires confirme deux valeurs distinctes :
+- **P86 §8.2 / PRQ-2** fixe le plafond documentaire de référence à **300 000 Ko** pour le TMPDIR dédié.
+- **P88 §3 et §6** rapporte un TMPDIR dédié avec un plafond opérationnel de **150 000 Ko** et un arrêt du watchdog si son occupation dépasse 150 000 Ko. P87 §5.2 rappelle que les seuils de P84 sont des planchers de capacité pouvant être renforcés, et P88 applique ici une limite plus stricte.
 
-En attendant cette vérification :
-- P86 demeure inchangé et conserve sa valeur documentaire de 300 000 Ko ;
-- aucune augmentation de seuil n'est autorisée ;
-- pour tout éventuel précontrôle opérationnel ultérieur, appliquer provisoirement le plafond le plus prudent de **150 000 Ko**, ainsi que les seuils d'arrêt disque/mémoire applicables ;
-- cette règle conservatrice ne vaut ni validation d'un TMPDIR ni franchissement de PR-0.
+En conséquence :
+- P86 reste inchangé à 300 000 Ko comme plafond de référence du plan ;
+- pour tout précontrôle opérationnel ultérieur, le plafond conservateur **150 000 Ko** est retenu comme limite effective, jusqu'à décision PO contraire ;
+- aucune hausse à 300 000 Ko n'est autorisée par le présent addendum ;
+- le seuil de 150 000 Ko ne valide pas à lui seul un TMPDIR : son emplacement, ses permissions, sa persistance, son espace disponible et les autres prérequis PR-0 doivent encore être vérifiés ;
+- cette clarification ne vaut ni validation du TMPDIR actuel ni franchissement de PR-0.
 
-La divergence devra être vérifiée sur la source P88 exacte avant toute décision d'harmonisation définitive.
+La différence entre le plafond de référence P86 et la limite opérationnelle plus stricte constatée dans P88 est donc documentée, et non une contradiction à effacer.
 
 ## 11. Numérotation PRQ, renvois et rapports historiques
 
