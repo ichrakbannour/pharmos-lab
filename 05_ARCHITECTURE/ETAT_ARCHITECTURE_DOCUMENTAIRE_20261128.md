@@ -84,27 +84,23 @@ Ces éléments sont des exigences et propositions consignées dans le dossier de
 4. L'architecture technique cible (§13.2) et l'organisation du code (§13.4) restent marquées [TECH] ; elles ne doivent pas être interprétées comme l'architecture effectivement déployée.
 5. Le statut D15 et le choix du moteur restent ouverts ; aucun arbitrage ne doit être inféré de la représentation graphique ou des exemples de la conception.
 
-## 5 bis. Pièces v1.2.1 citées mais absentes du dépôt
+## 5 bis. Pièces v1.2.1 citées : retrouvées dans l'archive source
 
-Le contrôle récursif de l'arborescence complète de la branche `main` (147 chemins, arbre GitHub non tronqué au moment du contrôle) confirme que les cinq fichiers suivants, explicitement cités dans l'en-tête de `CONCEPTION_PHARMOS_v1.2.1.md`, sont absents de l'ensemble du dépôt :
+Le contrôle récursif de `pharmos-lab/main` avait confirmé l'absence des cinq fichiers dans le dépôt. Une vérification complémentaire de l'archive utilisateur `PHARMOS_SOURCE_EXPORT_20261127(1).zip` les a ensuite retrouvés dans `PHARMOS_SOURCE_EXPORT_20261127/docs/`.
 
-| Fichier cité par la conception | Fonction annoncée | État |
+L'archive compte 1 917 entrées, passe le test ZIP et son SHA-256 recalculé est `9efbd14b4449d11a08b8ddd87efb170496c3275800763a96b6959b6cdea4c3ef`. Les empreintes SHA-256 de chacun des cinq fichiers extraits correspondent aux empreintes publiées dans les rapports d'audit historiques v1.3.1/v1.3.2.
+
+| Fichier cité par la conception | État vérifié dans l'archive | SHA-256 |
 |---|---|---|
-| `JOURNAL_MODIFICATIONS_v1.2.1.md` | Détail ligne à ligne des modifications v1.2.1 | ABSENT |
-| `RAPPORT_VALIDATION_CROISEE_v1.2.1.md` | Contrôles de validation croisée | ABSENT |
-| `RAPPORT_AUDIT_COHERENCE_v1.2.1.md` | Contradictions INC-01 à INC-41, doublons et risques | ABSENT |
-| `MATRICE_DEPLOIEMENT_SAAS_ONPREMISE_v1.2.1.md` | Adaptations et tests DEP / LOC / LIC / BKP / UPD | ABSENT |
-| `REGISTRE_POINTS_OUVERTS_PHARMOS_v1.2.1.md` | Points réglementaires, documentaires, arbitrages et techniques | ABSENT |
+| `JOURNAL_MODIFICATIONS_v1.2.1.md` | RETROUVÉ — 58 882 octets | `21d6276cd5a8c8c61ef60696492172f9f18addd44177ea557428c8f9db14448b` |
+| `RAPPORT_VALIDATION_CROISEE_v1.2.1.md` | RETROUVÉ — 10 771 octets | `f33a7908dc45c93a09e778eeccfbd57872641d661256092eb3c33e37333b6cb5` |
+| `RAPPORT_AUDIT_COHERENCE_v1.2.1.md` | RETROUVÉ — 38 248 octets | `8867bf8f0012f4c1e522c866566f6a4b11ec4432b411ee808f47fdbb721c7b35` |
+| `MATRICE_DEPLOIEMENT_SAAS_ONPREMISE_v1.2.1.md` | RETROUVÉ — 35 962 octets | `b14ffcf800bb710928835643f808cbc4443e7ba46bf1c5766ab6697548454308` |
+| `REGISTRE_POINTS_OUVERTS_PHARMOS_v1.2.1.md` | RETROUVÉ — 40 779 octets | `c9d4185914460d4c768256aa01474fe0bc58d8afe1623c3597ccec11c16c6a15` |
 
-L'absence est établie dans le dépôt documentaire contrôlé ; elle ne prouve pas que ces fichiers n'existent dans aucune autre source ou sauvegarde. Aucun contenu n'a été reconstitué à partir de leur seul titre.
+**État précis :** les sources sont retrouvées et authentifiées dans l'archive, mais ne sont pas encore publiées individuellement dans `pharmos-lab`. Le [manifeste de récupération](../01_CONCEPTION/MANIFESTE_RECUPERATION_LIVRABLES_V1_2_1_20261128.md) conserve les tailles et empreintes vérifiées.
 
-La matrice PO v1.3.5 confirme par ailleurs :
-- D2 : **À RÉEXAMINER** ; le mode local est obligatoire, le choix technique d'hébergement et le moteur ne sont pas clos par cette ligne.
-- D15 : **À RÉEXAMINER (précision)** ; `sites` désigne dépôts/annexes d'une même officine, et non des pharmacies distinctes.
-- D3 : **ARBITRÉE** ; séparation physique d'une base par pharmacie.
-- ARB-01 : **OUVERT** ; le moteur ne peut être choisi sur la seule base de la conception.
-
-La récupération de ces pièces doit se faire depuis une source authentifiée (archive, historique ou export original) avec contrôle d'intégrité et provenance. En l'absence de source, l'écart doit rester déclaré ouvert.
+La publication dans le dépôt devra être une copie octet pour octet, sans réécriture. La récupération n'emporte aucune validation du contenu : les décisions PO et addenda postérieurs prévalent toujours.
 
 ## 6. Conditions avant toute promotion en architecture active
 
