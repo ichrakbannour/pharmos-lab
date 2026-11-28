@@ -9,6 +9,11 @@
 - **[Addendum de réconciliation PO v1.3.5](ADDENDUM_CONCEPTION_v1.2.1_MATRICE_PO_v1.3.5_20261127.md)** — 27/11/2026 ; matrice PO courante, correction de compteur sans changement de statut, cohérence des références INC-06 et EXT06.
 - **[Addendum INC-06 / option B](ADDENDUM_CONCEPTION_v1.2.1_INC-06_OPTION_B_20261127.md)** — 27/11/2026 ; D6/D37/D44 arbitrées ; modèle complet, périmètre v1 limité au remboursement par l'assuré et aux conventions privées ; CNAM/mutuelles exclues de la v1 ; R23–R33 restent à instruire.
 
+## Pièces associées à la conception v1.2.1 — état de disponibilité
+
+- [Matrice D1–D86 v1.2.1 — copie source archivée](../07_SOURCES_ORIGINALES/EXPORT_SOURCES_AUDIT_PHARMOS_20261127/1_MATRICE_D1_D86/MATRICE_DECISIONS_D1_D86_v1.2.1.md) — retrouvée dans l'export original ; historique, non substitutive à la matrice PO courante v1.3.5.
+- Les autres pièces citées dans l'en-tête de la conception v1.2.1 — journal des modifications, rapport de validation croisée, rapport d'audit de cohérence, matrice de déploiement SaaS/On-Premises et registre des points ouverts — n'ont pas été retrouvées dans l'arborescence actuelle de ce dépôt. Leur absence ici ne prouve pas qu'elles n'existent pas dans une autre source.
+
 ## Règle de lecture
 
 La v1.2.1 est la version consolidée la plus récente retrouvée dans les sources actuellement accessibles, mais elle précède les décisions stock P81–P91 de novembre. Elle est archivée ici comme source de référence historique, **pas déclarée automatiquement comme dossier actif**.
