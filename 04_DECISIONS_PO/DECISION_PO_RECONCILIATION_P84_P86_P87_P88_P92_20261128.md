@@ -94,16 +94,16 @@ Le contrôle mobile est réintégré explicitement aux critères de suivi par lo
 
 ## 6. Gel R4a, propriété des fichiers et séparation R3b/R7a
 
-Le gel R4a est un **gel de livraison/version et de référence**, pas une interdiction générale de modifier les sources pendant les lots R4b à R7a. P86 prévoit explicitement des lots ultérieurs de réalisation ; ses conditions d'arrêt relatives à la construction/copie de version pendant le gel restent applicables.
+Le gel R4a est un **gel de livraison/version et de référence** : il interdit notamment la construction ou la copie d'une version livrable depuis le dépôt pendant la fenêtre de gel, conformément à P86/A-T1. Il n'interdit pas les modifications de code expressément prévues par les lots ultérieurs P86/P92, mais ces modifications restent strictement bornées par leur lot, le manifeste et les conditions d'arrêt.
 
-En conséquence :
-- R3b doit livrer ses composants d'interface validés et leur état de référence avant R4a.
-- Les lots R4b, R4e et R7a peuvent modifier les sources relevant de leur périmètre expressément autorisé, avec traçabilité et empreintes adaptées ; aucune modification silencieuse ni construction/copie de version interdite pendant le gel.
-- Les fichiers réellement actifs, les propriétaires de chaque zone et les empreintes sont constatés au relevé R0/R1 ; ils ne sont pas présumés à partir de noms historiques.
-- Les zones de traduction partagées doivent être séparées par clés/ensembles de messages. R7a ne modifie pas les messages, clés ni points d'entrée appartenant au parcours PERTE R3b.
+**Règle particulière impérative pour les fichiers R3b :**
+- R3b doit livrer ses fichiers d'interface V1/V3 avant R4a ; ils sont intégrés dans M0 avant le début du gel.
+- Après R4a, aucun fichier d'interface R3b ne peut être modifié dans le cours normal des lots. Si une correction de ces fichiers devient indispensable, arrêt au premier écart, signalement au PO et révision formelle du plan/manifeste avant toute reprise.
+- R4b et R4e peuvent modifier les éléments serveur relevant de leurs périmètres respectifs ; R7a peut modifier uniquement les éléments d'interface et messages qui relèvent de son périmètre P85/P86. Ces lots ne peuvent pas utiliser cette latitude pour modifier les écrans, ressources ou points d'entrée appartenant à R3b.
+- R7a ne modifie pas les messages, clés ni points d'entrée du parcours PERTE R3b. Les zones de traduction partagées doivent être séparées par clés/ensembles de messages ; tout chevauchement technique doit être identifié et attribué avant modification.
 - R7a conserve son périmètre exclusif P85/P86 : aucun point d'entrée de passage en PERTE, aucun écran complet PERTE, aucun écran catalogue de suivi par lot. Ces fonctions relèvent de R3b.
-- Tout chevauchement technique inévitable doit être identifié et attribué avant modification ; il ne justifie pas une extension implicite de R7a.
 
+Les fichiers réellement actifs, les propriétaires de chaque zone et les empreintes sont constatés au relevé R0/R1 ; ils ne sont pas présumés à partir de noms historiques. Aucune modification silencieuse ni construction/copie de version interdite pendant le gel n'est admise.
 ## 7. Substitution explicite de la lecture P86-8 et A-T3
 
 Le parcours utilisateur complet PERTE V1/V3 prévu par P92/R3b remplace, pour la réalisation future, l'ancienne lecture restrictive de P86-8 qui excluait tout écran de passage en PERTE.
