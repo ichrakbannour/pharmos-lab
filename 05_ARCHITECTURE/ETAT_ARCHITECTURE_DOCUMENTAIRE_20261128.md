@@ -1,0 +1,109 @@
+# PHARM'OS — État documentaire de l'architecture cible
+
+**Date :** 28/11/2026  
+**Statut :** synthèse de traçabilité documentaire — **NON VALIDÉE comme architecture technique de réalisation**.  
+**Autorité :** ne remplace ni les décisions PO ni le dossier de conception v1.2.1.
+
+## 1. Sources de référence contrôlées
+
+1. `01_CONCEPTION/CONCEPTION_PHARMOS_v1.2.1.md`, notamment §5.1, §7.2, §12 et §13.1–13.4.
+2. `04_DECISIONS_PO/MATRICE_DECISIONS_D1_D86_v1.3.5.md`, notamment D2, D3, D15 et D72.
+3. `02_EXTENSIONS/EXT06_CATALOGUE_GOUVERNANCE_FINANCE_v1.1.md`, notamment §1.4 et §10.10, à lire comme version historique soumise à revue.
+4. Les addenda PO plus récents, dont la décision de réconciliation du 28/11/2026, lorsqu'ils traitent explicitement le sujet.
+
+Le dossier de conception v1.2.1 indique lui-même qu'il est soumis à validation humaine et **non validé dans son ensemble**. La présente synthèse conserve cette limite.
+
+## 2. Socle métier et de déploiement
+
+### 2.1 Deux modes, un même cœur
+
+La conception §5.1 décide deux modes :
+
+- **Mode A — SaaS :** hébergement centralisé APEX, multi-pharmacies, abonnements/licences, sauvegardes et mises à jour centralisées, console Super Admin.
+- **Mode B — local / On-Premises :** installation sur poste ou serveur de la pharmacie, base et fichiers locaux, sauvegardes locales, administration locale et mises à jour contrôlées ; aucune dépendance permanente à APEX.
+
+La règle de produit indiquée est une seule base de code, un même cœur, les mêmes règles fonctionnelles et les mêmes mécanismes de sécurité. L'architecture Cloudflare de la v1.1 est signalée comme non compatible en l'état avec le mode local (§5.1 et INC-39).
+
+### 2.2 Isolation des pharmacies — décision PO
+
+**D3 est ARBITRÉE** dans la matrice PO v1.3.5 :
+
+- chaque pharmacie possède sa propre base de données physiquement distincte ;
+- aucune mutualisation des tables métier entre pharmacies ;
+- plusieurs bases peuvent résider sur un même serveur ou une même infrastructure ;
+- aucun serveur physique dédié par pharmacie n'est exigé ;
+- la même règle s'applique en SaaS et en installation locale.
+
+La colonne `tenant_id` est conservée en défense en profondeur et pour la portabilité entre modes. Cette décision porte sur la séparation des bases ; elle ne choisit pas le moteur.
+
+### 2.3 Répartition proposée des bases
+
+La conception §7.2 décrit le modèle documentaire suivant :
+
+- une **base d'instance** pour les tenants, utilisateurs, memberships, sessions, abonnements/licences et journaux de plateforme ;
+- une **base d'officine par pharmacie** pour les données métier, paramètres, appareils, journaux et événements métier ;
+- des référentiels APEX diffusés sous forme de paquets versionnés/signés.
+
+En mode SaaS, la base d'instance est centrale et chaque pharmacie dispose de sa base distincte. En mode local, une base d'instance locale et une base distincte par pharmacie installée sont décrites.
+
+Ce schéma est la répartition proposée par la conception ; ses modalités techniques restent soumises aux points ouverts indiqués ci-dessous.
+
+## 3. Décisions, propositions et points ouverts
+
+| Sujet | État documentaire | Conséquence |
+|---|---|---|
+| D3 — séparation physique des bases par pharmacie | **ARBITRÉE** (matrice PO v1.3.5) | Exigence de conception à respecter dans les deux modes |
+| D2 — choix d'hébergement | **À RÉEXAMINER** | Le mode local est obligatoire ; l'architecture Cloudflare v1.1 ne suffit pas pour le couvrir |
+| D15 — précision multi-officines / `sites` | **À RÉEXAMINER (précision)** | Ne pas assimiler dépôts/annexes d'une pharmacie à des pharmacies distinctes |
+| ARB-01 — moteur de base | **OUVERT** | Aucun moteur ne peut être présenté comme décision PO |
+| PT-13 — comparatif technique du moteur | **À instruire** | Comparaison et prototypes requis avant choix |
+| §13.2 — architecture technique portable | **[TECH, à valider]** dans la conception | Schéma cible, non architecture validée |
+| T1–T3, T5–T10 | **TECH / RECO / prototype ou validations requis** selon la ligne | Ne pas les transformer en décisions métier arbitrées |
+
+La recommandation Node.js + SQLite évoquée dans la conception n'est pas une décision. PostgreSQL ou une autre option restent possibles selon l'arbitrage ARB-01 et les résultats de PT-13.
+
+## 4. Principes de sécurité et d'exploitation décrits
+
+La conception §12 décrit notamment :
+
+- MFA TOTP obligatoire pour le Super Admin et les administrateurs ;
+- droits effectifs contrôlés côté serveur et tests d'API directs ;
+- routage de la base à partir de la pharmacie de la session authentifiée, jamais d'un identifiant de pharmacie fourni librement par le client ;
+- refus si la pharmacie de session est inconnue, suspendue ou non autorisée ;
+- sauvegarde indépendante par base, restauration sans effet sur les autres bases et vérification d'intégrité ;
+- migrations exécutées séparément sur chaque base, avec version par base et sauvegarde préalable ;
+- journaux chaînés, contrôle d'immutabilité, protection CSRF/CSP, limitation de débit et gestion des secrets hors frontend/journaux.
+
+Ces éléments sont des exigences et propositions consignées dans le dossier de conception. Leur présence documentaire ne constitue pas une preuve de réalisation, de test ni de conformité de l'application actuelle.
+
+## 5. Lacunes documentaires et techniques identifiées
+
+1. Le dossier autonome `05_ARCHITECTURE/` ne contenait jusqu'ici que son README ; la présente synthèse est le premier inventaire source-backed de ce dossier, pas une architecture technique approuvée.
+2. La conception v1.2.1 cite une `MATRICE_DEPLOIEMENT_SAAS_ONPREMISE_v1.2.1.md` qui n'a pas été retrouvée dans l'arborescence GitHub contrôlée.
+3. Les preuves attendues pour le routage, l'isolation, les sauvegardes/restaurations et les migrations (MOF, DEP, BKP, UPD, PT) ne sont pas établies par la seule conception.
+4. L'architecture technique cible (§13.2) et l'organisation du code (§13.4) restent marquées [TECH] ; elles ne doivent pas être interprétées comme l'architecture effectivement déployée.
+5. Le statut D15 et le choix du moteur restent ouverts ; aucun arbitrage ne doit être inféré de la représentation graphique ou des exemples de la conception.
+
+## 6. Conditions avant toute promotion en architecture active
+
+- retrouver ou reconstruire, à partir de sources authentifiées, la matrice de déploiement et les pièces de validation manquantes ;
+- résoudre ARB-01 après comparatif PT-13, sans préjuger du moteur ;
+- préciser D15 et les frontières instance/officine/référentiels ;
+- produire les contrats de routage, isolation, migration, sauvegarde/restauration, licences et mode local ;
+- rattacher chaque exigence à une preuve réelle et à un statut explicite ;
+- obtenir les validations PO et techniques requises.
+
+Aucune de ces étapes n'est réputée accomplie par la présente synthèse.
+
+## 7. Gouvernance
+
+Cette synthèse :
+
+- ne modifie aucune décision D1–D86 ;
+- ne ferme pas D2, D15 ou ARB-01 ;
+- ne choisit pas SQLite, PostgreSQL, Cloudflare ou Node.js ;
+- n'autorise aucun développement, prototype, test, migration, build, déploiement ou intervention DEMO ;
+- ne remplace pas le dossier de conception v1.2.1, qui reste historique et non validé dans son ensemble.
+
+---
+**Fin de la synthèse documentaire architecture.**
