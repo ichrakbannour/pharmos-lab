@@ -36,3 +36,21 @@ Ce manifeste complète le miroir de 42 fichiers déjà publié dans `07_SOURCES_
 | `docs/CONCEPTION_PHARMOS_v1.2.16.md` | 222 926 | 1 800 | `0649386a0481bfbb5dc4d23660fe03a155f464214f5a629288b8b011d1cdb2d9` | Absent de GitHub ; dernière version de conception retrouvée dans l'archive, correction d'identification seulement |
 
 Le diff v1.2.15 → v1.2.16 ne porte que sur le titre, la ligne de version, la note d'identification et le pied de page. La v1.2.16 est donc le maître de conception le plus récent retrouvé dans l'archive ; la copie du dépôt reste la v1.2.1. Voir [l'addendum de baseline v1.2.16](../03_RAPPORTS_AUDIT/ADDENDUM_BASELINE_CONCEPTION_V1_2_16_ARCHIVE_20261130.md).
+
+## 4. Autres sources maîtresses versionnées repérées
+
+Le rapprochement de baseline du 30/11/2026 a également vérifié les fichiers suivants dans l'archive complète. Leurs empreintes et volumes sont consignés ici pour éviter de les confondre avec les copies courantes du dépôt.
+
+| Fichier dans l'archive | Taille (octets) | Lignes | SHA-256 |
+|---|---:|---:|---|
+| `docs/EXT02_RH_TEAM_MANAGEMENT_v1.0.6.md` | 94 301 | 947 | `f25e7e5a4af283b5e5ed89cc8dd24586ae3bb415124fb553487526adca0603c0` |
+| `docs/archives/AUDIT_EXT03_v1.1/EXT03_ORDONNANCES_PRESCRIPTEURS_v1.1.md` | 107 433 | 1 232 | `f1bddd6f9c2fd2274ac3fc5e6bda6c89d6945b4c1a72cda0c5c95e724001cd43` |
+| `docs/EXT04_CNAM_CONVENTIONS_ASSURANCES.md` | 78 637 | 847 | `eb1993be0b5ccc1c7dd21bdf8ac11f83cdbde2b62972e0484ca7f067451846fe` |
+| `docs/EXT05_ANNULATIONS_RETOURS_DELEGATIONS_v1.0.7.md` | 94 849 | 917 | `8463d88484ca3dd9787236bd27aacfe6aea06fbb05c55ffabc66fb2cce577e96` |
+| `docs/EXT06_CATALOGUE_GOUVERNANCE_FINANCE_v1.1.6.md` | 215 399 | 1 711 | `7322bae07aafacd006980d35ae1370f9c71e8659061330aeea36dcaf0be34b88` |
+| `docs/MATRICE_DECISIONS_D1_D86_v1.3.3.md` | 100 023 | 648 | `c3df9bbcf5e3ff3e87eba6362eed5fc55721bb6d13f883699796885bb5c4617e` |
+| `docs/REGISTRE_ACTIONS_PHARMOS_v1.3.11.md` | 99 152 | 627 | `3496fe348c205c6ccc652002e7236f6e71c9d9ad2049e65a41c8dfbc8ca10fbc` |
+| `docs/REGISTRE_POINTS_OUVERTS_PHARMOS_v1.2.13.md` | 72 086 | 479 | `5bd149551ce4d4ba7cfa1bb485d74f0cf8e0257b414b81025d557b29d7e65313` |
+| `docs/RAPPORT_AUDIT_FINAL_COHERENCE_PHARMOS_v1.3.2.md` | 135 939 | 1 269 | `c6a4adcf00c26dd3b344893b1ebc2624f086872d9413e4a8799651573d37a2fd` |
+
+**Attention :** ces empreintes attestent l'identité des fichiers source dans l'archive, pas l'identité avec les fichiers GitHub portant un nom voisin. Le [rapport de rapprochement archive/dépôt](../03_RAPPORTS_AUDIT/ADDENDUM_BASELINE_SOURCES_MAITRES_ARCHIVE_VS_DEPOT_20261130.md) décrit les versions courantes du dépôt, les écarts et les cas où un arbitrage postérieur prévaut.
