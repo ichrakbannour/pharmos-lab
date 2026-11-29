@@ -1,3 +1,5 @@
+- **[Concordance ARB-04 à ARB-14 / décisions PO postérieures](CONCORDANCE_ARB04_ARB14_DECISIONS_PO_POSTERIEURES_20261130.md)** — 30/11/2026 ; identifie les ARB déjà couverts en tout ou partie par D72–D86 et la décision du 20/11, sans fermeture abusive ; ARB-01 reste ouvert, ARB-02 fermé par D3, ARB-03 supersédé par INC-06.
+
 - **[Tableau de pilotage documentaire courant PHARM’OS](TABLEAU_PILOTAGE_DOCUMENTAIRE_COURANT_PHARMOS_20261130.md)** — 30/11/2026 ; vue consolidée R1–R55, PD, ARB, PT, HAR/QPF et VEF ; distingue les compteurs historiques, les arbitrages supersédés et les validations encore absentes. Aucun statut ni GO technique modifié.
 
 - **[Contrôle d’intégrité du registre R1–R55 et de ses références](CONTROLE_INTEGRITE_REGISTRE_R1_R55_ET_REFERENCES_20261129.md)** — 29/11/2026 ; relève les références historiques PT-16/PO-01/HAR-36 non définies dans le registre, distingue le comptage historique des suivis courants et maintient tous les statuts et réserves.
