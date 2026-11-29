@@ -131,7 +131,7 @@ Les modifications documentaires ciblées ont été publiées puis relues depuis 
 | `03_RAPPORTS_AUDIT/README.md` | Index des rapports actualisé | `321affabb6ce090388025bdd225ce480b385a9f6` |
 | `README.md` | Pointeur racine vers v0.66 | `b4c439a5a6b1304dd8b15180fd5bbfcb6a8ea6e9` |
 
-Le présent rapport a été créé puis actualisé après ces harmonisations ; commit de mise à jour : `ef7f9fe851ba2bf0743c2628d7963590951927ec`. Les contrôles de relecture ont confirmé la présence des passages attendus dans EXT05, EXT06, les index et le rapport.
+Le présent rapport a été créé puis actualisé après ces harmonisations ; dernière mise à jour du rapport : commit `a9bbfcc14824aeea2b0209a790766591d1cc97ca`. Les contrôles de relecture ont confirmé les passages attendus dans EXT02, EXT03, EXT05, EXT06, les addenda et les index. Les contrôles sont documentaires ; aucun test applicatif n'a été exécuté.
 
 ---
 **Fin de l'audit documentaire global v0.66.**
