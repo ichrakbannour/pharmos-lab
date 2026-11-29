@@ -29,3 +29,8 @@
 Pour chaque évolution de statut : texte ou contrat exact, article/clause, version, date d'effet, source officielle ou cocontractant vérifiable, champ d'application, exceptions, réponse écrite si interprétation nécessaire et conséquence fonctionnelle validée séparément par le PO.
 
 **Conclusion : R34 à R41 restent OUVERTS.** R-4 est conservé comme décision métier du PO ; il ne ferme pas R37. Aucun avis DPM/Ordre, accord fiscal, contrat bancaire, test applicatif ou GO technique n'est acquis par cette cartographie.
+
+
+## Complément de source — conservation et destruction (30/11/2026)
+
+Le [Dossier sources protection des données](DOSSIER_SOURCES_PROTECTION_DONNEES_R1_R10_R16_R20_R22_R52_R53_R55_20261130.md) relève notamment les articles 45 et 64 de la loi organique 2004-63 : durée nécessaire/inscrite et formalité de destruction prévue par l'article 45. La portée concrète de cette formalité pour les dossiers pharmaceutiques, pièces comptables, sauvegardes et copies doit être confirmée. R41 reste ouvert.
