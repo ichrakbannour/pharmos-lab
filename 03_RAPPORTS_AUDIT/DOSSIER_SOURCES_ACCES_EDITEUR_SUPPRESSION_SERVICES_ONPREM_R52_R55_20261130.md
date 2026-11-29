@@ -198,3 +198,45 @@ Le texte :
 | R52–R55 — VEF | VEF-01 à VEF-13 demeurent NON OBTENUES selon le registre historique |
 
 **Verdict : R52, R53, R54 et R55 OUVERTS.** Aucun de ces points n'est fermé par le seul fait que les règles produit D72/D78 ou la séparation D3 existent. Aucune durée universelle n'est inventée, aucune accréditation n'est présumée, aucune conformité On-Prem/SaaS n'est déclarée. Aucun statut R, arbitrage PO, permission, table, schéma, audit technique, installation, migration ou déploiement n'est autorisé par ce dossier.
+
+
+## 6. Complément critique — article 22 et formulaires INPDP
+
+Le dossier transversal [protection des données R1/R10/R16/R20/R22/R50/R52/R53/R55](DOSSIER_SOURCES_PROTECTION_DONNEES_R1_R10_R16_R20_R22_R52_R53_R55_20261130.md), déjà présent dans ce dépôt, contient des éléments administratifs qui précisent la présente analyse :
+
+### 6.1 Conditions personnelles des responsables, sous-traitants et agents
+
+L'article 22 de la loi 2004-63 vise les personnes physiques, le représentant légal d'une personne morale et leurs agents ; les conditions de nationalité tunisienne, résidence en Tunisie et absence d'antécédents judiciaires s'appliquent également au sous-traitant et à ses agents. Ces conditions ne figurent pas dans la liste des articles écartés par l'article 16 pour certains traitements RH de l'employeur.
+
+**Conséquence R52/R55 :** la qualification d'APEX/PHARM'OS comme sous-traitant ne suffit pas à clore la question. Il faut faire confirmer l'application de l'article 22 à la personne morale, au représentant, aux agents techniques, aux équipes de support et aux sous-traitants ultérieurs, notamment lorsqu'une intervention est effectuée à distance ou depuis l'étranger.
+
+### 6.2 Formalité INPDP spécifique aux données de santé
+
+Le formulaire officiel INPDP « Demande d'autorisation préalable au traitement de données de santé » indique explicitement qu'il doit être joint au formulaire de déclaration du traitement de données personnelles :
+https://www.inpdp.tn/sante.pdf
+
+Le formulaire demande notamment de décrire :
+- le responsable, le déclarant, le sous-traitant et les personnes qui traitent les données ;
+- les catégories de données, les finalités, les durées et les destinataires ;
+- les équipements, serveurs locaux ou distants, systèmes et réseaux ;
+- le contrôle d'accès, les sauvegardes, la destruction, la protection contre les intrusions et la journalisation ;
+- le chiffrement, l'anonymisation, le contrôle d'intégrité et la sécurité du transport.
+
+Le dossier transversal INPDP relève donc une procédure administrative concrète : **déclaration générale + formulaire spécifique d'autorisation santé joint**. Cela précise le constat plus général de ce dossier. Le dépôt effectif, l'acceptation et les pièces requises pour le cas PHARM'OS ne sont pas démontrés ; le formulaire en vigueur et son application aux traitements de dispensation officinale doivent être confirmés directement avec l'INPDP.
+
+### 6.3 Transfert à l'étranger
+
+Le formulaire officiel « Demande d'autorisation préalable de transfert de données vers l'étranger » identifie le destinataire, le pays, la nature du bénéficiaire (maison mère, filiale, sous-traitant ou partenaire), les catégories de données et les garanties :
+https://www.inpdp.tn/transfert.pdf
+
+Il confirme qu'un transfert de données personnelles vers l'étranger doit être instruit par une demande distincte. Un hébergement local principal ne suffit donc pas à exclure un transfert si un support, une sauvegarde, un sous-traitant ou un accès distant situé hors Tunisie intervient sur les données personnelles.
+
+Le formulaire mentionne la nationalité tunisienne et l'absence d'antécédents, alors que l'article 22 ajoute la résidence en Tunisie. Cette différence doit être clarifiée auprès de l'INPDP.
+
+**Conséquence R52/R55 :** cartographier chaque accès distant, lieu d'hébergement, sauvegarde et sous-traitant ; ne pas activer de flux international sur la seule base d'un contrat ou d'une localisation primaire en Tunisie.
+
+### 6.4 Réserve sur la procédure et le statut
+
+Le manuel de procédures INPDP d'octobre 2021 précise la voie déclaration/autorisation et reconnaît des imprécisions ou contradictions dans les textes et leur pratique. Les formulaires publics constituent une preuve de procédure administrative publiée, mais ne prouvent pas qu'APEX, PHARM'OS, une pharmacie ou un hébergeur ont déjà obtenu une déclaration, une autorisation ou une accréditation.
+
+**R52, R53, R54 et R55 restent OUVERTS.** Les conditions de l'article 22, les formalités INPDP, la qualification des acteurs, la durée des journaux, les modalités de destruction et l'applicabilité du régime ANCS doivent encore être confirmées.
