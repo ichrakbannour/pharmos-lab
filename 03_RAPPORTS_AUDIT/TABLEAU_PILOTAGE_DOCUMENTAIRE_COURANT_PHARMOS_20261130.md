@@ -1,0 +1,87 @@
+# PHARM'OS — Tableau de pilotage documentaire courant
+
+**Date de consolidation :** 30/11/2026  
+**Dépôt de référence :** `ichrakbannour/pharmos-lab`, branche `main`  
+**Sources de priorité :** décisions PO datées, matrice D1–D86 v1.3.5, addenda de réconciliation EXT02–EXT06 ; le registre R1–R55 v1.2.13 est historique.
+
+## 1. Décision de pilotage
+
+Ce tableau est la vue de travail unique pour éviter de suivre séparément des listes historiques qui ne comptent pas les mêmes objets.
+
+**Il ne fusionne pas les identifiants** R, PD, ARB, PT, HAR, QPF et VEF : ils ont des natures, des règles de clôture et des autorités différentes. Il n'attribue aucun statut nouveau et ne clôt aucun point.
+
+## 2. Vue synthétique des chantiers
+
+| Famille | Périmètre | État de travail | Ce qui manque pour conclure |
+|---|---|---|---|
+| R — réglementaire | R1–R55 | 55 points historiques ouverts ; aucun n'est fermé par les documents postérieurs examinés | Réponses officielles/juridiques datées, rattachées à chaque point ; priorité aux points bloquants du lot concerné |
+| PD — documentaire | PD-01 à PD-08 | 7 ouverts ; PD-03 partiellement traité | Validation formelle des extensions, sources juridiques, pièces contractuelles, schémas documentaires, maquettes et journal du projet |
+| ARB — arbitrages | ARB-01 à ARB-14 | ARB-02 fermé (D3) ; ARB-01 ouvert ; ARB-03 historique supersédé par INC-06 / D6-D37-D44 option B ; les autres sujets restent à examiner selon la matrice et les décisions postérieures | Décisions PO uniquement lorsque la question est encore pertinente et non déjà arbitrée ; aucun D87+ sans arbitrage explicite |
+| PT — prototypes | PT-01 à PT-13 | Spécifications historiques ; aucun rapport d'exécution produit par le présent audit | Exécution technique autorisée et rapports reproductibles ; PT-13 reste le comparatif nécessaire à ARB-01 |
+| HAR / QPF | Suivis transversaux postérieurs au registre | Plusieurs éléments traités ou partiellement traités documentairement ; QPF-19/QPF-24 et autres reliquats explicitement ouverts dans les addenda | Rapprochement des reliquats avec les sources PO datées ; « traité documentairement » ne signifie pas clos |
+| VEF | VEF-01 à VEF-13 | NON OBTENUES selon les pièces de suivi courantes | Avis/confirmation de l'interlocuteur externe compétent, daté et sourcé |
+
+## 3. Regroupement des R1–R55 par extension
+
+| Groupe | Points | Domaine | État |
+|---|---|---|---|
+| EXT03 | R1–R22 | Données de santé, ordonnances, dispensation, retours, OCR, conservation, LLM | OUVERTS |
+| EXT04 | R23–R33 | CNAM, justificatifs, conservation, facturation, couverture, données transmises, remboursement assuré, règles et comptabilité | OUVERTS |
+| EXT05 | R34–R41 | Retour/remise en vente, réglementés, annulations, délégations, avoirs, avances et justificatifs | OUVERTS |
+| EXT06 | R42–R51 | Référentiels, fiscalité/TVA, immobilisations, comptabilité, services, délégations, clôture, données et prix/marges | OUVERTS |
+| Transversal | R52–R55 | Accès APEX aux données, suppression, données des services, responsabilités On-Prem | OUVERTS |
+
+**Important :** les décisions métier ultérieures (D28, D29, D37, D40, D74, D75, D80, D83, option B, TVA, etc.) peuvent préciser une règle de conception sans fermer le point réglementaire correspondant. Une décision PO ne remplace pas un avis externe.
+
+## 4. Points documentaires PD
+
+| Point | Objet | État / suite |
+|---|---|---|
+| PD-01 | Validation formelle des extensions | OUVERT — décisions de validation par extension nécessaires |
+| PD-02 | Journal du projet historique | OUVERT — mettre à jour à partir d'une source récupérée ; ne pas écraser l'archive |
+| PD-03 | Dossier v1.1 et README | PARTIELLEMENT TRAITÉ — README actualisé, dossier historique conservé |
+| PD-04 | Grilles d'arbitrage | OUVERT — matrice PO courante utilisée ; ne pas confondre cela avec la clôture du PD |
+| PD-05 | Schéma détaillé par lot | OUVERT — livrable ultérieur, seulement après choix technique et autorisation |
+| PD-06 | Sources juridiques | OUVERT — collecte officielle rattachée aux R |
+| PD-07 | Maquettes par format | OUVERT — livrable design ultérieur |
+| PD-08 | Documents contractuels | OUVERT — rédaction juridique nécessaire |
+
+## 5. Arbitrages et références historiques à traiter avec prudence
+
+- **ARB-01** : choix du moteur non arbitré ; aucune option (A1/A2/A3 ou autre) n'est retenue. PT-13 et prototypes liés requis avant arbitrage.
+- **ARB-02** : fermé par D3 ; une base physiquement distincte par pharmacie, sans imposer un serveur dédié ; ne rouvre pas le choix du moteur.
+- **ARB-03** : entrée historique du registre v1.2.13 ; supersédée par INC-06 et l'arbitrage PO du 27/11 (D6/D37/D44, option B). Ne pas la recompter comme arbitrage encore à prendre.
+- **ARB-04 à ARB-14** : propositions/questions du registre historique. À confronter aux décisions PO postérieures avant de demander un nouvel arbitrage ; notamment les sujets d'accès Super Admin, licence, accès distant, titulaire/ADMIN, code initial, services et ordre d'intégration.
+- **PT-01 à PT-13** : descriptions de prototypes, pas preuves de fonctionnement ni résultats de tests. Leur exécution relève d'une autorisation technique distincte.
+
+### Références historiques non définies dans le tableau de synthèse
+
+Le registre cite `PT-16`, `PO-01` et `HAR-36` dans ses notes, mais ne fournit pas de fiche de définition courante permettant d'en établir le périmètre et le critère de sortie. Ils restent **à retrouver dans leur source primaire ou à marquer non exploitables** ; aucune tâche ou clôture ne leur est attribuée ici.
+
+## 6. Chantiers documentaires prioritaires — ordre de traitement
+
+1. **Concordance des arbitrages ARB-04 à ARB-14** avec les décisions PO postérieures : repérer ce qui est déjà tranché, ce qui est supersédé et ce qui exige réellement un arbitrage ; aucune question redondante ne sera remontée au PO.
+2. **Table de traçabilité R1–R55 ↔ source officielle attendue ↔ interlocuteur ↔ dépendance de lot** : prioriser les points qui bloquent effectivement une mise en service plutôt que produire une simple liste.
+3. **Consolidation des suivis HAR/QPF/VEF** : conserver les statuts historiques, isoler les reliquats non résolus et identifier les pièces sources manquantes.
+4. **Dossier de validation formelle des extensions et des contrats** : seulement après réconciliation documentaire ; aucune approbation globale implicite.
+
+## 7. Garde-fous inchangés
+
+- Matrice PO v1.3.5 et clarifications PO datées prévalent sur les propositions historiques.
+- Les conventions privées sont dans le modèle option B, mais aucune n'est active par défaut ; le périmètre opérationnel ne doit pas être extrapolé. CNAM/mutuelles en tiers payant restent hors V1.
+- `finance.operations.correct` et `cash.accounting_day.close` sont des permissions proposées, non créées.
+- ARB-01 / moteur de base non choisi ; aucun schéma SQL ou moteur n'est validé.
+- Les suites de tests EXT02–EXT06 sont des spécifications non exécutées dans le cadre de cet audit.
+- PR-0 STOCK reste **NON VALIDÉ** ; phase 2 **SUSPENDUE**.
+- Aucune migration, aucun déploiement, aucune opération DEMO/PM2/systemd, aucun nettoyage ni réparation EXT4 n'est autorisé par ce tableau.
+
+## 8. Critère de fin de l'audit documentaire global
+
+L'audit documentaire global pourra être déclaré **terminé** lorsque :
+1. chaque référence historique aura une source et un statut courant explicites, ou sera marquée non exploitable sans inventer de définition ;
+2. chaque point R aura une source officielle attendue, un interlocuteur et une dépendance clairement tracés, ou une mention motivée d'absence de source ;
+3. chaque proposition D/ARB sera distinguée d'une décision PO arbitrée ;
+4. les incohérences inter-extensions et les permissions proposées/non créées seront recensées ;
+5. le rapport final séparera clairement les livrables documentaires des validations techniques, réglementaires et contractuelles encore manquantes.
+
+**Conclusion :** le travail restant est désormais concentré sur la concordance et la traçabilité, non sur la création de nouveaux dépôts ou la répétition d'audits généraux. Le présent tableau devient la vue de pilotage documentaire de référence, sans se substituer aux sources PO.
