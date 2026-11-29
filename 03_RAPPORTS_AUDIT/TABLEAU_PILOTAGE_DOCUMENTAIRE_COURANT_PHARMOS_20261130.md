@@ -70,6 +70,9 @@ Le registre cite `PT-16`, `PO-01` et `HAR-36` dans ses notes, mais ne fournit pa
 
 ## 7. Garde-fous inchangés
 
+- **EXT04 / CNAM :** le JORT publie la convention sectorielle de 2019 ; la TAP rapporte une suspension opérationnelle annoncée par le SPOT au 01/11/2026. La situation juridique et les modalités de remboursement 2026 restent à confirmer. Option B maintenue : CNAM/mutuelles hors V1, aucun flux actif.
+
+
 - **R44 — taux PO 7 % corroboré :** l'article 43 de la loi 2017-66 relève de 6 % à 7 % les taux concernés à compter du 01/01/2018 ; la FAQ affichant 6 % est historique. R44 reste ouvert pour les exceptions/suspensions et la validation par position tarifaire ; aucune modification du taux PO.
 
 - Matrice PO v1.3.5 et clarifications PO datées prévalent sur les propositions historiques.
