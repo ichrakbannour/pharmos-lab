@@ -1,3 +1,5 @@
+- **[Audit documentaire global v0.51](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.51.md)** — 29/11/2026 ; découverte de la conception v1.2.16 et de versions ultérieures EXT02/EXT03/EXT05/EXT06 dans l'archive ; correction de la référence de version la plus récente.
+
 - **[Audit documentaire global v0.50](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.50.md)** — 29/11/2026 ; vérification de l'archive et découverte du registre v1.2.13 ; obsolescence ARB-03 après arbitrage D6/D37/D44 ; correction du SHA-256 du manifeste.
 
 - **[Audit documentaire global v0.49](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.49.md)** — 29/11/2026 ; réconciliation P92/R0 et décision PO du 28/11 ; distinction PR-3b/R4b/R4e, état PR-0, TMPDIR 150 000 Ko et exception A2 ; aucune autorisation technique nouvelle.
