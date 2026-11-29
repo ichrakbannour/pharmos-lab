@@ -192,3 +192,8 @@ Les dossiers R50 et R52–R55 ont été complétés après vérification des for
 ### Addendum de réconciliation PT-16, PO-01 et HAR-36 (30/11/2026)
 
 - [Réconciliation des références PT-16, PO-01 et HAR-36](ADDENDUM_RECONCILIATION_PT16_PO01_HAR36_20261130.md) — définitions et sources retrouvées dans le plan directeur, le registre d'actions et l'archive source complète. PT-16 est un complément facultatif conditionné par A-PRO-17 ; PO-01 est une question de gouvernance dont les cases restent vides ; HAR-36 est un reliquat de conception lié à DSP-15.5/D76, sans arbitrage PO requis a priori. Le rapport corrige la qualification antérieure de « références sans définition », sans fermer ces sujets.
+
+
+### Addendum de baseline — conception v1.2.16 absente du dépôt (30/11/2026)
+
+- [Écart de baseline du dossier de conception v1.2.16](ADDENDUM_BASELINE_CONCEPTION_V1_2_16_ARCHIVE_20261130.md) — la copie GitHub est v1.2.1 ; l'archive source complète contient v1.2.16, dernière version retrouvée au 23/11/2026. La v1.2.16 ne change que l'identification par rapport à v1.2.15, mais la v1.2.15 inclut les décisions et harmonisations de novembre absentes de v1.2.1. **La copie complète v1.2.16 est absente de GitHub** ; aucune version n'a été écrasée.
