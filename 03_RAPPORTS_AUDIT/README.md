@@ -1,3 +1,5 @@
+- **[Audit documentaire global v0.73](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.73.md)** — 29/11/2026 ; intégration dans EXT05 des décisions PO sur rupture fournisseur, corrections financières, avances, paiements fractionnés et permission corrective proposée `finance.operations.correct` ; D61/D66 caduques, D74/D75 préservées.
+
 - **[Audit documentaire global v0.72](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.72.md)** — 29/11/2026 ; approfondissement EXT02 QPF : contrôles chèques/cartes, dépôt comme transfert interne, dates comptables, permission proposée `cash.accounting_day.close` et correction de son statut ; QPF-19/QPF-24 ouverts.
 
 - **[Audit documentaire global v0.71](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.71.md)** — 29/11/2026 ; intégration dans EXT02 des règles PO QPF de journée comptable/régularisation et des décisions E/F/I sur les alertes ; QPF-19 et les questions d'alertes non tranchées restent ouverts.
