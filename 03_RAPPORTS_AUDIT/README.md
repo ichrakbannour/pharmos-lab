@@ -1,3 +1,5 @@
+- **[Audit documentaire global v0.65](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.65.md)** — 29/11/2026 ; EXT04 : signalétique option B harmonisée par addendum, tiers payant CNAM/mutuelles hors V1, D45–D58 proposés, R23–R33 ouverts ; provenance d'archive non vérifiable.
+
 - **[Audit documentaire global v0.64](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.64.md)** — 29/11/2026 ; P91 confronté à A2 et P92 : A2 reste une exception ponctuelle, aucun palier général de nettoyage autorisé ; séquence et portes STOCK P92 préservées.
 
 - **[Addendum EXT03 — réconciliation v1.1 / PO v1.3.5](../02_EXTENSIONS/EXT03_ADDENDUM_RECONCILIATION_V1_1_MATRICE_PO_V1_3_5_20261129.md)** — 29/11/2026 ; rétablit les précisions D28/D29/D33/D34/D39 sans modifier les statuts PO.
