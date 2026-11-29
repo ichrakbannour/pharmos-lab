@@ -11,7 +11,7 @@
 | Taille | 47 582 269 octets |
 | Entrées ZIP | 1 917 |
 | Test ZIP | OK, aucune entrée corrompue détectée |
-| SHA-256 archive | `9efbd14b4449d11a08bddd87efb170496c3275800763a96b6959b6cdea4c3ef` |
+| SHA-256 archive | `9efbd14b4449d11a08b8ddd87efb170496c3275800763a96b6959b6cdea4c3ef` |
 
 ## 2. Livrables v1.2.1 retrouvés et vérifiés
 
@@ -25,7 +25,18 @@ Pour chaque fichier, le SHA-256 recalculé sur les octets extraits correspond ex
 | `MATRICE_DEPLOIEMENT_SAAS_ONPREMISE_v1.2.1.md` | 35 962 | `b14ffcf800bb710928835643f808cbc4443e7ba46bf1c5766ab6697548454308` |
 | `REGISTRE_POINTS_OUVERTS_PHARMOS_v1.2.1.md` | 40 779 | `c9d4185914460d4c768256aa01474fe0bc58d8afe1623c3597ccec11c16c6a15` |
 
-## 3. Interprétation
+## 3. Complément — version ultérieure du registre retrouvée
+
+Le contrôle approfondi de la même archive a également retrouvé `REGISTRE_POINTS_OUVERTS_PHARMOS_v1.2.13.md` dans le même répertoire `docs/` :
+- taille : 72 086 octets ;
+- SHA-256 : `5bd149551ce4d4ba7cfa1bb485d74f0cf8e0257b414b81025d557b29d7e65313` ;
+- version datée du 11/11/2026, ultérieure à la v1.2.1 ;
+- correctif terminologique uniquement, sans changement de règle, décision, statut ou identifiant ;
+- totaux historiques inchangés : 90 points, 89 ouverts, 1 fermé.
+
+Cette version maintient ARB-03 ouvert. Ce statut est devenu obsolète après l'arbitrage PO du 27/11/2026 sur D6/D37/D44 (option B). L'original v1.2.13 doit être préservé ; la matrice PO v1.3.5 et l'addendum INC-06/option B prévalent pour l'état courant. Cette pièce supplémentaire n'est pas déclarée publiée individuellement dans GitHub.
+
+## 4. Interprétation
 
 - Les cinq livrables ne sont pas perdus : ils sont présents dans l'archive source contrôlée.
 - Ils restent absents de l'arborescence GitHub `pharmos-lab/main` au moment du contrôle.
