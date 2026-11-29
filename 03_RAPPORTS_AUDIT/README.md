@@ -1,3 +1,5 @@
+- **[Traçabilité réglementaire R1–R22 / EXT03](TRA%C3%87ABILIT%C3%89_REGLEMENTAIRE_R1_R22_EXT03_20261130.md)** — 30/11/2026 ; matrice par point des preuves officielles à obtenir, interlocuteurs et dépendances produit ; R1–R22 restent ouverts, aucune validation juridique acquise.
+
 - **[Concordance ARB-04 à ARB-14 / décisions PO postérieures](CONCORDANCE_ARB04_ARB14_DECISIONS_PO_POSTERIEURES_20261130.md)** — 30/11/2026 ; identifie les ARB déjà couverts en tout ou partie par D72–D86 et la décision du 20/11, sans fermeture abusive ; ARB-01 reste ouvert, ARB-02 fermé par D3, ARB-03 supersédé par INC-06.
 
 - **[Tableau de pilotage documentaire courant PHARM’OS](TABLEAU_PILOTAGE_DOCUMENTAIRE_COURANT_PHARMOS_20261130.md)** — 30/11/2026 ; vue consolidée R1–R55, PD, ARB, PT, HAR/QPF et VEF ; distingue les compteurs historiques, les arbitrages supersédés et les validations encore absentes. Aucun statut ni GO technique modifié.
