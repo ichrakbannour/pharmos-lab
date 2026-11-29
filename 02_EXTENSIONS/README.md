@@ -16,7 +16,7 @@ La [décision PO du 20/11/2026](../04_DECISIONS_PO/DECISION_PO_GOUVERNANCE_ADMIN
 
 ## Écart de couverture TVA à réconcilier
 
-Le rapport et le code P43.2 retrouvés dans l'archive appliquent le défaut 7 % uniquement à `MEDICAMENT` et `PARAPHARMACIE`, et refusent la vente des autres familles sans taux manuel. La clarification PO du 27/11 vise le champ de chaque produit et un préremplissage initial à 7 %. **La règle PO prévaut** : la restriction historique de P43.2 n'est pas réputée conforme ; une correction technique distincte et une stratégie de traitement des produits existants sont nécessaires. R44 reste ouvert. Voir [audit v0.55](../03_RAPPORTS_AUDIT/AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.55.md).
+Le rapport et le code P43.2 retrouvés dans l'archive appliquent le défaut 7 % uniquement à `MEDICAMENT` et `PARAPHARMACIE`, et refusent la vente des autres familles sans taux manuel. La clarification PO du 27/11 vise le champ de chaque produit et un préremplissage initial à 7 %. **La règle PO prévaut** : la restriction historique de P43.2 n'est pas réputée conforme ; une correction technique distincte et une stratégie de traitement des produits existants sont nécessaires. R44 reste ouvert. Voir [audit v0.56](../03_RAPPORTS_AUDIT/AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.56.md) et le [rapport source P43.2](../03_RAPPORTS_AUDIT/RAPPORT_P43_2_TVA_PRIX_RESPONSIVE_PM2_v1.0.md).
 
 ## Clarification PO TVA — règle fonctionnelle courante
 
