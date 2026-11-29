@@ -74,3 +74,25 @@ Une pièce supplémentaire précise le périmètre des professionnels pharmaceut
 **Portée limitée :** ces dispositions étayent que les pharmaciens sont soumis au secret professionnel et éclairent l'article 63 de la loi 2004-63. Elles ne démontrent pas à elles seules que les préparateurs, autres salariés, agents informatiques APEX, hébergeurs ou prestataires OCR/LLM sont des personnes soumises « en raison de leur fonction » au secret professionnel au sens de cet article. Ce point reste à faire confirmer par l'INPDP et un juriste ; ne pas assimiler automatiquement tous les collaborateurs de l'officine ou de l'éditeur aux pharmaciens.
 
 **Conséquence R1/R19/R37/R52 :** ajouter le pharmacien au périmètre des personnes explicitement soumises au secret professionnel ; obtenir la qualification juridique distincte des autres catégories de personnel et des agents/sous-traitants APEX. Aucun statut R n'est modifié.
+
+
+## 7. Complément décisif — procédure INPDP santé et transfert (30/11/2026)
+
+Deux ressources directement publiées par l'INPDP précisent la procédure administrative à suivre :
+
+1. **Manuel de procédures INPDP, octobre 2021** : https://www.inpdp.tn/Manuel_procedures_INPDP.pdf
+   - Le manuel reconnaît lui-même que certains textes législatifs et réglementaires présentent des imprécisions ou contradictions, et que certaines étapes sont organisées par la pratique de l'Instance (§ introductif, p. 4 ; PDF lignes 77–80).
+   - Il reproduit la procédure déclaration/autorisation et l'article 11 du décret 2007-3004 (PDF lignes 315–385).
+   - Il prévoit un dossier spécifique d'autorisation de traitement des données de santé et les pièces justificatives à joindre selon le cas : document/accusé de la DPM lorsque requis, pièces de recherche/éthique si applicables, information et consentement, et charte éthique des employés traitant des données de santé (PDF lignes 464–480).
+   - Le manuel précise que, publié au public, il lie l'INPDP dans l'application de ses procédures (PDF lignes 97–98). Il date d'octobre 2021 : demander confirmation que les formulaires et modalités n'ont pas changé depuis.
+2. **Formulaire officiel INPDP « Demande d'autorisation préalable au traitement de données de santé »** : https://www.inpdp.tn/sante.pdf
+   - L'intitulé identifie une demande d'autorisation préalable (PDF p. 1, lignes 2–4) et précise qu'il doit impérativement être joint à la déclaration de traitement des données personnelles (PDF p. 1, lignes 28–29).
+   - Il demande des informations sur responsables, sous-traitants, personnes concernées, données, finalités, durées, équipements, serveurs locaux/distants, destinataires, accès, sauvegarde, destruction, intrusion, journalisation, chiffrement, intégrité et sécurité du transport (PDF p. 1–4, lignes 30–113).
+   - Il contient une déclaration sur l'honneur concernant notamment la nationalité tunisienne, l'absence d'antécédents et la résidence des responsables/sous-traitants (PDF p. 4, lignes 124–130).
+3. **Formulaire officiel INPDP « Demande d'autorisation préalable de transfert de données vers l'étranger »** : https://www.inpdp.tn/transfert.pdf
+   - Le formulaire est expressément une demande préalable de transfert vers l'étranger (PDF p. 1, lignes 2–4) ; il identifie le destinataire, le pays, la nature du partenaire (filiale, sous-traitant, partenaire), les catégories de données transférées et les garanties (PDF p. 1–2, lignes 16–26 et 58–68).
+   - Il demande une déclaration sur l'honneur relative notamment à la nationalité tunisienne, à la résidence et à l'absence d'antécédents pour les acteurs visés (PDF p. 2, lignes 40–55).
+
+**Conclusion opérationnelle affinée :** pour un traitement PHARM'OS portant sur des données de santé, le dossier administratif INPDP à préparer comprend au minimum la déclaration générale et le formulaire spécifique de demande d'autorisation santé, ce dernier étant explicitement annoncé comme devant être joint à la déclaration. Pour tout transfert de données personnelles à l'étranger, un formulaire distinct d'autorisation préalable existe. Cette procédure publiée est plus précise que l'hypothèse initiale « déclaration/autorisation ». Elle ne signifie pas que PHARM'OS a déjà déposé ou obtenu ces autorisations ; le formulaire en vigueur, les pièces exactes, le traitement de dispensation en officine et les acteurs admissibles doivent être confirmés directement auprès de l'INPDP.
+
+**Conséquence de conception :** le formulaire santé constitue une checklist officielle de cadrage à intégrer au dossier de conformité (flux, sous-traitants, serveurs distants, destinataires, sauvegarde, destruction, journalisation, chiffrement, authentification). L'application des articles 22 et 63 aux agents non pharmaciens et prestataires APEX reste à instruire. R1/R10/R16/R22/R52/R53/R55 restent ouverts.
