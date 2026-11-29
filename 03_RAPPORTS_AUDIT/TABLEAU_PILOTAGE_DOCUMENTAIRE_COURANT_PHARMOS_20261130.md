@@ -42,7 +42,7 @@ Ce tableau est la vue de travail unique pour éviter de suivre séparément des 
 | PD-03 | Dossier v1.1 et README | PARTIELLEMENT TRAITÉ — README actualisé, dossier historique conservé |
 | PD-04 | Grilles d'arbitrage | OUVERT — matrice PO courante utilisée ; ne pas confondre cela avec la clôture du PD |
 | PD-05 | Schéma détaillé par lot | OUVERT — livrable ultérieur, seulement après choix technique et autorisation |
-| PD-06 | Sources juridiques | OUVERT — collecte officielle rattachée aux R |
+| PD-06 | Sources juridiques | OUVERT — premier dossier protection des données publié (loi 2004-63 / décret 2007-3004) ; interprétation INPDP/juriste requise et autres domaines juridiques à collecter |
 | PD-07 | Maquettes par format | OUVERT — livrable design ultérieur |
 | PD-08 | Documents contractuels | OUVERT — rédaction juridique nécessaire |
 
@@ -62,10 +62,11 @@ Le registre cite `PT-16`, `PO-01` et `HAR-36` dans ses notes, mais ne fournit pa
 
 ## 6. Chantiers documentaires prioritaires — ordre de traitement
 
-1. **Concordance des arbitrages ARB-04 à ARB-14** avec les décisions PO postérieures : repérer ce qui est déjà tranché, ce qui est supersédé et ce qui exige réellement un arbitrage ; aucune question redondante ne sera remontée au PO.
-2. **Traçabilité R1–R22 / EXT03** : première tranche publiée (preuves officielles attendues, interlocuteurs, dépendances et garde-fous). R1–R22 restent ouverts. **Traçabilité R1–R55 publiée en quatre tranches et contrôlée** : 55/55 identifiants présents une fois, aucun manque/doublon ; dépendances transversales et décisions PO rapprochées. Étape suivante : collecte des sources officielles priorisées (PD-06 reste ouvert) ; aucun statut R n'est fermé.
-3. **Consolidation des suivis HAR/QPF/VEF** : conserver les statuts historiques, isoler les reliquats non résolus et identifier les pièces sources manquantes.
-4. **Dossier de validation formelle des extensions et des contrats** : seulement après réconciliation documentaire ; aucune approbation globale implicite.
+1. **Concordance ARB-04 à ARB-14** : publiée ; les couvertures partielles, sujets supersédés et questions réellement ouvertes sont distingués. Aucun arbitrage PO nouveau demandé.
+2. **Traçabilité R1–R55** : publiée en quatre tranches et contrôlée ; 55/55 identifiants présents une fois, aucun manque/doublon. Les 55 points restent ouverts.
+3. **Sources juridiques officielles** : premier dossier protection des données publié (loi 2004-63, décret 2007-3004). Priorité à l'interprétation INPDP/juriste sur données de santé, sous-traitance, agents, transferts internationaux et destruction ; PD-06 reste ouvert.
+4. **Consolidation des suivis HAR/QPF/VEF** : conserver les statuts historiques, isoler les reliquats non résolus et identifier les pièces sources manquantes.
+5. **Validation formelle des extensions et contrats** : après réconciliation documentaire ; aucune approbation globale implicite.
 
 ## 7. Garde-fous inchangés
 
