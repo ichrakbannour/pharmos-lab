@@ -64,13 +64,13 @@ Le registre cite `PT-16`, `PO-01` et `HAR-36` dans ses notes, mais ne fournit pa
 
 1. **Concordance ARB-04 à ARB-14** : publiée ; les couvertures partielles, sujets supersédés et questions réellement ouvertes sont distingués. Aucun arbitrage PO nouveau demandé.
 2. **Traçabilité R1–R55** : publiée en quatre tranches et contrôlée ; 55/55 identifiants présents une fois, aucun manque/doublon. Les 55 points restent ouverts.
-3. **Sources juridiques officielles** : trois dossiers publiés — protection des données, prescription/dispensation et fiscalité/prix. La source officielle du Ministère des Finances indique 6 % pour les médicaments (et suspension dans certains cas), en contradiction avec le préremplissage PO de 7 % : arbitrage PO requis avant toute qualification de taux légal. Reste aussi à valider SaaS/agents, les listes à jour et l'équivalence numérique des registres ; PD-06 reste ouvert.
+3. **Sources juridiques officielles** : trois dossiers publiés — protection des données, prescription/dispensation et fiscalité/prix. L'article 43 de la loi de finances 2018 confirme le relèvement général de 6 % à 7 % ; la FAQ 6 % est historique. Le 7 % PO est cohérent ; restent à qualifier les suspensions/exceptions par position tarifaire et à vérifier le Code TVA 2026. Reste aussi à valider SaaS/agents, les listes à jour et l'équivalence numérique des registres ; PD-06 reste ouvert.
 4. **Consolidation des suivis HAR/QPF/VEF** : conserver les statuts historiques, isoler les reliquats non résolus et identifier les pièces sources manquantes.
 5. **Validation formelle des extensions et contrats** : après réconciliation documentaire ; aucune approbation globale implicite.
 
 ## 7. Garde-fous inchangés
 
-- **R44 — arbitrage PO requis :** le paramétrage métier 7 % par défaut est conservé comme décision historique, mais la FAQ officielle du Ministère des Finances indique 6 % pour les médicaments depuis le 01/01/2016 et une suspension dans certains cas. Aucun changement de valeur n'est fait sans arbitrage PO et validation fiscale.
+- **R44 — taux PO 7 % corroboré :** l'article 43 de la loi 2017-66 relève de 6 % à 7 % les taux concernés à compter du 01/01/2018 ; la FAQ affichant 6 % est historique. R44 reste ouvert pour les exceptions/suspensions et la validation par position tarifaire ; aucune modification du taux PO.
 
 - Matrice PO v1.3.5 et clarifications PO datées prévalent sur les propositions historiques.
 - Les conventions privées sont dans le modèle option B, mais aucune n'est active par défaut ; le périmètre opérationnel ne doit pas être extrapolé. CNAM/mutuelles en tiers payant restent hors V1.
