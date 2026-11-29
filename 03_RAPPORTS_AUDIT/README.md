@@ -197,3 +197,6 @@ Les dossiers R50 et R52–R55 ont été complétés après vérification des for
 ### Addendum de baseline — conception v1.2.16 absente du dépôt (30/11/2026)
 
 - [Écart de baseline du dossier de conception v1.2.16](ADDENDUM_BASELINE_CONCEPTION_V1_2_16_ARCHIVE_20261130.md) — la copie GitHub est v1.2.1 ; l'archive source complète contient v1.2.16, dernière version retrouvée au 23/11/2026. La v1.2.16 ne change que l'identification par rapport à v1.2.15, mais la v1.2.15 inclut les décisions et harmonisations de novembre absentes de v1.2.1. **La copie complète v1.2.16 est absente de GitHub** ; aucune version n'a été écrasée.
+
+
+**Précision juridique R50/R52–R55 :** L'article 8 prévoit que les demandes d'autorisation contiennent une déclaration selon laquelle les conditions de l'article 22 sont réunies ; l'article 16 écarte certains articles pour le traitement RH employeur (dont 7 et 8), mais n'énumère pas l'article 22. Le texte du ministère de la Justice (JORT n°61/2004, art. 8, 16, 22) impose donc de clarifier l'application des conditions de nationalité tunisienne, résidence et absence d'antécédents aux représentants, agents, sous-traitants et sous-traitants ultérieurs. Une interprétation INPDP écrite est requise ; aucune conformité individuelle n'est présumée. Voir les dossiers R50 et R52–R55 pour les liens vers la source primaire et les questions de portée.
