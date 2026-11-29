@@ -42,7 +42,7 @@ Ce tableau est la vue de travail unique pour éviter de suivre séparément des 
 | PD-03 | Dossier v1.1 et README | PARTIELLEMENT TRAITÉ — README actualisé, dossier historique conservé |
 | PD-04 | Grilles d'arbitrage | OUVERT — matrice PO courante utilisée ; ne pas confondre cela avec la clôture du PD |
 | PD-05 | Schéma détaillé par lot | OUVERT — livrable ultérieur, seulement après choix technique et autorisation |
-| PD-06 | Sources juridiques | OUVERT — dossier initial comprenant loi 2004-63, décret 2007-3004, manuel/formulaires INPDP santé et transfert, code déontologie pharmaceutique ; procédure repérée, application SaaS/agents à confirmer et autres domaines juridiques à collecter |
+| PD-06 | Sources juridiques | OUVERT — deux dossiers initiaux : protection des données (loi 2004-63, décret 2007-3004, manuel/formulaires INPDP) et prescription/dispensation (lois 73-55, 69-54, 2009-30, arrêté 2008, répertoire ANMPS 2024) ; applications SaaS, corpus à jour, registres numériques et autres domaines à confirmer |
 | PD-07 | Maquettes par format | OUVERT — livrable design ultérieur |
 | PD-08 | Documents contractuels | OUVERT — rédaction juridique nécessaire |
 
@@ -64,7 +64,7 @@ Le registre cite `PT-16`, `PO-01` et `HAR-36` dans ses notes, mais ne fournit pa
 
 1. **Concordance ARB-04 à ARB-14** : publiée ; les couvertures partielles, sujets supersédés et questions réellement ouvertes sont distingués. Aucun arbitrage PO nouveau demandé.
 2. **Traçabilité R1–R55** : publiée en quatre tranches et contrôlée ; 55/55 identifiants présents une fois, aucun manque/doublon. Les 55 points restent ouverts.
-3. **Sources juridiques officielles** : dossier initial protection des données complété avec manuel et formulaires INPDP santé/transfert, ainsi que code de déontologie pharmaceutique. La voie administrative santé est identifiée (déclaration + demande d'autorisation santé jointe) ; restent à confirmer le traitement PHARM'OS, les agents/sous-traitants, l'article 22 et les modalités de destruction ; PD-06 reste ouvert.
+3. **Sources juridiques officielles** : deux dossiers publiés — protection des données (procédure INPDP santé/transfert identifiée) et prescription/dispensation (ordonnances, substitution, substances réglementées, ordonnanciers). Priorité : avis INPDP/juriste sur SaaS et agents ; actualisation des listes ANMPS/tableaux et validation de l'équivalence numérique des registres ; autres domaines à collecter. PD-06 reste ouvert.
 4. **Consolidation des suivis HAR/QPF/VEF** : conserver les statuts historiques, isoler les reliquats non résolus et identifier les pièces sources manquantes.
 5. **Validation formelle des extensions et contrats** : après réconciliation documentaire ; aucune approbation globale implicite.
 
