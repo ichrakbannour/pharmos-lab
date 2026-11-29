@@ -98,3 +98,8 @@ L'audit documentaire global pourra être déclaré **terminé** lorsque :
 ### Complément R51 — veille PCT actualisée au 30/11/2026
 
 Le jeu Idaraty associé à la circulaire PCT 2026/30 (306 lignes, juillet) n'est pas le dernier état : le SPOT répertorie les circulaires 47/2026 (30/10), 48/2026 (06/11) et 49/2026 (novembre). Les 47/48 portent des mises à jour de références/prix ; la 49 est un avis de retrait de lots. Les circulaires PCT 34/2026 et 36/2026 montrent respectivement un changement de code PCT et un périmètre vétérinaire distinct. Une grille consolidée complète, les originaux 47/48/49 et la hiérarchie officielle des mises à jour restent à obtenir. **R51 reste ouvert** ; aucun prix importé ou validé, aucun statut R modifié. Détails et sources dans le [dossier R44/R51](DOSSIER_SOURCES_FISCALITE_PRIX_R44_R51_20261130.md).
+
+
+### Complément documentaire R42/R43/R45/R46 (30/11/2026)
+
+Dossier publié : [sources référentiels, immobilisations et comptabilité](${dossier}). R42 : les sources ANMPS 2025 confirment des catégories et traçabilités spécifiques pour les dispositifs médicaux, mais pas une matrice complète de vente officinale/vigilance. R43 : AMM DPM 07/10/2026 et répertoire génériques ANMPS janvier 2024 sont distincts ; licence ATC/DDD non confirmée. R45 : seuil fiscal 500 TND confirmé par note DGI 2/2019, sans équivalence automatique avec une règle comptable d'expense ; NC 05 impose une analyse distincte. R46 : loi 96-112 et NC 01 précisent le chemin de révision et les exigences des journaux informatisés ; le schéma/export PHARM'OS n'est pas validé. **R42/R43/R45/R46 restent ouverts.**
