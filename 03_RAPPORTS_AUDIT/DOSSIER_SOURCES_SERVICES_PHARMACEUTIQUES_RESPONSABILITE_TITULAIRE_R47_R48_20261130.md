@@ -19,7 +19,8 @@
    - Art. 6 : chaque injection/vaccination est inscrite dans un registre spécial coté et paraphé par le pharmacien inspecteur ; mentions expressément prévues : identité du médecin prescripteur, identité du malade, médicament ou vaccin utilisé et mode d'injection/vaccination.
    - L'arrêté abroge les dispositions antérieures contraires, notamment l'arrêté du 27 juillet 1974.
 3. **DPM — réglementation de la pharmacie privée** : https://dpm.tn/accueil/reglementation/28-banner/168-reglementation-de-la-pharmacie-privee ; elle référence notamment la loi 73-55, la loi 2010-30 et le décret 75-835 portant code de déontologie.
-4. **Code de déontologie pharmaceutique**, décret n° 75-835 du 14 novembre 1975, texte diffusé par le CNOPT : https://cnopt.tn/wp-content/uploads/2023/07/code-de-deontologie.pdf
+4. **Loi n° 2010-30 du 7 juin 2010**, JORT n°47 du 11 juin 2010, PDF hébergé par la DPM : https://dpm.tn/images/pdf/texte/loi-2010-30.pdf. Son article unique modifie l'alinéa premier de l'article 31 bis de la loi 73-55 (dons de médicaments par les associations) ; elle ne modifie pas les articles 13, 15 ou 17 évoqués dans le présent dossier. La version consolidée 73-55 diffusée par le CNOPT/DPM est datée de décembre 2013 et son en-tête ne recense pas cette modification de 2010 ; les articles professionnels utilisés ici ne sont toutefois pas ceux modifiés par la loi 2010-30.
+5. **Code de déontologie pharmaceutique**, décret n° 75-835 du 14 novembre 1975, texte diffusé par le CNOPT : https://cnopt.tn/wp-content/uploads/2023/07/code-de-deontologie.pdf
    - Art. 12 : exercice personnel ; le pharmacien prépare/délivre lui-même ou surveille attentivement l'exécution des actes pharmaceutiques qu'il n'accomplit pas.
    - Art. 14 : l'officine ne doit pas rester ouverte si le pharmacien est incapable d'exercer personnellement et ne se fait pas remplacer conformément aux règles.
 
