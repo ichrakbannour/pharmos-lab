@@ -1,3 +1,5 @@
+- **[Audit documentaire global v0.69](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.69.md)** — 29/11/2026 ; intégration sélective dans EXT06 des spécifications W4-D, W13–W15, CP1–CP13, EX1–EX11, MT1–MT11, G25 et MO1–MO10 ; matrice PO préservée, moteur non choisi, tests non exécutés.
+
 - **[Audit documentaire global v0.68](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.68.md)** — 29/11/2026 ; comparaison détaillée EXT02 v1.0.6 / EXT05 v1.0.7 avec les copies publiées ; rétablissement documentaire des annotations PO QPF et alertes RH omises ; priorité des décisions D74/D75 et PO du 20/11.
 
 - **[Audit documentaire global v0.67](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.67.md)** — 29/11/2026 ; provenance complète de l'archive source (1 917 entrées), versions EXT02/EXT04/EXT05/EXT06, registre R1–R55 retrouvé, couverture EXT06 v1.1.6 et correction du constat de provenance EXT04. Voir aussi l'[addendum de réconciliation détaillée EXT06](../02_EXTENSIONS/EXT06_ADDENDUM_RECONCILIATION_SOURCE_V1_1_6_MATRICE_PO_V1_3_5_20261129.md).
