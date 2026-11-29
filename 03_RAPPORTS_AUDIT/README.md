@@ -1,3 +1,5 @@
+- **[Contrôle de cohérence des matrices R1–R55](CONTROLE_COHERENCE_MATRICES_R1_R55_20261130.md)** — 30/11/2026 ; contrôle de couverture : 55/55 identifiants présents une fois, aucun manquant/doublon ; dépendances transversales et limites de preuve explicitées ; aucun point R fermé.
+
 - **[Traçabilité réglementaire R42–R55 / EXT06 et transversal](TRA%C3%87ABILITE_REGLEMENTAIRE_R42_R55_EXT06_TRANSVERSAL_20261130.md)** — 30/11/2026 ; cartographie des preuves attendues pour référentiels, fiscalité, comptabilité, services, gouvernance, données et On-Prem ; R42–R55 maintenus ouverts.
 
 - **[Traçabilité réglementaire R34–R41 / EXT05](TRA%C3%87ABILITE_REGLEMENTAIRE_R34_R41_EXT05_20261130.md)** — 30/11/2026 ; preuves officielles, interlocuteurs et dépendances pour retours, réglementés, délégations, avoirs et remboursements ; R34–R41 maintenus ouverts.
