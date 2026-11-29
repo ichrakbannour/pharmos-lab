@@ -87,7 +87,7 @@ Aucun jeton ou mécanisme technique particulier n'est réputé choisi ou implém
 
 Le complément R0 du 28/11 §7 rapporte un relevé de l'environnement Genspark d'origine `/home/user/webapp`, distinct du bac à sable ChatGPT. Au moment du relevé :
 
-- dépôt main propre, HEAD `f59b1e9dcf7ba752ad6dd4b3ed8f0ca96a054954) ;
+- dépôt main propre, HEAD `f59b1e9dcf7ba752ad6dd4b3ed8f0ca96a054954` ;
 - Node v22.23.4, npm 10.9.9, dépendances racine présentes ;
 - mémoire disponible en baisse de 582 488 à 548 696 kB ;
 - disque libre 841 448 puis 841 444 Ko, sous le seuil de lancement P86 de 1 000 000 Ko ;
