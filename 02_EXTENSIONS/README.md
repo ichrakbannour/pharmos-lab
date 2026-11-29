@@ -14,6 +14,10 @@ Les fichiers présents sont des versions de conception/proposition. Leur présen
 
 La [décision PO du 20/11/2026](../04_DECISIONS_PO/DECISION_PO_GOUVERNANCE_ADMIN_PHARMACIEN_TITULAIRE_20261120.md) prévaut sur les formulations incompatibles des extensions antérieures : l'ADMIN titulaire corrige/annule ses propres opérations sans approbation tierce ; les collaborateurs exécutent immédiatement dans leurs permissions explicites ; un collaborateur ne corrige/annule sa propre opération que si la permission correspondante lui a été attribuée préalablement et explicitement ; le remplaçant temporaire ne reçoit aucun pouvoir ADMIN implicite. Les noms et découpages de permissions, leur portée et leur durée restent à préciser. Aucun D87 n'est créé. Voir [audit v0.53](../03_RAPPORTS_AUDIT/AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.53.md).
 
+## Écart de couverture TVA à réconcilier
+
+Le rapport et le code P43.2 retrouvés dans l'archive appliquent le défaut 7 % uniquement à `MEDICAMENT` et `PARAPHARMACIE`, et refusent la vente des autres familles sans taux manuel. La clarification PO du 27/11 vise le champ de chaque produit et un préremplissage initial à 7 %. **La règle PO prévaut** : la restriction historique de P43.2 n'est pas réputée conforme ; une correction technique distincte et une stratégie de traitement des produits existants sont nécessaires. R44 reste ouvert. Voir [audit v0.55](../03_RAPPORTS_AUDIT/AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.55.md).
+
 ## Clarification PO TVA — règle fonctionnelle courante
 
 La référence est la [clarification PO TVA du 27/11/2026](../04_DECISIONS_PO/CLARIFICATION_PO_TVA_20261127.md), qui prévaut sur la formulation historique « aucun taux par défaut » d'EXT06 v1.1 et de ses versions d'archive :
