@@ -56,9 +56,15 @@ La concordance détaillée des ARB-04 à ARB-14 avec les décisions PO postérie
 - **ARB-04 à ARB-14** : propositions/questions du registre historique. À confronter aux décisions PO postérieures avant de demander un nouvel arbitrage ; notamment les sujets d'accès Super Admin, licence, accès distant, titulaire/ADMIN, code initial, services et ordre d'intégration.
 - **PT-01 à PT-13** : descriptions de prototypes, pas preuves de fonctionnement ni résultats de tests. Leur exécution relève d'une autorisation technique distincte.
 
-### Références historiques non définies dans le tableau de synthèse
+### Références hors du décompte R1–R55 — définitions retrouvées
 
-Le registre cite `PT-16`, `PO-01` et `HAR-36` dans ses notes, mais ne fournit pas de fiche de définition courante permettant d'en établir le périmètre et le critère de sortie. Ils restent **à retrouver dans leur source primaire ou à marquer non exploitables** ; aucune tâche ou clôture ne leur est attribuée ici.
+Le registre R1–R55 ne compte pas `PT-16`, `PO-01` et `HAR-36` parmi ses 55 points. Le contrôle de l'archive source complète a toutefois retrouvé leurs définitions ; ils ne sont donc pas « sans définition » :
+
+- **PT-16** : complément facultatif de prototype sur la concurrence de plusieurs postes vendant le dernier lot FEFO ; conditionné par l'acceptation écrite A-PRO-17. Aucun test exécuté.
+- **PO-01** : question de gouvernance sur la liste exacte des décisions réservées au PO ; les cases des options de C1 sont vides, donc aucune décision ou délégation n'est acquise.
+- **HAR-36** : reliquat de conception sur l'exclusion du stock reçu non affecté du vendable, sous DSP-15.5/D76 ; ouvert, sans arbitrage PO requis a priori.
+
+Voir [l'addendum de réconciliation](ADDENDUM_RECONCILIATION_PT16_PO01_HAR36_20261130.md) et le [manifeste des sources d'archive](../07_SOURCES_ORIGINALES/MANIFESTE_COMPLEMENTS_ARCHIVE_SOURCE_EXPORT_20261127.md). Ces références restent distinctes du décompte R1–R55 et ne sont ni fermées ni reclassées.
 
 ## 6. Chantiers documentaires prioritaires — ordre de traitement
 
