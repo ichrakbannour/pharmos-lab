@@ -1,5 +1,9 @@
 - **[Audit documentaire global v0.57](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.57.md)** — 29/11/2026 ; rapprochement ciblé conception v1.2.16 / PO v1.3.5 / P92 ; ambiguïté de canonisation des deux fichiers EXT06.
 
+- **[Audit documentaire global v0.58](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.58.md)** — 29/11/2026 ; résolution de la canonisation EXT06 par historique Git ; README Extensions corrigé.
+
+- **[Audit documentaire global v0.57](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.57.md)** — 29/11/2026 ; rapprochement ciblé conception v1.2.16 / PO v1.3.5 / P92 ; ambiguïté EXT06 ensuite résolue par v0.58.
+
 - **[Audit documentaire global v0.56](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.56.md)** — 29/11/2026 ; rectification P43.2 : suite complète relancée en P43.2-B, 975/971/4 ; publication du rapport source.
 
 - **[Audit documentaire global v0.55](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.55.md)** — 29/11/2026 ; écart entre TVA PO « chaque produit / 7 % » et P43.2 limité à deux types ; traçabilité des permissions correction/annulation ; tests historiques P43.2 non relancés après corrections.
