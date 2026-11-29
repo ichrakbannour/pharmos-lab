@@ -1,3 +1,5 @@
+- **[Tableau de pilotage documentaire courant PHARM’OS](TABLEAU_PILOTAGE_DOCUMENTAIRE_COURANT_PHARMOS_20261130.md)** — 30/11/2026 ; vue consolidée R1–R55, PD, ARB, PT, HAR/QPF et VEF ; distingue les compteurs historiques, les arbitrages supersédés et les validations encore absentes. Aucun statut ni GO technique modifié.
+
 - **[Contrôle d’intégrité du registre R1–R55 et de ses références](CONTROLE_INTEGRITE_REGISTRE_R1_R55_ET_REFERENCES_20261129.md)** — 29/11/2026 ; relève les références historiques PT-16/PO-01/HAR-36 non définies dans le registre, distingue le comptage historique des suivis courants et maintient tous les statuts et réserves.
 
 - **[Synthèse de cohérence transversale EXT02–EXT06](SYNTHESE_COHERENCE_TRANSVERSALE_EXT02_EXT06_20261129.md)** — 29/11/2026 ; règles communes, hiérarchie documentaire et points fonctionnels/réglementaires à préserver ; aucun arbitrage ou GO nouveau.
