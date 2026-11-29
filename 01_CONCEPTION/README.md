@@ -25,7 +25,7 @@ Les cinq livrables complémentaires cités dans l'en-tête du dossier v1.2.1 ont
 
 ## Règle de lecture
 
-La v1.2.1 est la version consolidée la plus récente retrouvée dans les sources actuellement accessibles, mais elle précède les décisions stock P81–P91 de novembre. Elle est archivée ici comme source de référence historique, **pas déclarée automatiquement comme dossier actif**.
+La v1.2.1 est la version actuellement copiée dans GitHub. Une version ultérieure du dossier maître, v1.2.16 du 23/11/2026, a été retrouvée dans l'archive source du 27/11 ; elle n'est pas encore copiée individuellement dans ce dépôt et reste explicitement **soumise à validation humaine — non validée dans son ensemble**. La v1.2.16 hérite de compléments documentaires des versions v1.2.2 à v1.2.15 ; elle ne doit donc pas être confondue avec la seule correction de titre/pied de page propre à v1.2.16. Voir [audit v0.51](../03_RAPPORTS_AUDIT/AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.51.md). La v1.2.1 demeure une source historique conservée, **pas déclarée automatiquement comme dossier actif**.
 
 Avant de la promouvoir comme conception active, il faut :
 1. réconcilier ses règles avec la matrice D1–D86 v1.3.5 et les addenda PO datés ;
