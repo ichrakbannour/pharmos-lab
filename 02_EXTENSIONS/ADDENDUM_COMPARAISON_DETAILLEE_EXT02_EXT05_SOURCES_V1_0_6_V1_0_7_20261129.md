@@ -104,5 +104,5 @@ Pour les décisions et statuts actuels, appliquer l'ordre suivant :
 - **§7.7** : journée comptable distincte des sessions ; sessions multiples par journée ; blocages de clôture ; traitement et traçabilité des écarts `A_REGULARISER` ; délégation nominative et révocable de la régularisation ; règle du solde physique des espèces et limites QPF-19 / HAR-37.
 - **§9.4** : niveaux d'alertes E, cycle de vie F, prise en charge/clôture, accès I et points non tranchés.
 
-La copie EXT02 courante fait désormais **866 lignes**, Git blob `64e88e3c42bffc5d01e222c77168d96ffafd9603`. Les ajouts sont une intégration de décisions PO déjà présentes dans la source v1.0.6 ; ils ne créent aucune décision D, permission, table ou colonne. D17–D26 restent proposées. QPF-19 et les questions d'alertes non tranchées restent ouvertes.
+La copie EXT02 courante fait désormais **872 lignes**, Git blob `58084f812f55bac8fb25302f051db2cb531730f0`. Les ajouts sont une intégration de décisions PO déjà présentes dans la source v1.0.6 ; ils ne créent aucune décision D, permission, table ou colonne. D17–D26 restent proposées. QPF-19 et les questions d'alertes non tranchées restent ouvertes.
 
