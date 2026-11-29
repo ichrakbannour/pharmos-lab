@@ -6,6 +6,7 @@
 
 - **[Dossier de sources juridiques — protection des données](DOSSIER_SOURCES_PROTECTION_DONNEES_R1_R10_R16_R20_R22_R52_R53_R55_20261130.md)** — 30/11/2026 ; loi 2004-63, décret 2007-3004, manuel et formulaires INPDP santé/transfert, code de déontologie pharmaceutique ; procédure de dépôt identifiée, application au SaaS PHARM'OS et qualification des agents à confirmer, aucun R fermé.
 
+- **[Dossier de sources — services pharmaceutiques et responsabilité du titulaire R47/R48](DOSSIER_SOURCES_SERVICES_PHARMACEUTIQUES_RESPONSABILITE_TITULAIRE_R47_R48_20261130.md)** — loi 73-55, injections/vaccinations et registre spécial, assistance/remplacement, distinction titulaire/gérant/assistant/remplaçant ; R47/R48 ouverts.
 - **[Dossier de sources — référentiels, immobilisations et comptabilité R42/R43/R45/R46](DOSSIER_SOURCES_REFERENTIELS_IMMOBILISATIONS_COMPTABILITE_R42_R43_R45_R46_20261130.md)** — 30/11/2026 ; catégories ANMPS/DM, AMM et génériques, ATC/DDD et droits, seuil fiscal 500 TND, NC 05, loi 96-112 et NC 01 ; R42/R43/R45/R46 ouverts.
 
 - **[Contrôle de cohérence des matrices R1–R55](CONTROLE_COHERENCE_MATRICES_R1_R55_20261130.md)** — 30/11/2026 ; contrôle de couverture : 55/55 identifiants présents une fois, aucun manquant/doublon ; dépendances transversales et limites de preuve explicitées ; aucun point R fermé.
