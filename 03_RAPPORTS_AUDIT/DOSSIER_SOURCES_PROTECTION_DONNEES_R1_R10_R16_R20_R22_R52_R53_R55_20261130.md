@@ -61,3 +61,16 @@
 **Source officielle de la loi identifiée ; corpus d'application partiellement identifié ; interprétation PHARM'OS non acquise.** Les décrets 2007-3003/3004 sont référencés par l'INPDP ; le texte consulté du décret 3004 fournit des exigences concrètes à intégrer au dossier. La tension loi/décret sur l'autorisation du traitement de données de santé, l'application de l'article 22 aux agents/sous-traitants et les modalités de destruction de l'article 45 nécessitent une réponse écrite de l'INPDP et un avis juridique.
 
 **R1, R5, R10, R16, R20, R22, R29, R50, R52, R53 et R55 restent OUVERTS.** Aucun statut R n'est modifié ; aucune autorisation n'est réputée obtenue.
+
+
+## 6. Complément de source — secret professionnel pharmaceutique
+
+Une pièce supplémentaire précise le périmètre des professionnels pharmaceutiques :
+
+- La page officielle DPM « Réglementation de la Pharmacie Privée » référence la loi n° 73-55 du 3 août 1973 organisant les professions pharmaceutiques, telle que modifiée, et le décret n° 75-835 du 14 novembre 1975 portant code de déontologie pharmaceutique : https://dpm.tn/accueil/reglementation/28-banner/168-reglementation-de-la-pharmacie-privee
+- Le texte du code de déontologie hébergé par le Conseil national de l'Ordre des pharmaciens indique à l'article 10 que le secret professionnel s'impose à tous les pharmaciens, sauf dérogations légales ; l'article 1 rend le code applicable aux pharmaciens inscrits au tableau : https://cnopt.tn/wp-content/uploads/2023/07/code-de-deontologie.pdf
+- L'article 12 du même code précise l'exercice personnel de la pharmacie et la surveillance attentive par le pharmacien de tous les actes pharmaceutiques qu'il n'accomplit pas lui-même.
+
+**Portée limitée :** ces dispositions étayent que les pharmaciens sont soumis au secret professionnel et éclairent l'article 63 de la loi 2004-63. Elles ne démontrent pas à elles seules que les préparateurs, autres salariés, agents informatiques APEX, hébergeurs ou prestataires OCR/LLM sont des personnes soumises « en raison de leur fonction » au secret professionnel au sens de cet article. Ce point reste à faire confirmer par l'INPDP et un juriste ; ne pas assimiler automatiquement tous les collaborateurs de l'officine ou de l'éditeur aux pharmaciens.
+
+**Conséquence R1/R19/R37/R52 :** ajouter le pharmacien au périmètre des personnes explicitement soumises au secret professionnel ; obtenir la qualification juridique distincte des autres catégories de personnel et des agents/sous-traitants APEX. Aucun statut R n'est modifié.
