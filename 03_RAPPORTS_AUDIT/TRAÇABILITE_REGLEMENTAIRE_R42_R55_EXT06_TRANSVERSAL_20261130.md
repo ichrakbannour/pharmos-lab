@@ -43,3 +43,8 @@
 Pour chaque évolution de statut : texte exact, article/annexe, version, date d'effet, source officielle vérifiable, champ d'application, exceptions, réponse écrite si interprétation nécessaire, contrat concerné et conséquence fonctionnelle validée séparément par le PO.
 
 **Conclusion : R42 à R55 restent OUVERTS.** Les décisions D72, D78, D80, D83, D84, D75 et la clarification TVA sont préservées comme décisions produit, non comme validations externes. Aucun avis juridique, fiscal, comptable, INPDP, DPM, Ordre, contrat ou GO technique n'est acquis.
+
+
+## Complément de source — données, accès, suppression et On-Prem (30/11/2026)
+
+Le [Dossier sources protection des données](DOSSIER_SOURCES_PROTECTION_DONNEES_R1_R10_R16_R20_R22_R52_R53_R55_20261130.md) identifie les articles 18–26, 31–40, 45, 51–52 et 62–65 de la loi organique 2004-63 ainsi que le décret 2007-3004. Les questions relatives aux agents/sous-traitants, transferts, sécurité, accès, cessation et destruction exigent une position écrite INPDP/juriste. D72/D78/D80/D83/D84 et les décisions PO restent des règles produit, non des validations externes ; R50/R52/R53/R55 restent ouverts.
