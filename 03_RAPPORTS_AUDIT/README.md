@@ -172,3 +172,8 @@ Ce dossier centralise les rapports de missions, audits, tests, anomalies, correc
 ### Dossier R49 — annulations, journée d'exploitation et clôture (30/11/2026)
 
 - [Sources R49 : annulations, date fiscale, journée d'exploitation et clôture](DOSSIER_SOURCES_ANNULATIONS_JOURNEE_EXPLOITATION_CLOTURE_R49_20261130.md) — date d'opération et numérotation continue ; facture globale quotidienne de certaines ventes de détail ; chronologie comptable ; abrogation de l'ancien état TVA sur affaires annulées ; limites du décret caisse 2019-1126 ; extension facture électronique 2026 ; distinction stricte entre D75 et date fiscale. **R49 reste ouvert**, VEF-07/VEF-12 non obtenues.
+
+
+### Dossier R50 — paie, données personnelles et agrégats multi-officines (30/11/2026)
+
+- [Sources R50 : paie, données personnelles et agrégats multi-officines](DOSSIER_SOURCES_PAIE_DONNEES_PERSONNELLES_AGREGATS_MULTIOFFICINES_R50_20261130.md) — analyse de l'article 16 de la loi 2004-63 (exception conditionnelle employeur), sous-traitance, communication au propriétaire, agrégats réidentifiables, transferts étrangers, bulletins/livre de paie et conservation. **R50 reste ouvert** ; VEF-10 non obtenue.
