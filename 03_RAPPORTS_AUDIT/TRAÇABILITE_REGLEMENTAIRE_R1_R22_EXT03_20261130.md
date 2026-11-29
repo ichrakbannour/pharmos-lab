@@ -62,3 +62,8 @@ Avant de proposer la clôture d'un point, joindre au dossier :
 - responsable de suivi, date de revue et dépendances techniques.
 
 **Conclusion :** cette première tranche rend les 22 points EXT03 traçables vers des preuves et interlocuteurs à obtenir. Elle ne modifie aucun statut du registre : **R1 à R22 restent OUVERTS**. Aucun avis juridique, accord INPDP/DPM/Ordre, test applicatif ou GO technique n'est acquis par ce travail.
+
+
+## Complément de source — protection des données (30/11/2026)
+
+Le dossier de sources identifié est publié dans [Dossier sources protection des données R1/R10/R16/R20/R22/R52/R53/R55](DOSSIER_SOURCES_PROTECTION_DONNEES_R1_R10_R16_R20_R22_R52_R53_R55_20261130.md). Il référence la loi organique 2004-63 et le décret 2007-3004. Points à examiner : articulation entre loi art. 14–15 et décret art. 11 pour les données de santé ; secret professionnel et périmètre des agents (art. 63) ; conditions de nationalité/résidence/antécédents pour responsable, sous-traitant et agents (art. 22) ; transferts internationaux (art. 51–52) ; destruction (art. 45). Ces constats imposent une interprétation écrite INPDP/juriste ; ils ne ferment aucun R.
