@@ -1,3 +1,5 @@
+- **[Audit documentaire global v0.61](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.61.md)** — 29/11/2026 ; EXT03/EXT04 confrontées à la matrice PO v1.3.5 : écarts D28/D29/D33/D34/D36, signalétique du périmètre v1 option B et réserves réglementaires.
+
 - **[Audit documentaire global v0.60](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.60.md)** — 29/11/2026 ; EXT05 v1.0.7 / permissions `sale.void.*` confrontées à la décision PO du 20/11 ; noms, portée et durée restent ouverts.
 
 - **[Audit documentaire global v0.59](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.59.md)** — 29/11/2026 ; EXT02 v1.0.6 : harmonisations QPF du 10/11, journée comptable et clôture, QPF-19 ouvert, D17–D26 toujours proposés.
