@@ -48,7 +48,7 @@ La source v1.1.6 comporte 1 711 lignes contre 1 109 dans la copie actuelle. La c
 
 **Portée du constat :** absence de sections distinctes dans le document courant ; cela ne prouve pas l'absence de fonctionnalité dans le logiciel. L'équivalence éventuelle dans d'autres passages ou documents reste à contrôler.
 
-La source v1.1.6 contient déjà le cadre D72–D86, mais avec les statuts et formulations de son époque. Elle est antérieure à la matrice PO courante v1.3.5, à la clarification TVA du 27/11 et à INC-06 option B. La copie actuelle ne doit donc pas être remplacée par v1.1.6 : il faut reprendre sélectivement les exigences techniques encore pertinentes et préserver les statuts/clarifications PO courants.
+La source v1.1.6 contient déjà le cadre D72–D86, mais avec les statuts et formulations de son époque. Elle est antérieure à la matrice PO courante v1.3.5, à la clarification TVA du 27/11 et à INC-06 option B. La copie actuelle ne doit donc pas être remplacée par v1.1.6 : il faut reprendre sélectivement les exigences techniques encore pertinentes et préserver les statuts/clarifications PO courants. La réconciliation détaillée D72–D86, W4-D, M20, métriques, multi-officines et séries de tests est consignée dans l'[addendum EXT06 v1.1.6](../02_EXTENSIONS/EXT06_ADDENDUM_RECONCILIATION_SOURCE_V1_1_6_MATRICE_PO_V1_3_5_20261129.md).
 
 ## 5. Registre réglementaire R1–R55 retrouvé
 
@@ -80,7 +80,7 @@ Le registre historique indique également VEF-01 à VEF-13 **NON OBTENUES**. Auc
 | SRC-02 | Compléter la réconciliation exhaustive EXT02 v1.0.6 / copie actuelle | À faire ; QPF-19 ouvert |
 | SRC-03 | Décrire précisément les changements EXT04 v1.0 → copie option B | Source retrouvée ; analyse de différences détaillée à compléter |
 | SRC-04 | Comparer intégralement EXT05 v1.0.7 / copie actuelle | À faire au-delà des points déjà réconciliés |
-| SRC-05 | Réconcilier sélectivement les blocs EXT06 v1.1.6 non représentés dans la copie courante | À faire ; préserver D72–D86 et INC-06 |
+| SRC-05 | Réconcilier sélectivement les blocs EXT06 v1.1.6 non représentés dans la copie courante | Addendum détaillé publié ; reprise contrôlée dans la copie courante encore à effectuer ; préserver D72–D86 et INC-06 |
 | SRC-06 | Publier ou référencer clairement le registre historique R1–R55 v1.2.13 et établir son successeur courant | À faire ; v1.2.13 ne doit pas être présenté comme courant |
 | SRC-07 | Consolider R1–R55 / VEF-01–13 avec sources officielles, dates, responsables et critères de clôture | À faire ; aucune clôture sans preuve |
 
