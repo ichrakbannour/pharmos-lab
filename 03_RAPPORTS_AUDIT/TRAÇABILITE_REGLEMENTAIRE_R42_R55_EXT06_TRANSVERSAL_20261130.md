@@ -60,3 +60,7 @@ Le [dossier de sources prescription/dispensation](DOSSIER_SOURCES_PRESCRIPTION_D
 ### Complément de sources — TVA et prix réglementés (30/11/2026)
 
 Le [dossier de sources fiscalité/prix R44/R51](DOSSIER_SOURCES_FISCALITE_PRIX_R44_R51_20261130.md) confirme que l'article 43 de la loi 2017-66 relève de 6 % à 7 % les taux concernés à compter du 01/01/2018 ; la FAQ 6 % est historique et non actualisée. Le préremplissage PO de 7 % est cohérent avec ce relèvement général ; R44 reste ouvert pour les exceptions/suspensions (positions 30.03/30.04), les positions tarifaires et le contrôle du Code TVA 2026. Pour R51, la DPM répertorie le cadre de prix et le jeu public PCT référence la circulaire 2026/30 (juillet 2026), mais le périmètre complet du fichier reste à confirmer.
+
+### Complément de source — statut des AMM (30/11/2026)
+
+La DPM publie une liste des AMM en vigueur des médicaments à usage humain, mise à jour au **07/10/2026**, avec vues par DCI, laboratoire, spécialité et classe thérapeutique, ainsi que des listes d'AMM supprimées et suspendues : https://dpm.tn/medicament/humain/liste-des-medicaments. Cette source permet de vérifier le statut AMM à une date donnée, mais ne valide pas à elle seule une nomenclature ATC, une licence de réutilisation, ni le référentiel des groupes génériques. R43 reste ouvert ; le répertoire ANMPS génériques de janvier 2024 et la liste AMM DPM du 07/10/2026 doivent être traités comme deux référentiels distincts.
