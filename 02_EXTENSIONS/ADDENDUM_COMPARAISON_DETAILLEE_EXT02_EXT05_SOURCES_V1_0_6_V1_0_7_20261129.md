@@ -95,3 +95,14 @@ Pour les décisions et statuts actuels, appliquer l'ordre suivant :
 4. Sources archivées v1.0.6/v1.0.7, utiles pour retrouver le détail et l'historique, mais non prioritaires sur les arbitrages postérieurs.
 
 **Conclusion :** la comparaison met en évidence des annotations métier PO détaillées omises de la copie EXT02, notamment sur la journée comptable, les sessions et les alertes RH. Pour EXT05, les détails historiques restent utiles mais plusieurs formulations sont dépassées par D74/D75 et la décision PO du 20/11. Cet addendum sert de pont de traçabilité ; il ne remplace ni la matrice PO ni les fichiers principaux et n'autorise aucun travail technique.
+
+
+## 5. Intégration sélective dans la copie EXT02 (29/11/2026)
+
+À la suite de la comparaison, les règles métier PO absentes de la copie condensée ont été intégrées au document principal `EXT02_RH_TEAM_MANAGEMENT.md` :
+
+- **§7.7** : journée comptable distincte des sessions ; sessions multiples par journée ; blocages de clôture ; traitement et traçabilité des écarts `A_REGULARISER` ; délégation nominative et révocable de la régularisation ; règle du solde physique des espèces et limites QPF-19 / HAR-37.
+- **§9.4** : niveaux d'alertes E, cycle de vie F, prise en charge/clôture, accès I et points non tranchés.
+
+La copie EXT02 courante fait désormais **866 lignes**, Git blob `64e88e3c42bffc5d01e222c77168d96ffafd9603`. Les ajouts sont une intégration de décisions PO déjà présentes dans la source v1.0.6 ; ils ne créent aucune décision D, permission, table ou colonne. D17–D26 restent proposées. QPF-19 et les questions d'alertes non tranchées restent ouvertes.
+
