@@ -579,12 +579,18 @@ L'interface doit identifier la session bloquante, le collaborateur responsable e
 - La trace conserve au minimum : nature et motif de l'écart, montant constaté et montant régularisé, mode de régularisation, référence de l'opération d'origine, identité de l'exécutant, date/heure, résultat et justificatif lorsque requis.
 - L'opération d'origine et son historique sont conservés ; aucune régularisation exécutée ne peut être modifiée ou supprimée silencieusement.
 
-**Solde espèces et moyens de paiement :** pour les espèces, le solde théorique est fond initial + entrées espèces − sorties espèces. Le comptage physique est obligatoire ; l'écart est calculé automatiquement, jamais ajusté automatiquement, et reste visible/traçable. Toute sortie physique est enregistrée ; le retrait d'espèces en vue d'un dépôt bancaire est immédiatement déduit du solde physique. Pour un paiement mixte, seule la composante espèces entre dans la caisse physique.
+**Solde espèces et moyens de paiement :** pour les espèces, le solde théorique est fond initial + entrées espèces − sorties espèces. Le comptage physique est obligatoire ; l'écart est calculé automatiquement, jamais ajusté automatiquement, et reste visible/traçable. Toute sortie physique est enregistrée. Pour un paiement mixte, seule la composante espèces entre dans la caisse physique.
+
+**Contrôle des chèques et paiements par carte :** les chèques et justificatifs carte sont contrôlés séparément de l'argent liquide, à chaque session, puis consolidés et contrôlés au niveau de la journée comptable. Ils ne sont jamais inclus dans le solde des espèces physiques. Les écarts entre paiements enregistrés et justificatifs disponibles restent visibles et traçables. La méthode détaillée du contrôle n'est pas définie.
+
+**Dépôt d'espèces — transfert interne en deux étapes :** le retrait physique est rattaché à la journée comptable de la session pendant laquelle l'argent quitte le tiroir. L'opération bancaire conserve sa date de déclaration ; sa date comptable correspond à la date réelle d'exécution ou de confirmation du crédit. Tant que le crédit n'est pas confirmé, le dépôt reste « déclaré / en attente » et n'entre pas dans les fonds bancaires disponibles. Le retrait et le crédit constituent deux étapes d'un même transfert interne de trésorerie, jamais une dépense suivie d'un revenu. Le retrait est immédiatement déduit du solde physique du tiroir.
+
+**Date et clôture de la journée :** la date de la journée suivante est normalement X+1 ; elle peut être modifiée par l'ADMIN autorisé, sans imposer l'ouverture d'une journée pour chaque jour civil. La date comptable appartient à la journée ; les sessions qui lui sont rattachées et leurs opérations héritent de cette date. Une modification n'est possible que tant que la journée est ouverte et conserve ancienne date, nouvelle date, auteur, horodatage et motif. Après clôture, aucune modification directe : une correction passe par une opération corrective distincte et liée ; une opération clôturée ou rapprochée n'est pas réécrite.
 
 **Limites maintenues :**
-- Le contrôle des chèques et tickets carte à la clôture, distinct du solde des espèces, n'est pas entièrement spécifié (HAR-37 / QPF-11).
-- La structure de la journée comptable, son lien éventuel avec `accounting_periods`, la structure de trace détaillée et les types d'écarts délégables ne sont pas définis.
-- Le nom exact de la permission de clôture de la journée et les modalités techniques de délégation ne sont pas spécifiés. **QPF-19 reste OUVERT.** Aucun nom de table, colonne ou permission n'est inventé.
+- Le schéma de la journée comptable et son lien avec `accounting_periods` ne sont pas définis.
+- Le droit dédié `cash.accounting_day.close` est **proposé** par la source, distinct de `accounting.period.close` ; il n'est pas créé ni déclaré définitivement spécifié. La proposition le réserve à l'ADMIN, non délégable par défaut mais exceptionnellement délégable à un collaborateur nommément désigné, avec modification, révocation et traçabilité. Le nom final, les modalités d'attribution et le périmètre restent à confirmer : **QPF-19 / QPF-24 restent OUVERTS**.
+- La structure technique de la trace de régularisation et les types d'écarts délégables ne sont pas définis.
 - Ces règles métier ne valent pas validation comptable, fiscale ou réglementaire externe ; VEF-01 à VEF-13 restent NON OBTENUES dans le registre historique.
 
 ## 8. Système de KPI et d'évaluation
