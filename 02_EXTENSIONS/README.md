@@ -1,6 +1,6 @@
 - **Addendum EXT04 — réconciliation option B / matrice PO v1.3.5** : [addendum du 29/11/2026](EXT04_ADDENDUM_RECONCILIATION_OPTION_B_MATRICE_PO_V1_3_5_20261129.md). Il précise la lecture de tous les blocs EXT04 : remboursement par l'assuré et conventions privées dans le périmètre V1 de conception, aucune convention active par défaut, tiers payant CNAM/mutuelles désactivé et lot 7b futur non autorisé ; D45–D58 proposées, R23–R33 ouverts. La provenance de la source d'archive EXT04 n'est pas vérifiable dans les sources GitHub actuellement accessibles ; voir l'audit v0.65.
 
-**Provenance des sources :** [addendum du 29/11/2026](ADDENDUM_PROVENANCE_RECONCILIATION_SOURCES_EXT02_EXT04_EXT05_EXT06_20261129.md) — archive complète vérifiée, versions originales EXT02/EXT04/EXT05/EXT06, registre R1–R55 et écarts de couverture.
+**Provenance des sources :** [addendum du 29/11/2026](ADDENDUM_PROVENANCE_RECONCILIATION_SOURCES_EXT02_EXT04_EXT05_EXT06_20261129.md) — archive complète vérifiée, versions originales EXT02/EXT04/EXT05/EXT06, registre R1–R55 et écarts de couverture. **EXT06 v1.1.6 :** [addendum de réconciliation détaillée](EXT06_ADDENDUM_RECONCILIATION_SOURCE_V1_1_6_MATRICE_PO_V1_3_5_20261129.md) — D72–D86, W4-D, M20, métriques, multi-officines et statuts des tests.
 
 **Audit global de réconciliation :** [v0.67 du 29/11/2026](../03_RAPPORTS_AUDIT/AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.67.md) — provenance complète, registre R1–R55, couverture EXT06 v1.1.6 et actions documentaires.
 
