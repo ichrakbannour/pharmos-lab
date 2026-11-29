@@ -48,3 +48,7 @@ Pour chaque évolution de statut : texte exact, article/annexe, version, date d'
 ## Complément de source — données, accès, suppression et On-Prem (30/11/2026)
 
 Le [Dossier sources protection des données](DOSSIER_SOURCES_PROTECTION_DONNEES_R1_R10_R16_R20_R22_R52_R53_R55_20261130.md) identifie les articles 18–26, 31–40, 45, 51–52 et 62–65 de la loi organique 2004-63 ainsi que le décret 2007-3004. Les questions relatives aux agents/sous-traitants, transferts, sécurité, accès, cessation et destruction exigent une position écrite INPDP/juriste. D72/D78/D80/D83/D84 et les décisions PO restent des règles produit, non des validations externes ; R50/R52/R53/R55 restent ouverts.
+
+### Précision INPDP sur les données, le transfert et la suppression (30/11/2026)
+
+Le manuel de procédures INPDP (octobre 2021) et les formulaires officiels santé/transfert fournissent une checklist opérationnelle : serveurs locaux/distants, destinataires, durées, accès, sauvegarde, destruction, journalisation, chiffrement et sécurité du transport ; la demande d'autorisation santé doit être jointe à la déclaration générale, et le transfert à l'étranger dispose d'un formulaire préalable distinct. Sources : [manuel INPDP](https://www.inpdp.tn/Manuel_procedures_INPDP.pdf), [formulaire santé](https://www.inpdp.tn/sante.pdf), [formulaire transfert](https://www.inpdp.tn/transfert.pdf). La procédure exacte pour les bases séparées par pharmacie, sauvegardes et agents APEX reste à confirmer ; aucun dépôt/accord PHARM'OS n'est acquis. R50/R52/R53/R55 restent ouverts.
