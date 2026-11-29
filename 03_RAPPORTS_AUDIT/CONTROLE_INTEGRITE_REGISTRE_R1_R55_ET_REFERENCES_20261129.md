@@ -1,0 +1,73 @@
+# PHARM'OS — Contrôle d'intégrité du registre R1–R55 et de ses références
+
+**Date :** 29/11/2026  
+**Périmètre :** contrôle documentaire ciblé du registre `01_CONCEPTION/REGISTRE_POINTS_OUVERTS_PHARMOS_v1.2.13.md`, recoupé avec la synthèse transversale EXT02–EXT06 et le rapport global v0.73.  
+**Nature :** documentaire uniquement ; aucune clôture ni modification de statut.
+
+## 1. Résultat exécutif
+
+Le registre v1.2.13 demeure une **source historique de consultation**, datée du 11/11/2026. Son en-tête indique expressément que la matrice PO D1–D86 v1.3.5 et les clarifications PO postérieures prévalent. Il ne doit donc pas être utilisé seul comme état opérationnel courant.
+
+Le contrôle confirme :
+- R1–R55 : ouverts dans le référentiel courant de l'audit ; aucune fermeture réglementaire n'est justifiée par les éléments examinés.
+- VEF-01 à VEF-13 : validations externes non obtenues selon les pièces de suivi consultées.
+- ARB-01 : ouvert ; choix du moteur de base non arbitré ; PT-13 reste le prototype comparatif requis.
+- ARB-02 : seul arbitrage explicitement fermé dans le décompte historique (rattaché à D3).
+- PR-0 STOCK : NON VALIDÉ ; phase 2 SUSPENDUE.
+
+## 2. Anomalies d'intégrité interne du registre
+
+### 2.1 Références présentes dans les notes mais absentes des tableaux de définition
+
+Les notes historiques des §3.7 à §3.11 citent `PT-16`, `PO-01` et `HAR-36`. Or :
+- le tableau de définition des prototypes du §4 présente PT-01 à PT-13 et ne définit pas PT-16 ;
+- le tableau de synthèse du registre ne compte pas PO-01 ni HAR-36 parmi les 90 éléments ;
+- les sections consultées ne donnent pas de fiche de définition permettant d'établir leur portée, leur propriétaire ou leur critère de clôture.
+
+**Conséquence :** ces trois références sont à traiter comme références historiques non résolues, non comme tâches courantes dont le périmètre serait connu. Ne pas les créer, renommer, fermer ou reclasser sans retrouver leur source primaire.
+
+### 2.2 Comptage historique et état courant
+
+Le total « 90 (89 ouverts, 1 fermé) » est le comptage déclaré par le registre v1.2.13. Il ne constitue pas un tableau de bord exhaustif des questions apparues ensuite : HAR, QPF et VEF sont explicitement exclus de ce total. Les clarifications postérieures et les addenda EXT02–EXT06 ont aussi modifié la portée de plusieurs sujets sans modifier le statut historique des points R/ARB/PT.
+
+**Conséquence :** ne pas présenter « 89 ouverts » comme le nombre de tous les sujets restant à traiter dans PHARM'OS. C'est uniquement le décompte interne historique du registre.
+
+## 3. Contrôles de cohérence effectués
+
+| Sujet | Constat documentaire | Traitement retenu |
+|---|---|---|
+| R1–R22 / EXT03 | Questions réglementaires toujours ouvertes ; décisions métier D28/D29/D33/D34/D39 ne remplacent pas les validations externes | Maintien ouverts |
+| R23–R33 / EXT04 | Option B : remboursement par l'assuré et conventions privées dans le périmètre de conception ; tiers payant CNAM/mutuelles exclu de V1 ; portée opérationnelle des conventions privées non présumée | Maintien ouverts |
+| R34–R41 / EXT05 | Règles PO de retours, remboursements et délégations complétées ; réserves réglementaires/fiscales/contractuelles subsistent, notamment R38/R40/R41 | Maintien ouverts |
+| R42–R51 / EXT06 | Décisions de conception et gouvernance documentées ; validations externes, comptables et réglementaires non acquises | Maintien ouverts |
+| R52–R55 | Gouvernance des données, suppression, services et responsabilités On-Prem encore à qualifier | Maintien ouverts |
+| ARB-01 / PT-13 | Moteur de base non choisi ; aucun résultat de prototype fourni dans ce contrôle | Ouvert |
+| D61 / D66 | Références explicitement caduques dans EXT05 ; D74/D75 et clarifications PO ultérieures prévalent | Ne pas réactiver |
+| Permissions financières / journée comptable | `finance.operations.correct` et `cash.accounting_day.close` sont des propositions documentaires, non des permissions créées | Ne pas présenter comme implémentées |
+
+## 4. Points à ne pas confondre
+
+1. « Traité documentairement » pour HAR ne signifie ni point réglementaire clos, ni validation externe, ni fonctionnalité testée.
+2. Les scénarios de tests présents dans EXT02–EXT06 sont des spécifications tant qu'un rapport d'exécution vérifiable n'est pas produit.
+3. Les références PT-16, PO-01 et HAR-36 ne sont pas suffisamment définies dans le registre pour devenir des tâches de réalisation.
+4. La présence d'un flux dans EXT04 ne prouve pas qu'il est activé en V1.
+5. Une permission proposée dans un document n'est pas une permission disponible dans le produit.
+
+## 5. Actions de clôture documentaire restantes
+
+| Action | Responsable | Critère de sortie |
+|---|---|---|
+| Retrouver la source primaire de PT-16, PO-01 et HAR-36, ou confirmer leur caractère obsolète | Audit documentaire | Référence, définition, statut et source vérifiables ; sinon mention explicite « non résolu / non exploitable » |
+| Établir une vue courante unique des R1–R55 et des suivis HAR/QPF/VEF sans fusionner leurs identifiants | Audit documentaire | Tableau de correspondance avec date de fraîcheur et source prioritaire |
+| Faire confirmer les validations externes encore nécessaires par les interlocuteurs compétents | PO / interlocuteurs externes | Réponses écrites, datées et sourcées ; aucune validation supposée |
+| Garder séparés audit documentaire et validation technique | PO / équipe technique | Aucun GO ou test revendiqué sur la base de spécifications documentaires |
+
+## 6. Limites et autorisations
+
+- Aucun point R, ARB, PD ou PT n'est fermé par le présent contrôle.
+- Aucun identifiant D87 ou suivant n'est créé.
+- Aucun code, schéma, migration, test, build ou prototype n'a été créé ou exécuté.
+- Aucun déploiement, service DEMO, PM2, systemd, nettoyage ou réparation EXT4 n'a été effectué.
+- PR-0 STOCK reste **NON VALIDÉ** ; phase 2 reste **SUSPENDUE**.
+
+**Conclusion :** le registre est exploitable comme historique, mais ses références secondaires et son décompte ne constituent pas un suivi courant suffisant. La prochaine accélération utile consiste à produire une table de correspondance courante, sans réécrire les décisions ni inventer de clôtures.
