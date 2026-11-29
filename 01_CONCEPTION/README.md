@@ -21,14 +21,14 @@ Les cinq livrables complémentaires cités dans l'en-tête du dossier v1.2.1 ont
 
 ## Rapprochement des points ouverts
 
-- [Audit documentaire global v0.55](../03_RAPPORTS_AUDIT/AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.55.md) — rapprochement des versions de conception et EXT02–EXT06 avec les décisions PO postérieures, notamment la clarification TVA du 27/11.
+- [Audit documentaire global v0.55](../03_RAPPORTS_AUDIT/AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.56.md) — rapprochement des versions de conception et EXT02–EXT06 avec les décisions PO postérieures, notamment la clarification TVA du 27/11.
 - [Audit documentaire global v0.50](../03_RAPPORTS_AUDIT/AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.50.md) — 29/11/2026 ; met en correspondance le registre historique v1.2.1 avec les décisions PO v1.3.5, les addenda et les statuts courants des points R/PD/ARB/PT. Il signale l'écart ARB-03 / INC-06 sans modifier la matrice PO.
 
 ## Règle de lecture
 
 La v1.2.1 est la version actuellement copiée dans GitHub. Une version ultérieure du dossier maître, v1.2.16 du 23/11/2026, a été retrouvée dans l'archive source du 27/11 ; elle n'est pas encore copiée individuellement dans ce dépôt et reste explicitement **soumise à validation humaine — non validée dans son ensemble**. La v1.2.16 hérite de compléments documentaires des versions v1.2.2 à v1.2.15 ; elle ne doit donc pas être confondue avec la seule correction de titre/pied de page propre à v1.2.16. Voir [audit v0.51](../03_RAPPORTS_AUDIT/AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.51.md). La v1.2.1 demeure une source historique conservée, **pas déclarée automatiquement comme dossier actif**.
 
-La clarification PO TVA du 27/11 prévaut sur les anciennes formulations « aucun taux par défaut » de la conception v1.2.16 et d'EXT06 : champ présent dès l'origine, 7 % prérempli par produit, modification réservée au titulaire, 0 % admis, historisation et taux figé sur chaque vente. Voir [la décision PO TVA](../04_DECISIONS_PO/CLARIFICATION_PO_TVA_20261127.md) et l'[audit v0.55](../03_RAPPORTS_AUDIT/AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.55.md), qui signale l'écart entre la règle « chaque produit » et l'implémentation P43.2 limitée à deux types. R44 reste réglementairement ouvert.
+La clarification PO TVA du 27/11 prévaut sur les anciennes formulations « aucun taux par défaut » de la conception v1.2.16 et d'EXT06 : champ présent dès l'origine, 7 % prérempli par produit, modification réservée au titulaire, 0 % admis, historisation et taux figé sur chaque vente. Voir [la décision PO TVA](../04_DECISIONS_PO/CLARIFICATION_PO_TVA_20261127.md) et l'[audit v0.56](../03_RAPPORTS_AUDIT/AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.56.md), qui signale l'écart entre la règle « chaque produit » et l'implémentation P43.2 limitée à deux types. R44 reste réglementairement ouvert.
 
 Avant de la promouvoir comme conception active, il faut :
 1. réconcilier ses règles avec la matrice D1–D86 v1.3.5 et les addenda PO datés ;
