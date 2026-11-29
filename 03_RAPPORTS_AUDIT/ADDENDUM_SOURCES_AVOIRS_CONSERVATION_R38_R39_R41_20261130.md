@@ -29,7 +29,7 @@ Le ministère des Finances répond que l'obligation de joindre à la déclaratio
 
 ### 2.3 Facturation électronique — périmètre pharmacie
 
-Un avis publié sur le portail fiscal JIBAYA rappelle que la facturation électronique est obligatoire notamment pour les ventes de médicaments entre professionnels, avec une exception indiquée pour les commerçants de détail : [avis aux contribuables concernés par la facturation électronique](https://jibaya.tn/ar/blog/avis-aux-contribuables-concernes-par-la-facture-electronique/).
+Un avis publié sur le portail fiscal JIBAYA rappelle que la facturation électronique est obligatoire notamment pour les ventes de médicaments entre professionnels, avec une exception indiquée pour les commerçants de détail : [avis aux contribuables concernés par la facturation électronique](https://jibaya.tn/ar/blog/avis-aux-contribuables-concernes-par-la-facturation-electronique/).
 
 **Conséquence prudente :** ne pas déduire de cet avis que toute vente au détail d'une officine doit être émise en facture électronique, ni que toutes les opérations B2B de l'officine sont exemptées. Il faut qualifier le type de transaction, le statut de l'assujetti et le texte applicable à la date de l'opération. Le format technique d'un avoir électronique et son éventuelle transmission restent à confirmer auprès de l'administration fiscale/TTN.
 
