@@ -139,3 +139,19 @@ Sans création de tables, d'autorisations ou de code, la conception doit conserv
 | D81 / MO1–MO10 | Spécifications produit, non autorisations juridiques |
 
 **Verdict : R50 OUVERT.** L'article 16 corrige la lecture trop générale d'une formalité de déclaration systématique, mais l'exception doit être qualifiée pour chaque acteur et finalité. La vue propriétaire multi-officines demeure une cible future non activée. VEF-10 reste NON OBTENUE selon le registre historique ; aucun avis INPDP, accord des salariés, formalité, contrat, statut R ou arbitrage PO nouveau n'est présumé. Aucune table multi-officines, permission, export, moteur de paie ou implémentation n'est autorisé par ce dossier.
+
+
+## 7. Complément critique — article 22 et formalités INPDP
+
+Le rapprochement avec le dossier transversal de protection des données déjà publié dans ce dépôt révèle un point supplémentaire qui doit être conservé dans l'analyse R50 :
+
+- **Article 22 de la loi 2004-63 :** les personnes physiques, le représentant légal d'une personne morale et leurs agents doivent remplir les conditions de nationalité tunisienne, de résidence en Tunisie et d'absence d'antécédents judiciaires ; ces conditions s'appliquent également au sous-traitant et à ses agents.
+- **L'article 16 n'énumère pas l'article 22 parmi les dispositions auxquelles il déroge.** L'exception de traitement RH nécessaire, lorsqu'elle s'applique, ne permet donc pas de présumer que les conditions de l'article 22 disparaissent pour l'employeur, l'éditeur ou les agents concernés.
+- Le formulaire INPDP de transfert à l'étranger demande une déclaration sur l'honneur concernant notamment la nationalité tunisienne et l'absence d'antécédents des responsables/sous-traitants ; le texte de l'article 22 inclut aussi la résidence en Tunisie. Cette différence entre le texte légal et les mentions visibles du formulaire doit être clarifiée avec l'INPDP, sans considérer le formulaire comme une modification de la loi.
+- Le formulaire spécifique santé est expressément annoncé comme devant être joint à la déclaration générale ; il n'est pas le formulaire propre à une paie ordinaire, mais confirme que les traitements de santé PHARM'OS ont une formalité distincte à qualifier.
+
+**Conséquence R50 :** il faut identifier, pour le journal de paie et les variables RH, l'employeur, le responsable, le sous-traitant, les agents, les éventuels sous-traitants ultérieurs et leurs lieux d'intervention. La nationalité, la résidence et les conditions prévues à l'article 22 constituent une question juridique bloquante à faire confirmer pour les personnes intervenant sur les données, y compris les agents techniques et prestataires externes. Aucune hypothèse de conformité des équipes ou sous-traitants n'est présumée.
+
+Référence complémentaire : [dossier transversal de sources protection des données R1/R10/R16/R20/R22/R50/R52/R53/R55](DOSSIER_SOURCES_PROTECTION_DONNEES_R1_R10_R16_R20_R22_R52_R53_R55_20261130.md).
+
+**R50 reste OUVERT** ; VEF-10 demeure NON OBTENUE.
