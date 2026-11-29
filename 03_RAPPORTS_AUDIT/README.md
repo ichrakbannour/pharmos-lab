@@ -1,3 +1,5 @@
+- **[Dossier de sources — prescription, dispensation et substances réglementées](DOSSIER_SOURCES_PRESCRIPTION_DISPENSATION_R2_R7_R17_R19_R34_R37_20261130.md)** — 30/11/2026 ; lois 73-55, 69-54, 2009-30, arrêté substitution 2008, répertoire ANMPS janvier 2024 et code déontologie ; points clés documentés, corpus consolidé et listes à jour encore à confirmer.
+
 - **[Dossier de sources juridiques — protection des données](DOSSIER_SOURCES_PROTECTION_DONNEES_R1_R10_R16_R20_R22_R52_R53_R55_20261130.md)** — 30/11/2026 ; loi 2004-63, décret 2007-3004, manuel et formulaires INPDP santé/transfert, code de déontologie pharmaceutique ; procédure de dépôt identifiée, application au SaaS PHARM'OS et qualification des agents à confirmer, aucun R fermé.
 
 - **[Contrôle de cohérence des matrices R1–R55](CONTROLE_COHERENCE_MATRICES_R1_R55_20261130.md)** — 30/11/2026 ; contrôle de couverture : 55/55 identifiants présents une fois, aucun manquant/doublon ; dépendances transversales et limites de preuve explicitées ; aucun point R fermé.
