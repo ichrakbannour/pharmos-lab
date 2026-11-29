@@ -506,7 +506,44 @@ Signaux transmis à l'analyseur L d'EXT02 (anomalies de caisse) et à un analyse
 
 Les alertes sont réservées au titulaire (audience restreinte, EXT02 §9.3) et décrivent des faits, sans jugement.
 
+**Indicateurs de contrôle (décision G du PO, 10/11/2026) :** nombre d'annulations, de corrections et de régularisations ; nombre de délégations actives ; nombre d'opérations réalisées sous délégation ; répartition des opérations sensibles par utilisateur et par module. Un volume important n'est pas, à lui seul, une faute ni une preuve de fraude. L'articulation des alertes réservées au titulaire avec la prise en charge par un collaborateur autorisé, la clôture par un pharmacien responsable et les décisions E/F/I d'EXT02 reste à clarifier ; aucune audience ou permission nouvelle n'est créée ici.
+
+
 ---
+
+## 4.9 Compléments PO — avances, paiements et corrections financières
+
+Les décisions métier PO consignées dans la source EXT05 v1.0.7 complètent les workflows A–C. Elles ne modifient pas les statuts D59–D71 de la matrice PO et ne ferment pas les réserves réglementaires.
+
+### 4.9.1 Rupture fournisseur — vente payée mais non livrée
+
+Pour une vente hors stock payée mais non livrée, annulée par le pharmacien ADMIN en raison d'une rupture fournisseur, le remboursement obligatoire de la quantité annulée et non livrée doit être restitué **au moyen de paiement d'origine**. Un avoir commercial ou un crédit client ne peut pas remplacer ce remboursement obligatoire. La trace conserve le montant, la date, le moyen de paiement et le responsable de l'opération.
+
+Cette règle vise ce scénario précis. Elle ne modifie pas les autres règles de restitution du §2.5. Restent ouverts : moyen d'origine inutilisable ou multiple (carte sans intégration, chèque, paiement mixte), exception D59, part organisme, permission de l'exécutant et articulation entre quantité non livrée et périmètre d'annulation. HAR-33, HAR-34, R38 et les validations externes applicables restent ouverts.
+
+### 4.9.2 Opérations financières finalisées
+
+Aucune modification silencieuse d'une opération clôturée ou rapprochée. Toute correction passe par une opération corrective ou une contre-écriture liée à l'opération initiale, avec motif, auteur, date et lien vers l'origine ; l'enregistrement initial reste intact. La correction exécutée est immuable ; une nouvelle erreur exige une nouvelle opération corrective.
+
+### 4.9.3 Avances, annulation et non-retrait
+
+- Aucune confiscation automatique ni conservation silencieuse d'une avance.
+- Annulation par la pharmacie pour rupture fournisseur/impossibilité de fournir : remboursement selon la procédure autorisée ; moyen d'origine privilégié s'il est applicable.
+- Annulation par le client ou non-retrait : examen obligatoire par un utilisateur autorisé et décision explicite sur le remboursement ou non, le montant et le moyen. Aucun remboursement automatique et aucune confiscation automatique.
+- Chaque cas conserve motif, montant, moyen de paiement et de remboursement éventuel, auteur, date et heure.
+- Les règles d'éligibilité des annulations selon D75 et les conditions opérationnelles AN9–AN13 restent indépendantes de la date comptable.
+
+L'articulation entre avance et moyen de remboursement d'origine, notamment si ce moyen est inutilisable, reste ouverte (HAR-33/HAR-34, QPF-21/QPF-24, R40 et VEF-13 non obtenue). Le droit requis pour l'examen n'est pas nommé.
+
+### 4.9.4 Paiements fractionnés, montant affecté et rendu
+
+Le contrôle porte sur le montant **affecté** à la vente ou au règlement, et non sur le montant remis au comptoir. Exemple : 80 TND dus, 100 TND remis en espèces, 80 TND affectés et 20 TND rendus. Pour les paiements fractionnés, contrôler chaque règlement et le cumul affecté, qui ne peut dépasser le solde dû. Le rendu est enregistré séparément, en espèces uniquement ; aucun rendu fictif.
+
+### 4.9.5 Permission financière corrective proposée
+
+La source propose `finance.operations.correct`, distincte de l'annulation de vente `sale.void.*` et de la modification ordinaire. Le modèle envisagé permet un octroi explicite par l'ADMIN à un collaborateur nommé, avec périmètre et plafond individuel éventuel ; motif obligatoire ; opération originale conservée et liée ; correction immuable après exécution ; nouvelle opération corrective en cas d'erreur ultérieure.
+
+**Statut : proposition de permission, non créée et non finalisée.** Le droit exact requis pour chaque cas, son périmètre et ses plafonds restent à préciser. Ne pas confondre cette permission avec `sale.void.execute`, `sale.void.approve` ou `accounting.reverse`. La décision PO du 20/11 sur les opérations propres reste applicable : le collaborateur ne corrige/annule sa propre opération que si le droit correspondant lui a été préattribué explicitement ; aucune approbation transactionnelle systématique n'est imposée.
 
 ## 5. Permissions et délégation
 
@@ -529,6 +566,7 @@ Les alertes sont réservées au titulaire (audience restreinte, EXT02 §9.3) et 
 | `refund.autonomous` | Remboursement sans retour de produit (erreur de prix, double encaissement) | Oui | Oui |
 | `refund.cash_on_card_sale` | Rembourser en espèces une vente payée par carte (exception, D59) | Titulaire | Oui |
 | `refund.confirm_card` | Confirmer ou annuler une part carte `A_CONFIRMER` | Oui | — |
+| `finance.operations.correct` | Corriger une opération financière finalisée par une opération corrective liée ; motif obligatoire ; origine conservée ; droit proposé, octroi nominatif et délégable selon périmètre/plafond | Proposition explicitement délégable par l'ADMIN ; non créée | Plafond individuel éventuel, à préciser |
 | `correction.history.read` | Consulter le journal des opérations correctives (portée : soi / équipe / tout) | — | — |
 | `correction.controlled.execute` | Annulation ou retour d'une ligne réglementée | **Non** | — |
 | `delegation.manage` | Créer, modifier, révoquer des délégations | Gestion réservée à l'ADMIN-PHARMACIEN titulaire selon D72 ; D66 est caduque. Le code de permission et ses modalités d'exposition restent à confirmer | — |
