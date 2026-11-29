@@ -19,6 +19,10 @@
 
 Les cinq livrables complémentaires cités dans l'en-tête du dossier v1.2.1 ont été retrouvés dans l'archive source du 27/11/2026 et leurs empreintes SHA-256 ont été vérifiées. Une version ultérieure du registre, v1.2.13 (11/11/2026), a également été retrouvée dans cette archive ; son statut ARB-03 est historique et obsolète après l'arbitrage PO D6/D37/D44 du 27/11 (voir audit v0.50 et manifeste). Ils ne sont pas encore copiés individuellement dans ce dossier GitHub. Voir le [manifeste de récupération](MANIFESTE_RECUPERATION_LIVRABLES_V1_2_1_20261128.md). Leur publication devra conserver exactement les octets d'origine ; leur présence ne vaudra pas validation de la conception.
 
+## Registre réglementaire historique R1–R55 — provenance vérifiée
+
+L'archive complète `PHARMOS_SOURCE_EXPORT_20261127(1).zip` contient `REGISTRE_POINTS_OUVERTS_PHARMOS_v1.2.13.md` (72 086 octets ; SHA-256 `5bd149551ce4d4ba7cfa1bb485d74f0cf8e0257b414b81025d557b29d7e65313`). Cette version du 11/11/2026 est historique : elle compte 55 points R tous ouverts, 8 PD, 14 ARB et 13 PT ; ARB-03 y apparaît encore ouvert et est supersédé depuis par INC-06 / D6-D37-D44 option B. Le fichier source n'est pas encore copié individuellement dans ce dépôt. La réconciliation avec les décisions PO postérieures et les limites de provenance sont documentées dans l'[addendum de provenance EXT02–EXT06 et R1–R55](../02_EXTENSIONS/ADDENDUM_PROVENANCE_RECONCILIATION_SOURCES_EXT02_EXT04_EXT05_EXT06_20261129.md) et l'[audit global v0.67](../03_RAPPORTS_AUDIT/AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.67.md). Aucun point R n'est fermé par cette récupération.
+
 ## Rapprochement des points ouverts
 
 - [Audit documentaire global v0.62](../03_RAPPORTS_AUDIT/AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.62.md) — cohérence interne de la conception v1.2.1 et de ses addenda ; P10/P19 TVA, statuts D27–D40, compteurs historiques et pièces compagnons.
