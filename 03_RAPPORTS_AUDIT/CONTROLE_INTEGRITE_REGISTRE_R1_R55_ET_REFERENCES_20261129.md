@@ -17,14 +17,15 @@ Le contrôle confirme :
 
 ## 2. Anomalies d'intégrité interne du registre
 
-### 2.1 Références présentes dans les notes mais absentes des tableaux de définition
+### 2.1 Références présentes dans les notes et définies hors des tableaux R1–R55
 
-Les notes historiques des §3.7 à §3.11 citent `PT-16`, `PO-01` et `HAR-36`. Or :
-- le tableau de définition des prototypes du §4 présente PT-01 à PT-13 et ne définit pas PT-16 ;
-- le tableau de synthèse du registre ne compte pas PO-01 ni HAR-36 parmi les 90 éléments ;
-- les sections consultées ne donnent pas de fiche de définition permettant d'établir leur portée, leur propriétaire ou leur critère de clôture.
+Les notes historiques citent `PT-16`, `PO-01` et `HAR-36`. Le tableau R1–R55 ne les compte pas parmi ses 90 éléments, mais le contrôle complémentaire de l'archive source complète a retrouvé leurs définitions et statuts distincts (détail au §7) :
 
-**Conséquence :** ces trois références sont à traiter comme références historiques non résolues, non comme tâches courantes dont le périmètre serait connu. Ne pas les créer, renommer, fermer ou reclasser sans retrouver leur source primaire.
+- **PT-16** : défini au plan directeur v1.3.2 §8.4 comme complément facultatif de prototype sur la concurrence du dernier lot FEFO ; acceptation A-PRO-17 ouverte et A-TEC-16 conditionnelle.
+- **PO-01** : défini dans L3/C1/C7 comme question sur la liste exacte des décisions réservées au PO ; les options de C1 ne sont pas cochées, donc aucune décision n'est acquise.
+- **HAR-36** : défini dans l'enregistrement DSP-15 du 10/11 comme reliquat de conception sur l'exclusion du stock reçu non affecté du vendable sous D76 ; reste ouvert et ne demande pas d'arbitrage PO a priori.
+
+**Conséquence :** ces références ne sont pas dépourvues de définition, mais restent distinctes des 90 éléments du registre R1–R55. Elles ne doivent ni être ajoutées artificiellement au décompte R1–R55, ni être fermées/reclassées sans les preuves prévues.
 
 ### 2.2 Comptage historique et état courant
 
