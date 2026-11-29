@@ -71,3 +71,14 @@ Le total « 90 (89 ouverts, 1 fermé) » est le comptage déclaré par le regist
 - PR-0 STOCK reste **NON VALIDÉ** ; phase 2 reste **SUSPENDUE**.
 
 **Conclusion :** le registre est exploitable comme historique, mais ses références secondaires et son décompte ne constituent pas un suivi courant suffisant. La prochaine accélération utile consiste à produire une table de correspondance courante, sans réécrire les décisions ni inventer de clôtures.
+
+
+## 7. Complément de provenance — révision des références PT-16, PO-01 et HAR-36 (30/11/2026)
+
+Le contrôle de l'archive source complète, dont l'empreinte SHA-256 est `9efbd14b4449d11a08b8ddd87efb170496c3275800763a96b6959b6cdea4c3ef`, permet de préciser le §2.1 ci-dessus. Voir [l'addendum de réconciliation](ADDENDUM_RECONCILIATION_PT16_PO01_HAR36_20261130.md) et le [manifeste des sources complémentaires](../07_SOURCES_ORIGINALES/MANIFESTE_COMPLEMENTS_ARCHIVE_SOURCE_EXPORT_20261127.md).
+
+- **PT-16 :** définition retrouvée dans le plan directeur v1.3.2 §8.4 et le registre d'actions v1.3.2 : complément facultatif de prototype sur la concurrence de plusieurs postes vendant le dernier lot FEFO. Acceptation A-PRO-17 ouverte ; A-TEC-16 conditionnelle ; aucun test exécuté.
+- **PO-01 :** définition retrouvée dans L3, C1 et C7 v1 : liste exacte des décisions réservées au PO. C1 propose des options, mais toutes les cases restent vides ; aucune décision ou délégation n'est acquise.
+- **HAR-36 :** définition retrouvée dans l'enregistrement DSP-15 du 10/11 (§2.5 et §3) : reliquat de conception relatif à l'exclusion du stock reçu non affecté du vendable sous D76. DSP-15.5 reste la règle PO ; HAR-36 est un point de conception ouvert, sans arbitrage PO requis a priori.
+
+**Révision du constat :** ces trois références ne sont pas dépourvues de définition. Elles restent toutefois distinctes des 90 éléments historiques du registre R1–R55 et ne sont pas ajoutées à son décompte. Le §2.1 doit désormais être lu avec le présent complément : définition et provenance retrouvées, statuts ouverts/conditionnels maintenus. Aucun point R, prototype, arbitrage PO ou GO n'est fermé par cette révision.
