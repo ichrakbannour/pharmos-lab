@@ -187,3 +187,8 @@ Ce dossier centralise les rapports de missions, audits, tests, anomalies, correc
 ### Précision INPDP — article 22 et formalités santé/transfert (30/11/2026)
 
 Les dossiers R50 et R52–R55 ont été complétés après vérification des formulaires INPDP en vigueur : l'article 22 (nationalité, résidence, antécédents) doit être examiné pour responsables, sous-traitants et agents ; le formulaire santé indique qu'il doit être joint à la déclaration générale ; le transfert à l'étranger fait l'objet d'un formulaire distinct. Voir les compléments des dossiers [R50](DOSSIER_SOURCES_PAIE_DONNEES_PERSONNELLES_AGREGATS_MULTIOFFICINES_R50_20261130.md) et [R52–R55](DOSSIER_SOURCES_ACCES_EDITEUR_SUPPRESSION_SERVICES_ONPREM_R52_R55_20261130.md), ainsi que le [dossier transversal de sources protection des données](DOSSIER_SOURCES_PROTECTION_DONNEES_R1_R10_R16_R20_R22_R52_R53_R55_20261130.md). Aucune formalité n'est réputée déposée ou accordée.
+
+
+### Addendum de réconciliation PT-16, PO-01 et HAR-36 (30/11/2026)
+
+- [Réconciliation des références PT-16, PO-01 et HAR-36](ADDENDUM_RECONCILIATION_PT16_PO01_HAR36_20261130.md) — définitions et sources retrouvées dans le plan directeur, le registre d'actions et l'archive source complète. PT-16 est un complément facultatif conditionné par A-PRO-17 ; PO-01 est une question de gouvernance dont les cases restent vides ; HAR-36 est un reliquat de conception lié à DSP-15.5/D76, sans arbitrage PO requis a priori. Le rapport corrige la qualification antérieure de « références sans définition », sans fermer ces sujets.
