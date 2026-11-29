@@ -9,3 +9,8 @@ Ce dossier centralise les documents suivants :
 
 - EXT06 v1.0 : version canonique actuelle ; §11.1 contient la réconciliation D72–D86 et les sections fonctionnelles propagent désormais les arbitrages contrôlés. §4.5 formalise aussi la clarification PO TVA du 27/11/2026, consignée séparément dans [Clarification PO TVA](../04_DECISIONS_PO/CLARIFICATION_PO_TVA_20261127.md), sans création de D87.
 - EXT06 v1.1 : [copie historique récupérée](EXT06_CATALOGUE_GOUVERNANCE_FINANCE_v1.1.md), accompagnée de son [rapport de revue](../03_RAPPORTS_AUDIT/EXT06_v1.1_RAPPORT_DE_REVUE.md). Cette version est soumise à revue documentaire et ne remplace pas automatiquement la v1.0.
+
+
+## Versions plus récentes retrouvées dans l'archive source
+
+L'audit v0.51 a retrouvé dans l'archive du 27/11/2026 des versions ultérieures à plusieurs fichiers actuellement conservés dans ce dossier : EXT02 v1.0.6, EXT03 v1.1, EXT05 v1.0.7 et EXT06 v1.1.6. Elles ne sont pas encore publiées individuellement dans ce dossier. Leur présence ne vaut pas validation ; une comparaison avec les arbitrages PO D1–D86 v1.3.5 et les addenda postérieurs est nécessaire avant toute promotion. EXT04 de l'archive reste une proposition v1.0 et ne remplace pas la copie GitHub enrichie après arbitrage option B. Voir [audit documentaire global v0.51](../03_RAPPORTS_AUDIT/AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.51.md).
