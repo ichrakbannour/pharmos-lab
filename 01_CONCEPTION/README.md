@@ -1,4 +1,4 @@
-- [Audit documentaire global v0.72](../03_RAPPORTS_AUDIT/AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.72.md) — 29/11/2026 ; approfondissement des décisions QPF EXT02 et correction du statut de la permission proposée de clôture comptable.
+- [Audit documentaire global v0.73](../03_RAPPORTS_AUDIT/AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.73.md) — 29/11/2026 ; intégration dans EXT05 des décisions PO sur les avances et corrections financières, sans changement des statuts D.
 
 # Référentiel de conception PHARM'OS
 
