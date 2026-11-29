@@ -75,3 +75,39 @@ R38 et R41 disposent désormais de sources publiques précises qui réduisent l'
 Aucun arbitrage PO, statut D, permission, test, schéma, migration ou GO technique n'est créé ou modifié.
 
 **Références croisées :** [Traçabilité réglementaire R34–R41 / EXT05](TRA%C3%87ABILITE_REGLEMENTAIRE_R34_R41_EXT05_20261130.md) ; [Addendum sources retours médicaments et supervision](ADDENDUM_SOURCES_RETours_MEDICAMENTS_SUPERVISION_R34_R35_R37_20261130.md) ; [Dossier sources protection des données](DOSSIER_SOURCES_PROTECTION_DONNEES_R1_R10_R16_R20_R22_R52_R53_R55_20261130.md).
+
+
+## 6. Complément R41 — comptabilité informatisée et pièces numériques
+
+La lecture complète de la loi n° 96-112 apporte deux précisions utiles pour la conception documentaire, sans valider le système PHARM'OS :
+
+- **Article 14 :** le journal général et le grand-livre peuvent être détaillés en journaux et livres auxiliaires. Les documents écrits issus de l'informatique peuvent tenir lieu de livres/journaux auxiliaires, sous réserve qu'ils soient identifiés, numérotés et datés dès leur élaboration par des moyens offrant toute garantie en matière de preuve.
+- **Article 15 :** lorsque l'entreprise utilise l'informatique pour tenir sa comptabilité ou centralise mensuellement les journaux auxiliaires, elle doit établir un document décrivant l'organisation comptable, les documents utilisés pour traiter l'information et les modalités de liaison entre ces documents et les pièces justificatives.
+
+**Incidence PHARM'OS :** un export ou journal informatique ne devient pas automatiquement un livre comptable conforme. Il faudra documenter le rôle de chaque journal auxiliaire, sa numérotation/datation, son intégrité probante, la liaison aux pièces, la centralisation et la procédure de restitution. Cela doit être rapproché de l'architecture comptable M20 et de la décision sur le moteur de base, sans choisir de moteur ni valider de schéma à ce stade. R41 reste OUVERT.
+
+## 7. Complément R40 — monétique et contrat commerçant
+
+Sources publiques consultées :
+
+- La [Banque Centrale de Tunisie — systèmes de paiement](https://www.bct.gov.tn/bct/siteprod/page.jsp?id=96) décrit les quatre acteurs de la monétique : porteur, émetteur, accepteur (commerçant) et acquéreur (banque du commerçant). Elle indique l'existence d'une convention interbancaire couvrant le fonctionnement du système, les règles d'acceptation/émission et l'arbitrage des litiges.
+- La [STB — TPE entreprises](https://www.stb.com.tn/fr/entreprises/la-banque-au-quotidien/terminal-paiement-electronique/) indique que l'accès au TPE suppose la signature d'un contrat d'affiliation.
+- La [QNB Tunisie — TPE](https://qnb.com.tn/sites/qnb/qnbtunisia/page/fr/fr-professionnels-pos-terminal.html) indique que la fiche d'adhésion au contrat d'affiliation définit les engagements respectifs et les limites d'utilisation du terminal.
+- Un exemple de conditions d'un opérateur de paiement en ligne (GPG) décrit une restitution initiée par le commerçant au moyen du terminal après accord avec le client, mais les conditions indiquent une dernière modification au 16/02/2015 : [conditions GPG](https://www.gpgcheckout.com/condition-generale-utilisation-paiement-en-ligne-tunisie). Ce document est trop ancien et trop spécifique pour établir une règle générale actuelle applicable aux TPE physiques de toutes les banques.
+- La [circulaire BCT 2026-10 du 25/09/2026, JORT n°102 du 20/10/2026](https://jort.tn/view/journal-officiel/fr/2026/102/circulaire-2026-10/) encadre les établissements de paiement. Elle permet notamment à ces établissements d'être acquéreurs en monétique et impose, pour les comptes commerçants concernés, une convention fixant droits et obligations. Son champ ne doit pas être confondu avec les contrats TPE de toutes les banques ni avec une règle générale de remboursement carte/espèces.
+
+**Résultat R40 :** la documentation publique confirme que le commerçant contracte avec un acquéreur/prestataire et que le contrat d'affiliation est la pièce déterminante pour les modalités opérationnelles. Les sources accessibles ne démontrent pas une interdiction tunisienne générale de rembourser en espèces une vente initialement payée par carte, ni un délai uniforme de remboursement par terminal. Il faut obtenir le contrat réel de l'officine, les conditions monétiques et la procédure de remboursement/annulation du prestataire.
+
+**Garde-fou produit :** conserver la décision de conception historique D59/D60 comme hypothèse produit uniquement dans la mesure où elle est confirmée par les décisions PO postérieures ; ne pas présenter « remboursement via terminal obligatoire » ou « remboursement espèces interdit » comme règle légale nationale. Le cas carte doit enregistrer le moyen initial, la référence d'acquisition, la référence de restitution, le statut de rapprochement et l'échec éventuel. Le titulaire garde le contrôle des exceptions déjà prévues par les décisions PO. Aucun flux bancaire réel n'est activé par ce document.
+
+### Questions exactes à adresser à la banque acquéreur
+
+1. Le contrat commerçant permet-il une annulation/contre-passation le jour même ? Dans quelles limites horaires et avant/après télécollecte ?
+2. Pour une transaction déjà compensée, le remboursement doit-il être initié sur le TPE ou via un ordre distinct ?
+3. Un remboursement partiel est-il autorisé ? Le terminal exige-t-il la carte originale, le ticket, le code d'autorisation ou la référence initiale ?
+4. Quels sont les délais de crédit au porteur, les commissions non restituées et les frais éventuels ?
+5. Le contrat interdit-il expressément le remboursement en espèces d'une vente carte ? Si oui, quelle clause et quel champ d'application ?
+6. Comment traiter une restitution refusée, expirée, déjà initiée ou doublonnée ? Quel relevé permet le rapprochement comptable ?
+7. Quels formats et délais de conservation s'appliquent aux journaux TPE, tickets, bordereaux de télécollecte et justificatifs de remboursement ?
+
+**Statut : R40 OUVERT.** La preuve attendue reste le contrat et la procédure du prestataire effectivement utilisé par chaque officine ; aucune règle universelle n'est inférée de la documentation marketing.
