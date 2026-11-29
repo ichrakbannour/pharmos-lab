@@ -56,3 +56,7 @@ Le manuel de procédures INPDP (octobre 2021) et les formulaires officiels sant�
 ### Complément de source — référentiel des groupes génériques (30/11/2026)
 
 Le [dossier de sources prescription/dispensation](DOSSIER_SOURCES_PRESCRIPTION_DISPENSATION_R2_R7_R17_R19_R34_R37_20261130.md) référence le répertoire officiel ANMPS/DPM des médicaments génériques, version janvier 2024, couvrant les spécialités enregistrées jusqu'au 31/12/2023 et annonçant une révision annuelle. Il fournit groupes, spécialités de référence/génériques, dosage, forme, titulaire AMM et excipients à effet notoire. La version la plus récente pour novembre 2026 n'a pas été identifiée ; R43 reste ouvert.
+
+### Complément de sources — TVA et prix réglementés (30/11/2026)
+
+Le [dossier de sources fiscalité/prix R44/R51](DOSSIER_SOURCES_FISCALITE_PRIX_R44_R51_20261130.md) relève une divergence à arbitrer : la FAQ officielle du Ministère des Finances indique 6 % pour les médicaments et produits pharmaceutiques depuis le 01/01/2016, avec suspension pour certains médicaments sans similaires locaux (positions 30.03/30.04), alors que la décision métier PO consigne 7 % prérempli. Aucun taux n'est modifié ici ; arbitrage PO et validation fiscale requis. Pour R51, la DPM répertorie le cadre de prix et le jeu public PCT référence la circulaire 2026/30 (juillet 2026), mais le périmètre complet du fichier reste à confirmer. R44/R51 restent ouverts.
