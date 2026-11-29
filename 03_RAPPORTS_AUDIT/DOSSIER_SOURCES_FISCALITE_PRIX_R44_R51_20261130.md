@@ -77,3 +77,36 @@ La note commune officielle n° 07/2025 examine les changements TVA de la loi de 
 R44 reste **OUVERT** pour la qualification des exceptions et la validation fiscale par produit ; aucun arbitrage PO sur le taux général de 7 % n'est requis à ce stade. R51 reste **OUVERT** jusqu'à réception du fichier PCT complet et à jour, et confirmation du processus officiel de mise à jour. R42/R43 restent ouverts pour la qualification des catégories et le statut AMM.
 
 Aucun taux n'est modifié dans le produit ; aucun prix réglementé n'est importé ou déclaré validé par ce dossier.
+
+
+## 7. Complément de veille — circulaires PCT postérieures à 2026/30 (30/11/2026)
+
+La vérification de la veille publique montre que le jeu Idaraty associé à la circulaire 2026/30 (juillet 2026, 306 lignes) ne peut pas être traité comme le référentiel national complet et courant au 30/11/2026.
+
+### 7.1 Circulaires et mises à jour postérieures repérées
+
+- Le SPOT répertorie publiquement les circulaires PCT **49/2026**, **48/2026** et **47/2026** parmi les dernières publications ; sa page d'accueil affichait la 49/2026 au 16/11/2026. La liste publique des circulaires est consultable ici : https://spot.tn/
+- L'index documentaire public des circulaires PCT transcrit :
+  - **47/2026 — 30/10/2026** : plusieurs spécialités humaines locales, avec révisions de prix et références PCT ;
+  - **48/2026 — 06/11/2026** : spécialité humaine locale CLAVUMOX ADULTE, avec prix de gros, pharmacien et public ;
+  - **49/2026 — novembre 2026** : avis de retrait de lots de FLUPHENAZINE DECANOATE, à distinguer d'une mise à jour de prix.
+  Source secondaire de veille, utile pour repérer les circulaires mais non substitutive aux originaux : https://ballouchi.github.io/medoc/index.html
+- Une copie PDF de la **circulaire officielle PCT 36/2026**, datée du 21/08/2026, est publiée sur le site du SPOT : https://spot.tn/media/articles/Circ3626.pdf. Elle concerne des spécialités **vétérinaires locales**. Ce périmètre doit rester distinct des médicaments à usage humain.
+- Une copie PDF de la **circulaire officielle PCT 34/2026**, datée du 07/08/2026, est également publiée sur le site du SPOT : https://spot.tn/media/articles/Circ3426.pdf. Elle contient notamment un changement de code PCT pour NOZINAN 25 mg injectable (ancien code 103478, nouveau code 106942), ainsi qu'un avis de disponibilité. Ce cas démontre qu'un code produit doit pouvoir conserver un historique de correspondance et ne pas être simplement écrasé.
+
+### 7.2 Conséquences pour le référentiel PHARM'OS
+
+1. La liste Idaraty 2026/30 (306 lignes) est une photographie de publication, non une preuve d'exhaustivité ni de fraîcheur au 30/11/2026.
+2. Le flux documentaire doit distinguer au minimum : nouvelle fixation/révision de prix, changement de code PCT, retrait/suspension de lots ou de spécialité, avis de disponibilité, et circulaire limitée à une catégorie (humaine locale, humaine importée, vétérinaire).
+3. Les prix doivent être versionnés par date d'effet et source. Un changement de code doit conserver l'ancien identifiant, le nouveau, la date et la preuve de correspondance ; un retrait de lot ne doit pas être interprété comme une modification de prix.
+4. La présence de circulaires 47/48 après 2026/30 invalide toute formulation laissant entendre que les 306 lignes sont le dernier état de tous les prix. Elle ne prouve toutefois pas que les circulaires 47/48 constituent une grille exhaustive.
+5. Les documents consultés ne fournissent toujours pas une base officielle consolidée, exhaustive et directement exploitable, couvrant toutes les spécialités humaines, les prix en vigueur, les dates d'effet, les retraits/suspensions et les changements de codes.
+
+### 7.3 Pièces encore nécessaires pour conclure R51
+
+- Obtenir de la PCT ou de l'autorité compétente la grille complète consolidée en vigueur au jour de l'import, son format, sa date de génération et son périmètre (toutes les références ou seules les références modifiées).
+- Obtenir les originaux officiels des circulaires 47/2026, 48/2026 et 49/2026, et contrôler leurs annexes, dates d'effet et éventuels rectificatifs ; la page SPOT permet d'en repérer l'existence, mais les originaux de ces trois circulaires n'ont pas tous été récupérés dans cette vérification.
+- Faire confirmer par écrit la hiérarchie entre la grille de base, les circulaires successives, les avis de retrait/suspension et les changements de code.
+- Séparer le périmètre humain et vétérinaire ; ne pas importer de prix vétérinaires dans le catalogue officinal humain sans décision métier et source réglementaire adaptée.
+
+**Conclusion actualisée :** la source PCT 2026/30 est réelle mais partielle ; des circulaires ultérieures sont publiquement répertoriées jusqu'à 49/2026, avec des mises à jour de prix après juillet et des avis d'une autre nature. R51 reste **OUVERT**. Aucun prix n'est importé ou déclaré validé par ce complément ; aucun statut R n'est fermé.
