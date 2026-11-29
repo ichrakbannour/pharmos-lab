@@ -38,3 +38,7 @@ Le [Dossier sources protection des données](DOSSIER_SOURCES_PROTECTION_DONNEES_
 ### Précision sur supervision pharmaceutique et délégation (30/11/2026)
 
 Le code de déontologie pharmaceutique (décret n° 75-835 du 14/11/1975), référencé par la DPM, prévoit à l'article 12 l'exercice personnel du pharmacien et la surveillance attentive des actes pharmaceutiques qu'il n'accomplit pas lui-même ; l'article 10 impose le secret professionnel aux pharmaciens. Source : CNOPT, [code de déontologie](https://cnopt.tn/wp-content/uploads/2023/07/code-de-deontologie.pdf). Ce texte éclaire la supervision, mais ne tranche pas seul la liste des actes délégables ni les catégories de collaborateurs autorisées ; la décision PO R-4 reste la règle fonctionnelle et l'avis externe reste requis. R37 demeure ouvert.
+
+### Complément de sources — supervision et périmètre des retours (30/11/2026)
+
+Le [dossier de sources prescription/dispensation](DOSSIER_SOURCES_PRESCRIPTION_DISPENSATION_R2_R7_R17_R19_R34_R37_20261130.md) précise l'article 13 de la loi 73-55 (délivrance par pharmacien ou sous surveillance directe ; préparateurs diplômés) et l'article 12 du code de déontologie (surveillance attentive des actes pharmaceutiques). Ces sources éclairent R37 mais ne définissent pas seules toutes les délégations possibles ; R-4 du PO demeure la règle applicative et les limites légales doivent être confirmées. Elles ne prouvent pas non plus une autorisation générale de remise en vente après retour patient : R34 reste ouvert.
