@@ -1,4 +1,4 @@
-- **[Dossier de sources — TVA et prix réglementés R44/R51](DOSSIER_SOURCES_FISCALITE_PRIX_R44_R51_20261130.md)** — 30/11/2026 ; Ministère des Finances : 6 % pour médicaments depuis 01/01/2016, avec cas de suspension ; PCT : circulaire 2026/30 et mise à jour prix juillet 2026 ; divergence à arbitrer avec la décision PO 7 %.
+- **[Dossier de sources — TVA et prix réglementés R44/R51](DOSSIER_SOURCES_FISCALITE_PRIX_R44_R51_20261130.md)** — 30/11/2026 ; loi de finances 2018, art. 43 : relèvement 6 % → 7 % depuis 01/01/2018 ; FAQ 6 % identifiée comme historique ; PCT : circulaire 2026/30 et mise à jour prix juillet 2026 ; exceptions à qualifier.
 
 - **[Dossier de sources — prescription, dispensation et substances réglementées](DOSSIER_SOURCES_PRESCRIPTION_DISPENSATION_R2_R7_R17_R19_R34_R37_20261130.md)** — 30/11/2026 ; lois 73-55, 69-54, 2009-30, arrêté substitution 2008, répertoire ANMPS janvier 2024 et code déontologie ; points clés documentés, corpus consolidé et listes à jour encore à confirmer.
 
