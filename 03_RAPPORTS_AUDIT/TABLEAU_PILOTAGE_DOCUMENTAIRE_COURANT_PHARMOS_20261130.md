@@ -17,7 +17,7 @@ Ce tableau est la vue de travail unique pour éviter de suivre séparément des 
 | R — réglementaire | R1–R55 | 55 points historiques ouverts ; aucun n'est fermé par les documents postérieurs examinés | Réponses officielles/juridiques datées, rattachées à chaque point ; priorité aux points bloquants du lot concerné |
 | PD — documentaire | PD-01 à PD-08 | 7 ouverts ; PD-03 partiellement traité | Validation formelle des extensions, sources juridiques, pièces contractuelles, schémas documentaires, maquettes et journal du projet |
 | ARB — arbitrages | ARB-01 à ARB-14 | ARB-02 fermé (D3) ; ARB-01 ouvert ; ARB-03 historique supersédé par INC-06 / D6-D37-D44 option B ; les autres sujets restent à examiner selon la matrice et les décisions postérieures | Décisions PO uniquement lorsque la question est encore pertinente et non déjà arbitrée ; aucun D87+ sans arbitrage explicite |
-| PT — prototypes | PT-01 à PT-13 | Spécifications historiques ; aucun rapport d'exécution produit par le présent audit | Exécution technique autorisée et rapports reproductibles ; PT-13 reste le comparatif nécessaire à ARB-01 |
+| PT — prototypes | PT-01 à PT-13 ; PT-14 à PT-17 en compléments facultatifs proposés | PT-01 à PT-13 restent des spécifications sans preuve d'exécution dans cet audit ; PT-16 est défini comme scénario de concurrence du dernier lot FEFO, conditionné par A-PRO-17 ; aucun test exécuté | Autorisation technique distincte ; PT-13 reste le comparatif nécessaire à ARB-01 ; PT-16 ne devient obligatoire qu'après acceptation A-PRO-17 |
 | HAR / QPF | Suivis transversaux postérieurs au registre | Plusieurs éléments traités ou partiellement traités documentairement ; QPF-19/QPF-24 et autres reliquats explicitement ouverts dans les addenda | Rapprochement des reliquats avec les sources PO datées ; « traité documentairement » ne signifie pas clos |
 | VEF | VEF-01 à VEF-13 | NON OBTENUES selon les pièces de suivi courantes | Avis/confirmation de l'interlocuteur externe compétent, daté et sourcé |
 
@@ -149,3 +149,8 @@ Addendum : [baseline v1.2.16 retrouvée dans l'archive source](ADDENDUM_BASELINE
 ### Précision légale complémentaire — articles 8, 16 et 22 de la loi 2004-63
 
 L'article 8 prévoit que les demandes d'autorisation contiennent une déclaration selon laquelle les conditions de l'article 22 sont réunies ; l'article 16 écarte certains articles pour le traitement RH employeur (dont 7 et 8), mais n'énumère pas l'article 22. Le texte du ministère de la Justice (JORT n°61/2004, art. 8, 16, 22) impose donc de clarifier l'application des conditions de nationalité tunisienne, résidence et absence d'antécédents aux représentants, agents, sous-traitants et sous-traitants ultérieurs. Une interprétation INPDP écrite est requise ; aucune conformité individuelle n'est présumée.
+
+
+### Baseline des sources maîtresses — archive complète vs dépôt (30/11/2026)
+
+Voir l'[inventaire de baseline](ADDENDUM_BASELINE_SOURCES_MAITRES_ARCHIVE_VS_DEPOT_20261130.md). Il établit les versions d'archive et les copies du dépôt sans les fusionner : conception v1.2.16 et registre d'actions v1.3.11 absents du dépôt ; matrice courante v1.3.5 postérieure à la source v1.3.3 ; EXT02/EXT03/EXT05/EXT06 nécessitent un rapprochement section par section ; EXT04 du dépôt intègre l'option B postérieure ; R1–R55 v1.2.13 est une copie normalisée. Les versions et empreintes ne valent pas preuve d'identité sémantique. Aucun remplacement automatique ni aucun changement de statut.
