@@ -182,3 +182,8 @@ Ce dossier centralise les rapports de missions, audits, tests, anomalies, correc
 ### Dossier R52–R55 — accès éditeur, suppression, services et On-Prem (30/11/2026)
 
 - [Sources R52–R55 : accès éditeur, suppression des données, services nominatifs et On-Prem](DOSSIER_SOURCES_ACCES_EDITEUR_SUPPRESSION_SERVICES_ONPREM_R52_R55_20261130.md) — sous-traitance et accès technique, journalisation, article 45 et destruction, registres de santé, hébergement qualifié, responsabilités On-Prem et mise à jour du régime cybersécurité 2023-17. **R52–R55 restent ouverts** ; VEF-01 à VEF-13 non obtenues.
+
+
+### Précision INPDP — article 22 et formalités santé/transfert (30/11/2026)
+
+Les dossiers R50 et R52–R55 ont été complétés après vérification des formulaires INPDP en vigueur : l'article 22 (nationalité, résidence, antécédents) doit être examiné pour responsables, sous-traitants et agents ; le formulaire santé indique qu'il doit être joint à la déclaration générale ; le transfert à l'étranger fait l'objet d'un formulaire distinct. Voir les compléments des dossiers [R50](DOSSIER_SOURCES_PAIE_DONNEES_PERSONNELLES_AGREGATS_MULTIOFFICINES_R50_20261130.md) et [R52–R55](DOSSIER_SOURCES_ACCES_EDITEUR_SUPPRESSION_SERVICES_ONPREM_R52_R55_20261130.md), ainsi que le [dossier transversal de sources protection des données](DOSSIER_SOURCES_PROTECTION_DONNEES_R1_R10_R16_R20_R22_R52_R53_R55_20261130.md). Aucune formalité n'est réputée déposée ou accordée.
