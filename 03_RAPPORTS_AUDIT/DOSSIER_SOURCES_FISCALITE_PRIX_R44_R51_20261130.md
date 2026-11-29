@@ -2,7 +2,7 @@
 
 **Date :** 30/11/2026  
 **Points concernés :** R44 (TVA) et R51 (prix réglementés), avec dépendances R42/R43.  
-**Portée :** collecte initiale de sources officielles et signalement d'une contradiction avec une décision produit du PO. Ce dossier ne constitue ni avis fiscal, ni validation d'un taux pour chaque référence, ni modification de la décision PO.
+**Portée :** collecte initiale de sources officielles et vérification de la règle produit TVA de 7 %. Ce dossier ne constitue ni avis fiscal, ni validation du régime de chaque référence, ni modification de la décision PO.
 
 ## 1. Sources officielles repérées
 
