@@ -116,5 +116,19 @@ La vue consolidée permet de distinguer les arbitrages PO réellement acquis, le
 
 **La prochaine révision doit traiter en priorité :** QPF-19 dans EXT02, l'intégration des précisions de l'archive EXT02 v1.0.6, puis la révision contrôlée d'EXT03 selon son addendum. Pour EXT05, seuls les arbitrages PO sur les noms, la portée et la durée des permissions restent en attente ; la gestion locale des délégations est maintenant explicitée. Pour EXT06, la signalétique CNAM/mutuelles hors V1 est maintenant intégrée. Aucun nom de permission, modèle de données ou statut D nouveau ne sera inventé.
 
+## 9. Traçabilité des mises à jour publiées le 29/11
+
+Les modifications documentaires ciblées ont été publiées puis relues depuis la branche `main` :
+
+| Fichier | Mise à jour | Commit Git |
+|---|---|---|
+| `02_EXTENSIONS/EXT05_ANNULATIONS_RETOURS_DELEGATIONS.md` | Gestion locale des délégations alignée sur D72 ; rappel de la décision PO du 20/11 et statut non arbitré des permissions `sale.void.*` | `962698d7a6ce25f56d91620408834f66484f906f` |
+| `02_EXTENSIONS/EXT06_CATALOGUE_GOUVERNANCE_FINANCE (1).md` | CNAM/mutuelles signalés comme futurs et désactivés ; créances privées bornées aux conventions applicables et activées | `cfb68f1706c79d9f3be8b012678fa14e23681fb0` |
+| `02_EXTENSIONS/README.md` | Index des extensions actualisé | `5324af4448244ca712de74a63cc3c9add879cd7f` |
+| `03_RAPPORTS_AUDIT/README.md` | Index des rapports actualisé | `321affabb6ce090388025bdd225ce480b385a9f6` |
+| `README.md` | Pointeur racine vers v0.66 | `b4c439a5a6b1304dd8b15180fd5bbfcb6a8ea6e9` |
+
+Le présent rapport a été créé puis actualisé après ces harmonisations ; commit de mise à jour : `ef7f9fe851ba2bf0743c2628d7963590951927ec`. Les contrôles de relecture ont confirmé la présence des passages attendus dans EXT05, EXT06, les index et le rapport.
+
 ---
 **Fin de l'audit documentaire global v0.66.**
