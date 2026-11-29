@@ -75,3 +75,7 @@ Le code de déontologie pharmaceutique (décret n° 75-835 du 14/11/1975) indiqu
 ### Précision sur la formalité INPDP santé (30/11/2026)
 
 Le manuel de procédures INPDP (octobre 2021) et le formulaire officiel santé précisent la voie administrative : demande d'autorisation préalable santé à joindre impérativement à la déclaration générale. Le formulaire recense notamment responsables/sous-traitants, serveurs locaux/distants, finalités, données, destinataires, durées, accès, sauvegarde, destruction, journalisation, chiffrement et sécurité du transport. Sources : [manuel INPDP](https://www.inpdp.tn/Manuel_procedures_INPDP.pdf), [formulaire santé](https://www.inpdp.tn/sante.pdf), [formulaire transfert étranger](https://www.inpdp.tn/transfert.pdf). Cette procédure doit être confirmée à la date du dépôt et adaptée au traitement d'une officine SaaS ; aucun dépôt/accord PHARM'OS n'est acquis. Voir le dossier de sources dédié. R1/R10/R16/R22 restent ouverts.
+
+### Complément de sources — prescription et substitution (30/11/2026)
+
+Le [dossier de sources prescription/dispensation](DOSSIER_SOURCES_PRESCRIPTION_DISPENSATION_R2_R7_R17_R19_R34_R37_20261130.md) identifie notamment la loi 73-55 (art. 13, 26, 26bis, 27), la loi 69-54 (art. 14–15, 23–24, 79–81), la loi 2009-30 (art. 78 et 83 nouveaux), l'arrêté de substitution du 18/11/2008 et le répertoire ANMPS de janvier 2024. Les règles de base sont maintenant repérées, mais le corpus post-2010, les listes à jour et l'acceptabilité du registre numérique restent à confirmer. R2–R7/R17–R19 restent ouverts.
