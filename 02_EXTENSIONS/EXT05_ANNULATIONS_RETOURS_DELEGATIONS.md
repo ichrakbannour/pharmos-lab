@@ -531,8 +531,10 @@ Les alertes sont réservées au titulaire (audience restreinte, EXT02 §9.3) et 
 | `refund.confirm_card` | Confirmer ou annuler une part carte `A_CONFIRMER` | Oui | — |
 | `correction.history.read` | Consulter le journal des opérations correctives (portée : soi / équipe / tout) | — | — |
 | `correction.controlled.execute` | Annulation ou retour d'une ligne réglementée | **Non** | — |
-| `delegation.manage` | Créer, modifier, révoquer des délégations | **Règle à confirmer** ; D66 est caduque, aucun délégant désigné n'est autorisé par défaut | — |
+| `delegation.manage` | Créer, modifier, révoquer des délégations | Gestion réservée à l'ADMIN-PHARMACIEN titulaire selon D72 ; D66 est caduque. Le code de permission et ses modalités d'exposition restent à confirmer | — |
 | `delegation.report.read` | Consulter les rapports d'utilisation des délégations | — | — |
+
+**Application de la décision PO du 20/11/2026 (§1 et §1 ter).** L'ADMIN-PHARMACIEN titulaire peut corriger ou annuler ses propres opérations sans approbation d'un autre utilisateur. Un collaborateur ne peut corriger ou annuler sa propre opération que si l'ADMIN lui a préalablement attribué explicitement la permission correspondante ; le droit d'exécuter l'opération ne suffit pas. Cette règle n'impose aucune approbation transactionnelle systématique. Les codes `sale.void.request`, `sale.void.execute` et `sale.void.approve` ci-dessus restent des propositions de conception : leur découpage, leur portée (opérations propres / opérations d'autrui), leur durée et leurs plafonds ne sont pas arbitrés. Ne pas déduire une attribution par défaut ni un workflow d'approbation définitif de leur présence dans ce tableau.
 
 Les huit opérations demandées par le cahier des charges (consulter, demander une annulation, annuler dans les limites,
 valider une annulation, effectuer un retour, valider la réintégration, rembourser, consulter l'historique) correspondent
