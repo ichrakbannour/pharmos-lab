@@ -2,7 +2,7 @@
 
 **Date :** 29/11/2026  
 **Source :** `docs/EXT06_CATALOGUE_GOUVERNANCE_FINANCE_v1.1.6.md`, archive complète `PHARMOS_SOURCE_EXPORT_20261127(1).zip` (215 399 octets, 1 711 lignes, SHA-256 `7322bae07aafacd006980d35ae1370f9c71e8659061330aeea36dcaf0be34b88`).  
-**Copie courante :** `EXT06_CATALOGUE_GOUVERNANCE_FINANCE (1).md` (128 378 octets, 1 109 lignes, Git blob `af5b07bd6e3888e7f43e7badbf57e05e4d455491`).  
+**Copie courante :** `EXT06_CATALOGUE_GOUVERNANCE_FINANCE (1).md` — copie avant intégration (128 378 octets, 1 109 lignes, Git blob `6505c10a871a197b476135c246720c7c09a768d0`) ; copie actuelle après intégration sélective §11.1.2 : 1 223 lignes, Git blob `122833eea1220d9dca6cc14456be06de2e4a8b2b`.  
 **Référence normative :** matrice PO D1–D86 v1.3.5 et clarifications PO datées.  
 **Statut :** addendum documentaire ; aucune décision D nouvelle, aucun code, schéma, test, migration ou GO technique.
 
