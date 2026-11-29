@@ -1,14 +1,8 @@
+- **[Audit documentaire global v0.62](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.62.md)** — 29/11/2026 ; cohérence conception v1.2.1 / addenda : TVA P10/P19, statuts D27–D40, compteurs historiques, pièces compagnons et correction des index.
+
 - **[Audit documentaire global v0.61](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.61.md)** — 29/11/2026 ; EXT03/EXT04 confrontées à la matrice PO v1.3.5 : écarts D28/D29/D33/D34/D36, signalétique du périmètre v1 option B et réserves réglementaires.
 
 - **[Audit documentaire global v0.60](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.60.md)** — 29/11/2026 ; EXT05 v1.0.7 / permissions `sale.void.*` confrontées à la décision PO du 20/11 ; noms, portée et durée restent ouverts.
-
-- **[Audit documentaire global v0.59](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.59.md)** — 29/11/2026 ; EXT02 v1.0.6 : harmonisations QPF du 10/11, journée comptable et clôture, QPF-19 ouvert, D17–D26 toujours proposés.
-
-- **[Audit documentaire global v0.58](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.58.md)** — 29/11/2026 ; résolution de la canonisation EXT06 par historique Git ; README Extensions corrigé.
-
-- **[Audit documentaire global v0.57](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.57.md)** — 29/11/2026 ; rapprochement ciblé conception v1.2.16 / PO v1.3.5 / P92 ; ambiguïté EXT06 ensuite résolue par v0.58.
-
-- **[Audit documentaire global v0.56](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.56.md)** — 29/11/2026 ; rectification P43.2 : suite complète relancée en P43.2-B, 975/971/4 ; publication du rapport source.
 
 - **[Audit documentaire global v0.59](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.59.md)** — 29/11/2026 ; EXT02 v1.0.6 : harmonisations QPF du 10/11, journée comptable et clôture, QPF-19 ouvert, D17–D26 toujours proposés.
 
