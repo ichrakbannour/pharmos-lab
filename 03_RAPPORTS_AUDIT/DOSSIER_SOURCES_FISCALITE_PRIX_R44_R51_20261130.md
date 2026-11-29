@@ -6,49 +6,49 @@
 
 ## 1. Sources officielles repérées
 
-1. **Ministère des Finances — FAQ fiscale, question « Quel est le taux de la TVA applicable aux médicaments et aux produits pharmaceutiques pour un pharmacien ? »**  
-   https://www.finances.gov.tn/fr/faq?page=7  
-   La réponse publiée indique un taux de **6 % depuis le 1er janvier 2016** pour les médicaments et produits pharmaceutiques (paragraphe I, point 4, tableau B nouveau annexé au code de la TVA), avec une exception de suspension de TVA pour les médicaments sans similaires fabriqués localement relevant des positions tarifaires 30.03 et 30.04.
-2. **Loi n° 2025-17 du 12 décembre 2025 portant loi de finances pour 2026**, JORT n° 148 du 12 décembre 2025, p. 3343 et suivantes :  
-   https://jort.tn/view/journal-officiel/fr/2025/148/loi-2025-17/  
+1. **Loi n° 2017-66 du 18 décembre 2017 portant loi de finances pour 2018, article 43**, et **Note commune n° 5/2018 de la Direction générale des études et de la législation fiscales** :
+   - Loi : https://jibaya.tn/wp-content/uploads/2024/01/Loi-de-Finances-2018.pdf
+   - Note commune officielle : https://jibaya.tn/wp-content/uploads/2024/02/Note-Commune-N%C2%B005-4.pdf
+   - L'article 43 relève d'un point les taux de TVA : le taux de 6 % devient 7 % à compter du 1er janvier 2018 partout où il est prévu par les textes. La note commune 5/2018 confirme expressément cette entrée en vigueur.
+2. **Code de la TVA 2026**, référencé par la Direction générale des impôts sur le portail fiscal officiel JIBAYA :
+   https://jibaya.tn/docs/code-de-la-taxe-sur-la-valeur-ajoutee-2026/
+   - Le PDF téléchargeable du code 2026 n'a pas pu être extrait lors de cette vérification ; il reste à contrôler dans le paquet de clôture juridique, notamment le tableau B et les exceptions applicables aux médicaments.
+3. **Ministère des Finances — FAQ fiscale sur le taux de TVA des médicaments et produits pharmaceutiques** :
+   https://www.finances.gov.tn/fr/faq?page=7
+   - Cette FAQ conserve une réponse historique à 6 % depuis le 1er janvier 2016 et mentionne une suspension de TVA pour certains médicaments sans similaires fabriqués localement (positions tarifaires 30.03 et 30.04). Elle est dépassée sur le taux général depuis la hausse de 2018 et ne doit pas être utilisée seule pour le taux actuel.
+4. **Note commune n° 07/2025 de la Direction générale des études et de la législation fiscales**, relative aux articles 31 et 64 de la loi de finances 2025 :
+   https://jibaya.tn/docs/note-commune-n07-2025/
+   - Le texte consulté porte les changements 2025 sur l'électricité domestique et les ventes de logements ; il ne signale pas de modification du taux des médicaments.
+5. **Loi n° 2025-17 du 12 décembre 2025 portant loi de finances pour 2026**, JORT n° 148 du 12 décembre 2025 :
+   https://jort.tn/view/journal-officiel/fr/2025/148/loi-2025-17/
    - Art. 16 : suspension de TVA sur les acquisitions locales de réactifs, solutions, fournitures, appareils et équipements destinés au contrôle des médicaments par l'ANMPS, sur attestation ponctuelle.
    - Art. 18 : financement de l'acquisition de médicaments spécialisés non inclus dans le régime de base de l'assurance maladie.
    - L'examen des dispositions de cette loi relatives aux médicaments n'a pas fait apparaître de modification générale du taux de TVA applicable aux ventes de médicaments en officine. L'article 110 fixe l'entrée en vigueur générale au 1er janvier 2026, sous réserve des exceptions prévues.
-3. **Ministère des Finances — Système fiscal tunisien** :  
-   https://www.finances.gov.tn/fr/apercu-general-sur-la-fiscalite  
-   La page rappelle les taux généraux du système (18 %, 12 %, 6 %) et les règles d'assiette ; pour les médicaments, la FAQ spécifique ci-dessus est plus directement pertinente.
-4. **DPM — Réglementation du médicament / prix des médicaments** :  
-   https://dpm.tn/accueil/reglementation/28-banner/173-reglementation-du-medicament  
-   La page répertorie le cadre du prix réglementé : lois n° 91-64, 95-42 et 99-41 ; décrets n° 91-1996 et 95-1142 ; arrêtés des 21 mai 1982, 14 mars 1988 et 29 février 1996 ; circulaires 137/92 et 60/92. Ce répertoire donne le cadre, mais pas à lui seul la grille de prix courante.
-5. **PCT — Circulaire officielle n° 2026/30, juillet 2026**, référencée dans le jeu de données public Idaraty :  
-   https://www.idaraty.tn/public/index.php/fr/datasets/phct-prix-medicaments-07-2026  
-   Le jeu de données attribue la publication à la Pharmacie Centrale de Tunisie et annonce 306 références de prix de gros TTC, prix pharmacie TTC et prix public TTC. Il s'agit d'une mise à jour de prix (circulaire 2026/30), pas d'une preuve que les 306 lignes constituent l'intégralité du catalogue national.
-6. **DPM — Liste des AMM en vigueur des médicaments à usage humain**, mise à jour au 07/10/2026 :  
-   https://dpm.tn/medicament/humain/liste-des-medicaments  
-   La page distingue listes par DCI, laboratoire, spécialité, classe thérapeutique, AMM supprimées et AMM suspendues. Ce référentiel AMM est distinct de la liste de prix PCT.
-7. **DPM — Réglementation de la pharmacie privée** (cadre général des textes prix/produits) :  
+6. **DPM — Réglementation du médicament / prix des médicaments** :
+   https://dpm.tn/accueil/reglementation/28-banner/173-reglementation-du-medicament
+   - La page répertorie le cadre du prix réglementé : lois n° 91-64, 95-42 et 99-41 ; décrets n° 91-1996 et 95-1142 ; arrêtés des 21 mai 1982, 14 mars 1988 et 29 février 1996 ; circulaires 137/92 et 60/92. Ce répertoire donne le cadre, mais pas à lui seul la grille de prix courante.
+7. **PCT — Circulaire officielle n° 2026/30, juillet 2026**, référencée dans le jeu de données public Idaraty :
+   https://www.idaraty.tn/public/index.php/fr/datasets/phct-prix-medicaments-07-2026
+   - Le jeu de données attribue la publication à la Pharmacie Centrale de Tunisie et annonce 306 références de prix de gros TTC, prix pharmacie TTC et prix public TTC. Il s'agit d'une mise à jour de prix (circulaire 2026/30), pas d'une preuve que les 306 lignes constituent l'intégralité du catalogue national.
+8. **DPM — Liste des AMM en vigueur des médicaments à usage humain**, mise à jour au 07/10/2026 :
+   https://dpm.tn/medicament/humain/liste-des-medicaments
+   - La page distingue listes par DCI, laboratoire, spécialité, classe thérapeutique, AMM supprimées et AMM suspendues. Ce référentiel AMM est distinct de la liste de prix PCT.
+9. **DPM — Réglementation de la pharmacie privée** :
    https://dpm.tn/accueil/reglementation/28-banner/168-reglementation-de-la-pharmacie-privee
 
-## 2. Constat critique — taux TVA PO de 7 % vs source Ministère des Finances de 6 %
+## 2. Vérification du taux général et portée de la règle PO
 
-La décision produit du PO actuellement consignée prévoit un champ TVA par produit, un taux prérempli à **7 % en Tunisie**, modifiable par le pharmacien titulaire selon la nature fiscale du médicament ou une évolution de la loi de finances, avec historisation du taux appliqué à la vente.
+La décision produit du PO prévoit un champ TVA par produit, un taux prérempli à **7 % en Tunisie**, modifiable par le pharmacien titulaire selon la nature fiscale du médicament ou une évolution de la loi de finances, avec historisation du taux appliqué à la vente.
 
-La FAQ officielle du Ministère des Finances indique au contraire **6 % pour les médicaments et produits pharmaceutiques depuis le 1er janvier 2016**, avec suspension de TVA pour certaines spécialités sans similaires fabriquées localement relevant des positions tarifaires 30.03 et 30.04.
+La FAQ du Ministère des Finances encore accessible affiche 6 % depuis 2016, mais elle est dépassée sur ce point : l'article 43 de la loi n° 2017-66 du 18 décembre 2017 remplace le taux de 6 % par 7 % partout où il est prévu dans les textes, à compter du 1er janvier 2018. La note commune officielle n° 5/2018 confirme ce relèvement général. Les médicaments étaient classés dans le tableau B nouveau au taux réduit de 6 % avant cette hausse ; le taux de 7 % devient donc le taux de référence, sous réserve des exceptions et suspensions propres à certaines positions tarifaires.
 
-La loi de finances 2026 consultée ne semble pas modifier ce taux général pour les ventes en officine ; ses dispositions santé repérées portent notamment sur des acquisitions de l'ANMPS et des équipements médicaux.
+La note commune officielle n° 07/2025 examine les changements TVA de la loi de finances 2025 (électricité domestique et ventes de logements) sans signaler de changement du taux des médicaments. Le portail officiel JIBAYA référence un Code de TVA 2026 ; l'extraction de son PDF reste à compléter pour le contrôle final du tableau B.
 
-**Conclusion documentaire :** le taux de 7 % ne peut pas être présenté comme le taux légal tunisien par défaut applicable à tous les médicaments sur la base des sources officielles trouvées. Il existe une contradiction entre le paramétrage métier PO de 7 % et la source officielle fiscale de 6 %.
-
-**Arbitrage PO requis avant de transformer cette règle en valeur par défaut légale :**
-- soit maintenir 7 % comme valeur provisoire de configuration, clairement non certifiée et modifiable par le titulaire ;
-- soit remplacer le préremplissage des médicaments par 6 %, en conservant une gestion par produit des régimes de suspension/exonération et autres cas fiscaux ;
-- soit fournir une source fiscale officielle plus récente ou une analyse écrite de l'expert-comptable/DGI justifiant le 7 % pour le périmètre précis des médicaments concernés.
-
-Aucune modification de la décision PO ou du logiciel n'est effectuée par ce dossier.
+**Conclusion documentaire affinée :** le préremplissage PO à **7 % est cohérent avec le relèvement légal général de 2018** et ne doit pas être remis en cause sur la base de la FAQ 6 % non actualisée. Il faut cependant distinguer le taux général de 7 % des cas de suspension/exonération et confirmer la position tarifaire de chaque référence, notamment les médicaments sans similaires locaux relevant des positions 30.03 et 30.04. Aucune modification de la décision PO n'est requise sur la seule base de cette recherche.
 
 ## 3. Conséquences de conception à instruire pour R44
 
-1. Distinguer **taux**, **régime fiscal** et **preuve d'application** : un produit peut relever du taux de 6 %, d'une suspension conditionnelle, d'une exonération ou d'un autre régime. Une suspension de TVA ne doit pas être automatiquement représentée comme un taux zéro sans avis fiscal.
+1. Distinguer **taux**, **régime fiscal** et **preuve d'application** : le taux général de référence pour les médicaments du tableau B est 7 % après l'article 43 de la LF 2018 ; certains produits peuvent relever d'une suspension conditionnelle ou d'un autre régime. Une suspension de TVA ne doit pas être automatiquement représentée comme un taux zéro sans avis fiscal.
 2. Conserver par référence : code tarifaire/position, catégorie, taux ou régime, source légale, date d'effet, date de fin, justificatif et historique.
 3. Laisser au titulaire le pouvoir d'actualiser les paramètres dans les limites définies par le PO, mais journaliser l'acteur, la date, la justification et l'effet sur les ventes futures.
 4. Historiser la règle appliquée sur chaque vente ; ne jamais recalculer rétroactivement les ventes déjà clôturées sur la base d'un nouveau taux.
@@ -64,16 +64,16 @@ Aucune modification de la décision PO ou du logiciel n'est effectuée par ce do
 
 ## 5. Questions à adresser à la DGI / expert-comptable / PCT / DPM
 
-- Confirmer par écrit le taux applicable à chaque catégorie de médicaments en officine à la date d'effet actuelle, l'exception de suspension pour les positions 30.03/30.04 et la portée exacte de la FAQ 6 %.
-- Confirmer si le 7 % PO peut correspondre à un sous-ensemble précis de produits ou à un ancien régime, et identifier le texte qui le fonde.
+- Confirmer par écrit l'application du taux de 7 % après l'article 43 de la loi 2017-66, les régimes de suspension/exonération (positions 30.03/30.04) et la classification tarifaire des références concernées ; obtenir le PDF du Code TVA 2026 et vérifier son tableau B.
+- Confirmer le traitement des produits hors médicaments (parapharmacie, dispositifs, accessoires, services) et les éventuels régimes particuliers par position tarifaire.
 - Fournir la version intégrale et officielle de la circulaire PCT 2026/30 et confirmer si elle ne contient que les 306 lignes modifiées ou un catalogue complet.
 - Confirmer le processus officiel de mise à jour des prix, l'autorité qui valide, la date d'effet et la manière de traiter un produit dont l'AMM est suspendue ou supprimée.
 - Obtenir les textes et référentiels à jour des prix et régimes fiscaux pour les produits non médicamenteux vendus en officine.
 
 ## 6. Conclusion et statut
 
-**Source fiscale officielle identifiée ; contradiction matérielle avec la règle métier PO de 7 % ; source de prix PCT récente identifiée mais périmètre du fichier à confirmer.**
+**Source fiscale officielle identifiée ; le taux PO de 7 % est corroboré par l'article 43 de la loi de finances 2018 ; la FAQ 6 % est historique et non actualisée ; les exceptions par position tarifaire et le PDF du Code TVA 2026 restent à contrôler. Source de prix PCT récente identifiée, périmètre du fichier à confirmer.**
 
-R44 reste **OUVERT** et nécessite un arbitrage PO ainsi qu'une validation fiscale externe. R51 reste **OUVERT** jusqu'à réception du fichier PCT complet et à jour, et confirmation du processus officiel de mise à jour. R42/R43 restent ouverts pour la qualification des catégories et le statut AMM.
+R44 reste **OUVERT** pour la qualification des exceptions et la validation fiscale par produit ; aucun arbitrage PO sur le taux général de 7 % n'est requis à ce stade. R51 reste **OUVERT** jusqu'à réception du fichier PCT complet et à jour, et confirmation du processus officiel de mise à jour. R42/R43 restent ouverts pour la qualification des catégories et le statut AMM.
 
 Aucun taux n'est modifié dans le produit ; aucun prix réglementé n'est importé ou déclaré validé par ce dossier.
