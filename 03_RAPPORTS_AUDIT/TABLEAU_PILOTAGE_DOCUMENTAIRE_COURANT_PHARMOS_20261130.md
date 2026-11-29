@@ -48,6 +48,8 @@ Ce tableau est la vue de travail unique pour éviter de suivre séparément des 
 
 ## 5. Arbitrages et références historiques à traiter avec prudence
 
+La concordance détaillée des ARB-04 à ARB-14 avec les décisions PO postérieures est publiée dans l'[addendum de concordance](CONCORDANCE_ARB04_ARB14_DECISIONS_PO_POSTERIEURES_20261130.md). Elle évite de remonter au PO les questions déjà couvertes et maintient ouvertes celles qui ne le sont que partiellement.
+
 - **ARB-01** : choix du moteur non arbitré ; aucune option (A1/A2/A3 ou autre) n'est retenue. PT-13 et prototypes liés requis avant arbitrage.
 - **ARB-02** : fermé par D3 ; une base physiquement distincte par pharmacie, sans imposer un serveur dédié ; ne rouvre pas le choix du moteur.
 - **ARB-03** : entrée historique du registre v1.2.13 ; supersédée par INC-06 et l'arbitrage PO du 27/11 (D6/D37/D44, option B). Ne pas la recompter comme arbitrage encore à prendre.
