@@ -1,3 +1,5 @@
+- **[Traçabilité réglementaire R23–R33 / EXT04](TRA%C3%87ABILITE_REGLEMENTAIRE_R23_R33_EXT04_20261130.md)** — 30/11/2026 ; preuves officielles attendues, interlocuteurs et dépendances ; option B préservée, tiers payant CNAM/mutuelles hors V1, R23–R33 maintenus ouverts.
+
 - **[Traçabilité réglementaire R1–R22 / EXT03](TRA%C3%87ABILITE_REGLEMENTAIRE_R1_R22_EXT03_20261130.md)** — 30/11/2026 ; matrice par point des preuves officielles à obtenir, interlocuteurs et dépendances produit ; R1–R22 restent ouverts, aucune validation juridique acquise.
 
 - **[Concordance ARB-04 à ARB-14 / décisions PO postérieures](CONCORDANCE_ARB04_ARB14_DECISIONS_PO_POSTERIEURES_20261130.md)** — 30/11/2026 ; identifie les ARB déjà couverts en tout ou partie par D72–D86 et la décision du 20/11, sans fermeture abusive ; ARB-01 reste ouvert, ARB-02 fermé par D3, ARB-03 supersédé par INC-06.
