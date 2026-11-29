@@ -1,4 +1,4 @@
-- [Audit documentaire global v0.69](../03_RAPPORTS_AUDIT/AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.69.md) — 29/11/2026 ; intégration documentaire sélective des spécifications EXT06 v1.1.6, sans changement des statuts PO.
+- [Audit documentaire global v0.70](../03_RAPPORTS_AUDIT/AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.70.md) — 29/11/2026 ; contrôle détaillé EXT04 option B, sans changement des statuts PO.
 
 # Référentiel de conception PHARM'OS
 
