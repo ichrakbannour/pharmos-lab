@@ -1,3 +1,5 @@
+- **[Audit documentaire global v0.56](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.56.md)** — 29/11/2026 ; rectification P43.2 : suite complète relancée en P43.2-B, 975/971/4 ; publication du rapport source.
+
 - **[Audit documentaire global v0.55](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.55.md)** — 29/11/2026 ; écart entre TVA PO « chaque produit / 7 % » et P43.2 limité à deux types ; traçabilité des permissions correction/annulation ; tests historiques P43.2 non relancés après corrections.
 
 - **[Audit documentaire global v0.54](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.54.md)** — 29/11/2026 ; récupération des sources D3/architecture ; distinction entre D3 arbitrée, moteur ARB-01 ouvert, recommandation O4/O1 non arbitrée et PT-13/A-JUR-01 non levés.
@@ -98,4 +100,6 @@ Rapports d'audit et de suivi PHARM'OS.
 - [Audit de cohérence v1.3.1](RAPPORT_AUDIT_FINAL_COHERENCE_PHARMOS_v1.3.1.md) et [v1.3.2](RAPPORT_AUDIT_FINAL_COHERENCE_PHARMOS_v1.3.2.md) — historiques, 04/11/2026.
 - [Plan directeur v1.3.2](PLAN_DIRECTEUR_FINALISATION_PHARMOS_v1.3.2.md), [registre d'actions v1.3.2](REGISTRE_ACTIONS_PHARMOS_v1.3.2.md) et [tableau GO P0 v1.3.2](TABLEAU_SYNTHESE_GO_P0_PHARMOS_v1.3.2.md) — sources historiques associées.
 
-Ce dossier centralise les rapports de missions, audits, tests, anomalies, corrections et validations. Un rapport historique ne vaut jamais autorisation technique actuelle.
+Ce dossier centralise les rapports de missions, audits, tests, anomalies, corrections et validations.
+
+- [Rapport source P43.2 — TVA par produit, prix, correction V1 et constat PM2/DEMO](RAPPORT_P43_2_TVA_PRIX_RESPONSIVE_PM2_v1.0.md) — source historique du 27/11 ; mission PARTIELLE ; résultat final P43.2-B : 975 tests, 971 réussis, 4 échecs connus non résolus. Son périmètre TVA (défaut 7 % uniquement pour MEDICAMENT/PARAPHARMACIE) est dépassé par la clarification PO du 27/11. Un rapport historique ne vaut jamais autorisation technique actuelle.
