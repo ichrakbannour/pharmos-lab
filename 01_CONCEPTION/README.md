@@ -1,4 +1,4 @@
-- [Audit documentaire global v0.70](../03_RAPPORTS_AUDIT/AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.70.md) — 29/11/2026 ; contrôle détaillé EXT04 option B, sans changement des statuts PO.
+- [Audit documentaire global v0.71](../03_RAPPORTS_AUDIT/AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.71.md) — 29/11/2026 ; intégration des décisions PO QPF et CONTROL & AUDIT dans EXT02, sans création de décision D.
 
 # Référentiel de conception PHARM'OS
 
