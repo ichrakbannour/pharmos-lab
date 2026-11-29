@@ -108,3 +108,8 @@ Dossier publié : [sources référentiels, immobilisations et comptabilité](${d
 ### Complément documentaire R47/R48 (30/11/2026)
 
 Dossier publié : [sources services pharmaceutiques et responsabilité du titulaire](${dossier}). R47 : injections/vaccinations encadrées par un arrêté du 15/07/2021, avec qualification/attestation pour les préparateurs et registre spécial coté/paraphé ; D78, journal générique de service, ne couvre pas à lui seul ces mentions. Les autres actes et services restent à confirmer. R48 : les textes distinguent titulaire, gérant/associé, pharmacien assistant et remplaçant ; une délégation logicielle ne transfère ni qualité professionnelle ni autorisation administrative. **R47/R48 restent ouverts** ; ARB-11 reste à instruire, aucune décision PO nouvelle n'est présumée.
+
+
+### Complément documentaire R49 (30/11/2026)
+
+Dossier publié : [sources annulations, journée d'exploitation et clôture R49](DOSSIER_SOURCES_ANNULATIONS_JOURNEE_EXPLOITATION_CLOTURE_R49_20261130.md). Les sources officielles du ministère confirment la date de l'opération sur facture et la numérotation continue ; l'article 18 du Code TVA prévoit une facture globale quotidienne pour certaines ventes de détail aux consommateurs. La loi 96-112 impose une chronologie comptable jour par jour. D75 reste une règle métier de période d'annulation et ne déplace pas la date fiscale. Le décret de caisse 2019-1126 vise la consommation sur place, non la vente officinale par assimilation. La LF 2026 étend la facturation électronique aux prestations de services ; l'application précise aux services officinaux reste à confirmer. **R49 reste OUVERT** ; VEF-07/VEF-12 non obtenues ; aucun arbitrage PO, statut R ou GO technique modifié.
