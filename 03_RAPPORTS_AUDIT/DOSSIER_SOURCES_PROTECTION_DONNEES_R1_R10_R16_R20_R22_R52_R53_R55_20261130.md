@@ -58,7 +58,7 @@
 
 ## 5. Conclusion et statut
 
-**Source officielle de la loi identifiée ; corpus d'application partiellement identifié ; interprétation PHARM'OS non acquise.** Les décrets 2007-3003/3004 sont référencés par l'INPDP ; le texte consulté du décret 3004 fournit des exigences concrètes à intégrer au dossier. La tension loi/décret sur l'autorisation du traitement de données de santé, l'application de l'article 22 aux agents/sous-traitants et les modalités de destruction de l'article 45 nécessitent une réponse écrite de l'INPDP et un avis juridique.
+**Source officielle de la loi identifiée ; corpus d'application partiellement identifié ; interprétation PHARM'OS non acquise.** Les décrets 2007-3003/3004 sont référencés par l'INPDP ; le texte consulté du décret 3004 fournit des exigences concrètes à intégrer au dossier. Le manuel de procédures INPDP et le formulaire santé établissent une voie administrative concrète (déclaration générale + demande d'autorisation santé jointe) ; l'articulation juridique entre l'article 15 de la loi et l'article 11 du décret reste à faire confirmer pour le scénario PHARM'OS. L'application de l'article 22 aux agents/sous-traitants et les modalités de destruction de l'article 45 nécessitent également une réponse écrite de l'INPDP et un avis juridique.
 
 **R1, R5, R10, R16, R20, R22, R29, R50, R52, R53 et R55 restent OUVERTS.** Aucun statut R n'est modifié ; aucune autorisation n'est réputée obtenue.
 
