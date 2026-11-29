@@ -15,6 +15,8 @@
    - Articles 43–53 : mentions sur ordonnance, justificatifs, facturation informatisée/non informatisée, vignettes, bulletin de soins, décompte et délais.
    - Articles 52–54 : décompte de tiers payant, pièces originales, délai de dépôt de 60 jours et reçu mécanisé.
    - Article 89 : disposition transitoire de tiers payant (30 % perçu du bénéficiaire et solde réclamé à la CNAM), dans l'attente du système d'information prévu à l'article 33.
+
+**Réserve de langue et de force probante :** le PDF JORT consulté porte explicitement la mention « traduction française pour information ». Il permet de repérer les articles et d'établir la publication de l'arrêté, mais toute interprétation juridique définitive doit être contrôlée sur le texte arabe officiel publié au JORT. La copie française ne doit pas être présentée comme une version authentique opposable si le texte arabe diffère.
 2. **Agence Tunis Afrique Presse (TAP), 30 octobre 2026, 18:22**, « Le Syndicat des pharmaciens d'Officine de Tunisie suspend le système du tiers payant avec la CNAM » :
    https://www.tap.info.tn/fr/Portail-Titres-de-l-actualit%C3%A9/20749684-le-syndicat-des
    - TAP rapporte que le SPOT a annoncé le 30 octobre 2026 la suspension du tiers payant à compter du 1er novembre 2026.
