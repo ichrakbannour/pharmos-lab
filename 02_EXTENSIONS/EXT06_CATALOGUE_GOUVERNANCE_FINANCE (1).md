@@ -643,6 +643,8 @@ Règles :
 
 ### 5.6 Définitions financières uniques (Partie 7D)
 
+**Portée V1 — option B (D6/D37/D44).** Les définitions génériques ci-dessous ne rendent pas le tiers payant CNAM/mutuelles actif. En V1, seules les créances qui découlent d'une convention privée effectivement applicable et activée après vérification/validation peuvent être prises en compte. Le remboursement par l'assuré correspond au paiement intégral du patient et ne crée aucune créance organisme. Les créances, règlements et rapprochements CNAM/mutuelles sont des scénarios futurs désactivés ; toute activation CNAM exige une décision PO et une autorisation technique distinctes.
+
 Chaque grandeur a **une seule définition**, utilisée par tous les écrans, rapports, exports et l'IA.
 
 | Grandeur | Définition | Source | Ne contient pas |
@@ -650,7 +652,7 @@ Chaque grandeur a **une seule définition**, utilisée par tous les écrans, rap
 | **Chiffre d'affaires (CA) HT / TTC** | Σ lignes de vente validées − annulations − avoirs (par date d'opération), tous payeurs confondus | `sale_lines`, `corrective_operation_lines` | Règlements d'organismes, encaissements, TVA (pour le HT) |
 | **Coût des ventes** | Σ quantités vendues nettes × coût du lot figé sur la ligne | `sale_lines.cout_unitaire` | Pertes, charges |
 | **Marge commerciale (brute)** | CA HT − coût des ventes | Couche métriques | Charges d'exploitation |
-| **Créances** | Clients (crédit) + organismes (EXT04) + autres, à une date | `party_ledger` | CA futur |
+| **Créances** | Clients (crédit) + organismes de conventions privées applicables et actives + autres, à une date ; CNAM/mutuelles hors V1 | `party_ledger` | CA futur |
 | **Dettes** | Fournisseurs (marchandises et charges) + salaires et organismes sociaux + emprunts (capital restant) + fiscales | `party_ledger`, `loans` | Engagements non facturés |
 | **Encaissements** | Entrées réelles d'argent : caisse (part patient), banque (règlements d'organismes, clients) | `payments` (in), `cash_movements` | Créances non réglées |
 | **Décaissements** | Sorties réelles : fournisseurs, salaires, emprunts, impôts, remboursements clients | `payments` (out), `cash_movements` | Dettes non payées |
@@ -661,8 +663,7 @@ Chaque grandeur a **une seule définition**, utilisée par tous les écrans, rap
 | **Charges fixes / variables** | Selon `expense_categories.nature_analytique` | Paramétrage | — |
 
 Règles :
-1. **Un règlement CNAM ou d'assurance est un encaissement qui solde une créance**, jamais une vente (EXT04 §7.2). Le CA
-   de la vente tiers payant est constaté une seule fois, à la validation.
+1. **Un règlement lié à une convention privée applicable et active est un encaissement qui solde une créance**, jamais une vente (EXT04 §7.2). Le règlement CNAM/mutuelle relève d'un scénario futur désactivé en V1 ; il ne peut être activé qu'après les conditions PO et réglementaires de D6/D37/D44. Le CA de la vente concernée est constaté une seule fois, à la validation.
 2. Les résultats calculés par PHARM'OS sont **indicatifs** (gestion). Le résultat officiel est établi par l'expert-comptable ;
    l'écran l'indique explicitement **[À VALIDER R46]**.
 3. Les remboursements de capital d'emprunt sont des décaissements, pas des charges ; les investissements sont des décaissements
@@ -672,13 +673,15 @@ Règles :
 
 ### 5.7 Tableau de bord financier (G23)
 
+**Filtre de périmètre V1 :** afficher, le cas échéant, les créances issues de conventions privées effectivement applicables et actives. Les encours CNAM/mutuelles, leurs bordereaux et leurs règlements ne sont pas des indicateurs opérationnels V1 ; ils restent dans la cible future désactivée. Le remboursement par l'assuré ne génère pas de créance organisme.
+
 | Indicateur | Définition (§5.6) | Comparaisons |
 |---|---|---|
 | Chiffre d'affaires | CA HT et TTC | Période précédente, N−1 |
 | Marge brute | Montant et taux | Idem |
 | Charges fixes, charges variables | Par catégorie | Budget (si saisi), N−1 |
 | Résultat d'exploitation (indicatif) | — | Idem |
-| Créances CNAM et assurances | Encours par organisme, balance âgée (EXT04 TP2) | — |
+| Créances de conventions privées actives | Encours par organisme privé et balance âgée, si une convention applicable est effectivement activée ; CNAM/mutuelles hors V1 | — |
 | Dettes fournisseurs | Encours, échues, à échoir 30 j | — |
 | Trésorerie | Actuelle et projetée à 30 / 60 / 90 j (échéancier `due_dates`, prévision d'encaissement EXT04) | — |
 | Échéances | Calendrier : fournisseurs, emprunts, impôts, salaires, chèques émis | — |
@@ -971,6 +974,8 @@ Numérotation à la suite d'EXT05 (R34 à R41). Tant qu'un point n'est pas confi
 
 ### 10.5 Finance et comptabilité (S-FIN)
 
+**Statut des scénarios :** les tests relatifs à une convention privée ne sont applicables en V1 que si une convention source/contrat a été vérifiée et explicitement activée. Les scénarios CNAM/mutuelles restent des spécifications futures, désactivées et non exécutables dans le périmètre V1.
+
 | ID | Scénario | Résultat attendu |
 |---|---|---|
 | FIN-01 | Facture de charge sans pièce justificative | Refus de validation |
@@ -979,10 +984,10 @@ Numérotation à la suite d'EXT05 (R34 à R41). Tant qu'un point n'est pas confi
 | FIN-04 | Acompte versé puis imputé | Solde de l'acompte et de la facture exacts |
 | FIN-05 | Charges récurrentes | Brouillons générés, aucune charge validée automatiquement |
 | FIN-06 | Échéance d'emprunt payée | Capital en diminution de dette, intérêts en charge financière |
-| FIN-07 | Rapprochement bancaire d'un règlement d'organisme | Lettrage de la créance (EXT04) ; aucune vente créée |
+| FIN-07 | Rapprochement bancaire d'un règlement au titre d'une convention privée active | Lettrage de la créance applicable (EXT04) ; aucune vente créée |
 | FIN-08 | Import de paie avec un collaborateur inconnu | Écart signalé, import non validable |
 | FIN-09 | Définitions : CA, marge, créances, dettes, encaissements, décaissements, trésorerie | Valeurs identiques au jeu calculé à la main |
-| FIN-10 | Règlement CNAM de 70 sur une vente tiers payant | CA inchangé ; encaissement +70 ; créance −70 |
+| FIN-10 | **Scénario futur désactivé —** règlement CNAM de 70 sur une vente en tiers payant (hors V1) | À conserver comme spécification de compatibilité future uniquement ; aucun flux V1, aucune créance ni aucun encaissement CNAM |
 | FIN-11 | Écritures générées pour une vente, une annulation, un retour, une facture, un règlement | Débit = crédit ; comptes conformes aux règles de passation ; contre-passation pour les corrections |
 | FIN-12 | Période verrouillée : nouvelle correction | Écriture datée dans la période ouverte suivante |
 | FIN-13 | Réouverture d'une période exportée | Refus |
