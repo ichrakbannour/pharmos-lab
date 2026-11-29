@@ -1,3 +1,5 @@
+- **[Audit documentaire global v0.63](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.63.md)** — 29/11/2026 ; comparaison exacte de la source EXT03 v1.1 avec la copie publiée : écarts D28/D29/D33/D34/D39 ; D37/D40 postérieures PO préservées.
+
 - **[Audit documentaire global v0.62](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.62.md)** — 29/11/2026 ; cohérence conception v1.2.1 / addenda : TVA P10/P19, statuts D27–D40, compteurs historiques, pièces compagnons et correction des index.
 
 - **[Audit documentaire global v0.61](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.61.md)** — 29/11/2026 ; EXT03/EXT04 confrontées à la matrice PO v1.3.5 : écarts D28/D29/D33/D34/D36, signalétique du périmètre v1 option B et réserves réglementaires.
