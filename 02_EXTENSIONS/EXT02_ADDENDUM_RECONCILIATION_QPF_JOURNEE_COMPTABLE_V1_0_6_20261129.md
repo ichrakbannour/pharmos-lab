@@ -4,7 +4,7 @@
 **Base publiée :** `02_EXTENSIONS/EXT02_RH_TEAM_MANAGEMENT.md` (v1.0 du 03/11/2026).  
 **Source historique :** EXT02 v1.0.6 du 10/11/2026, `docs/EXT02_RH_TEAM_MANAGEMENT_v1.0.6.md`, empreinte SHA-256 `f25e7e5a4af283b5e5ed89cc8dd24586ae3bb415124fb553487526adca0603c0` (94 301 octets, 947 lignes), identifiée et vérifiée dans l'audit v0.59.  
 **Autorité :** décisions PO QPF du 10/11, décision PO gouvernance ADMIN-PHARMACIEN titulaire du 20/11, matrice PO D1–D86 v1.3.5.  
-**Statut :** addendum documentaire ; aucune décision D nouvelle, aucun schéma, aucune permission nommée, aucun code ou GO technique créé.
+**Statut :** addendum documentaire ; aucune décision D nouvelle, aucun schéma, aucune permission créée ou définitivement arrêtée, aucun code ou GO technique créé.
 
 ## 1. Objet et règle de priorité
 
@@ -48,10 +48,10 @@ La source v1.0.6 ne fournit pas les éléments suivants ; ils ne doivent pas êt
 1. le nom de la table ou de l'entité technique représentant la journée comptable ;
 2. les colonnes, clés et relations de cette entité ;
 3. son éventuel lien avec `accounting_periods` de M20 ;
-4. le nom exact de la permission permettant de clôturer la journée ;
-5. le détail des droits et délégations techniques associés à cette permission.
+4. la confirmation définitive du nom et de l'attribution de la permission proposée `cash.accounting_day.close` ;
+5. les modalités précises de son éventuelle délégation et les contrôles techniques associés.
 
-**QPF-19 reste donc OUVERT.** Le présent addendum ne crée aucune table, colonne, relation, permission ou décision D87.
+La source propose `cash.accounting_day.close`, distincte de `accounting.period.close`, comme permission de clôture de la journée : elle serait réservée à l'ADMIN, non délégable par défaut mais exceptionnellement délégable à un collaborateur nommément désigné, avec modification, révocation et traçabilité. Cette proposition n'est pas une permission créée ni un choix technique arrêté. **QPF-19 / QPF-24 restent OUVERTS** sur le nom final, l'attribution et les modalités d'exercice/délégation. Le présent addendum ne crée aucune table, colonne, relation, permission ou décision D87.
 
 ## 4. Articulation avec la décision PO du 20/11
 
@@ -76,7 +76,7 @@ Ne pas confondre :
 | Sessions individuelles et multiples par journée | Règle métier documentée |
 | Blocages de clôture et identification de la session | Règle métier documentée |
 | Modèle de données de la journée | Non spécifié — QPF-19 ouvert |
-| Permission exacte de clôture | Non spécifiée — QPF-19 ouvert |
+| Permission de clôture | `cash.accounting_day.close` proposée par la source, non créée ni définitivement arrêtée ; QPF-19 / QPF-24 ouverts |
 | D17–D26 | PROPOSÉES dans la matrice PO v1.3.5 |
 | Droit du travail, congés, majorations, conservation RH | Validations propres à instruire |
 | R49 et validations comptables/réglementaires externes | Non closes |
@@ -91,6 +91,32 @@ Les repères `DSP-16.x`, `HAR-xx` et `QPF-xx` sont des identifiants documentaire
 4. Ne pas transformer les QPF en arbitrage global de D17–D26.
 5. Conserver la décision PO du 20/11 sans la confondre avec l'approbation d'écarts de caisse.
 6. Ne pas publier EXT02 v1.0.6 comme version courante sans réconciliation contrôlée de ses autres sections et dépendances.
+
+
+
+## 8. Contrôles de caisse et mouvements de trésorerie — compléments PO QPF
+
+### 8.1 Espèces, chèques et paiements par carte
+
+- Le solde théorique des espèces est : fond initial + entrées espèces − sorties espèces.
+- Le comptage physique et la saisie du montant compté sont obligatoires ; l'écart est calculé automatiquement, jamais ajusté automatiquement, toujours visible et traçable.
+- Toute sortie physique d'espèces est enregistrée ; pour un paiement mixte, seule la composante espèces entre dans le solde physique.
+- Les chèques et justificatifs carte sont contrôlés séparément des espèces, à chaque session, puis consolidés et contrôlés au niveau de la journée comptable. Ils ne sont jamais inclus dans le solde physique des espèces.
+- Les écarts entre paiements enregistrés et justificatifs disponibles sont visibles et traçables. La méthode détaillée de contrôle n'est pas définie.
+
+### 8.2 Dépôt d'espèces — transfert interne en deux étapes
+
+Le retrait physique est rattaché à la journée comptable de la session pendant laquelle l'argent quitte le tiroir. L'opération bancaire conserve sa date de déclaration ; sa date comptable correspond à la date réelle d'exécution ou de confirmation du crédit. Tant que le crédit n'est pas confirmé, le dépôt reste « déclaré / en attente » et n'entre pas dans les fonds bancaires disponibles. Le retrait et le crédit sont deux étapes d'un même transfert interne de trésorerie, jamais une dépense suivie d'un revenu. Le retrait est immédiatement déduit du solde physique du tiroir.
+
+### 8.3 Date comptable et permission proposée
+
+- La journée suivante est normalement datée X+1 ; l'ADMIN autorisé peut modifier cette date, sans obligation d'ouvrir une journée pour chaque jour civil.
+- La date comptable appartient à la journée ; les sessions qui lui sont rattachées et leurs opérations héritent de cette date.
+- La date n'est modifiable que tant que la journée est ouverte ; ancienne date, nouvelle date, auteur, horodatage et motif sont conservés.
+- Après clôture, aucune modification directe : la correction passe par une opération corrective distincte et liée ; une opération clôturée ou rapprochée n'est pas réécrite.
+- La source propose `cash.accounting_day.close`, distincte de `accounting.period.close`. La proposition prévoit un droit ADMIN, non délégable par défaut mais exceptionnellement délégable à un collaborateur nommé ; la délégation est modifiable, révocable et tracée. Le code et les modalités restent à confirmer, et aucun droit n'est créé par cet addendum.
+
+Ces compléments sont des règles métier documentées. R49 et les validations comptables/fiscales externes restent ouvertes ; VEF-01 à VEF-13 demeurent NON OBTENUES dans le registre historique.
 
 ## 7. Limites
 
