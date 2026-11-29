@@ -8,7 +8,7 @@ Les fichiers présents sont des versions de conception/proposition. Leur présen
 - **EXT03 — Ordonnances et prescripteurs** : [fichier publié](EXT03_ORDONNANCES_PRESCRIPTEURS.md), version affichée 1.0 (proposition). Le fichier a été actualisé pour propager D37 option B et D40 ; D27–D36 et D38–D39 restent à lire selon la matrice PO. La copie d'archive EXT03 v1.1 est antérieure à l'arbitrage INC-06 du 27/11 et ne doit pas la remplacer sans comparaison.
 - **EXT04 — CNAM, conventions et assurances** : [fichier publié](EXT04_CNAM_CONVENTIONS_ASSURANCES.md), proposition v1.0 enrichie après arbitrage option B du 27/11. D6/D44 prévalent : remboursement par l'assuré et conventions privées en v1 ; aucune convention active par défaut ; tiers payant CNAM/mutuelles exclu de la v1 ; activation future soumise à vérification officielle et validation PO distincte. D45–D58 restent proposées.
 - **EXT05 — Annulations, retours et délégations** : [fichier publié](EXT05_ANNULATIONS_RETOURS_DELEGATIONS.md), version affichée 1.0 (proposition) avec propagation de D61/D66 caducs et D74/D75. D59, D60, D62–D65 et D67–D71 restent proposées selon la matrice PO. La version d'archive v1.0.7 contient des harmonisations complémentaires du 10/11 ; comparaison et réconciliation restent nécessaires. En outre, la [décision PO du 20/11 sur la gouvernance titulaire/collaborateurs](../04_DECISIONS_PO/DECISION_PO_GOUVERNANCE_ADMIN_PHARMACIEN_TITULAIRE_20261120.md) exige une permission explicite distincte pour qu'un collaborateur corrige/annule sa propre opération ; l'articulation avec `sale.void.request`, `sale.void.execute` et `sale.void.approve` reste à arbitrer. D74 (`stock.return.decide`) ne règle pas à lui seul cette question.
-- **EXT06 — Catalogue, gouvernance et finance** : [fichier publié](EXT06_CATALOGUE_GOUVERNANCE_FINANCE_v1.1.md), version 1.1 du 03/11/2026. D72–D86 sont à interpréter selon la matrice PO v1.3.5, qui prévaut sur les anciennes propositions d'EXT06. La version d'archive v1.1.6 contient des harmonisations finance complémentaires du 10/11 ; elle n'est pas encore publiée individuellement ici.
+- **EXT06 — Catalogue, gouvernance et finance** : [copie actuelle réconciliée PO](EXT06_CATALOGUE_GOUVERNANCE_FINANCE%20(1).md), fichier portant la version interne 1.0 (03/11) mais actualisé par commits des 27 et 28/11 pour intégrer la matrice PO v1.3.5 et la clarification TVA du 27/11. Son §11.1 reprend les statuts courants D72–D86 et son §4.5 formalise le préremplissage opérationnel à 7 %. La copie [v1.1](EXT06_CATALOGUE_GOUVERNANCE_FINANCE_v1.1.md) a été archivée le 27/11 et doit être conservée comme historique ; la v1.1.6 de l'archive source reste une version historique antérieure aux arbitrages PO fin novembre.
 
 ## Gouvernance ADMIN-PHARMACIEN TITULAIRE — décisions du 17/20 novembre
 
@@ -29,7 +29,7 @@ La référence est la [clarification PO TVA du 27/11/2026](../04_DECISIONS_PO/CL
 - taux appliqué figé sur chaque ligne de vente, sans recalcul rétroactif ;
 - R44 reste ouverte pour la validation réglementaire/comptable des taux réellement applicables.
 
-La clarification est une décision PO autonome et ne crée pas D87. Le corps d'EXT06 v1.1 n'a pas encore été révisé pour intégrer cette clarification ; son intégration doit se faire dans une version contrôlée, sans réécriture rétroactive de l'original.
+La clarification est une décision PO autonome et ne crée pas D87. Elle est déjà intégrée dans la copie EXT06 réconciliée PO [EXT06 (1).md](EXT06_CATALOGUE_GOUVERNANCE_FINANCE%20(1).md), §4.5. La copie historique v1.1 reste inchangée.
 
 ## Versions plus récentes retrouvées dans l'archive source
 
@@ -50,3 +50,8 @@ Voir :
 
 ---
 Aucune extension ne vaut autorisation de développement, de migration, de test, de build ou de mise en service.
+
+
+## Clarification de l'historique EXT06 — 29/11/2026
+
+Le contrôle de l'historique Git confirme que le fichier `EXT06_CATALOGUE_GOUVERNANCE_FINANCE_v1.1.md` a été explicitement archivé le 27/11/2026 (commit `336c28d55b5d41c7745a5ab5587c960370847e48`). La copie `EXT06_CATALOGUE_GOUVERNANCE_FINANCE (1).md` a ensuite reçu des mises à jour le 27/11 (alignement sur la matrice v1.3.5, commit `aa215f7877ac8b6d55753ef644fbbde4b13b2d68`) et le 28/11 (correction de la référence de matrice, commit `8f2ad9b3fe238ad52a28d4707d96c09ec4d65f1d`). Le fichier `(1)` est donc la copie actuelle réconciliée PO ; le fichier v1.1 est historique. Cette preuve d'historique résout l'ambiguïté signalée dans l'audit v0.57. Le suffixe `(1)` du nom de fichier reste peu lisible, mais aucun renommage n'est effectué ici.
