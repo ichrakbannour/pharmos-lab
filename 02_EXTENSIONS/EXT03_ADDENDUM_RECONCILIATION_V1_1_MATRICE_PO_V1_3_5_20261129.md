@@ -119,17 +119,22 @@ Ces scénarios doivent être conservés comme **spécifications de tests**. Leur
 
 Les points réglementaires R1–R22 restent soumis à leur instruction et validation selon le registre applicable. Une recommandation technique, une grille de décision ou un scénario de test ne constitue pas une source réglementaire.
 
-## 5. Consignes de mise à jour de la copie EXT03
+## 5. Mise à jour contrôlée de la copie EXT03 — réalisée le 29/11
 
-Lors de la prochaine révision contrôlée de `EXT03_ORDONNANCES_PRESCRIPTEURS.md` :
-1. remplacer les formulations courtes D28/D29/D33/D39 par les règles détaillées des §2.1 à §2.5 ;
-2. supprimer toute occurrence de k=3 présentée comme règle courante ; mentionner k=5 uniquement comme proposition de la source v1.1, D34 non arbitrée ;
-3. conserver les matrices de tests comme exigences de vérification, jamais comme résultats ;
-4. conserver D37 option B et D40 deux jours comptables, sans reprendre les règles historiques v1.1 ;
-5. conserver l'identification de la source archivée et le lien vers cet addendum ;
-6. ne modifier aucun statut de la matrice PO.
+La révision contrôlée de `EXT03_ORDONNANCES_PRESCRIPTEURS.md` a été publiée le 29/11/2026 (commit `fee6899e20067e18ffb7d928a2fc3df7e9e69f6d`) et relue depuis la branche `main`.
 
-La source EXT03 v1.1 et ses pièces de revue restent inchangées dans `07_SOURCES_ORIGINALES/`. Le présent addendum ne les remplace pas et ne vaut pas validation globale d'EXT03.
+Les corrections réalisées :
+1. D28 : restriction par profil pays, interdiction pour les ordonnances renouvelables/réglementées et les produits/classes exigeant l'identification ; contrôle serveur non abaissable localement.
+2. D29 : distinction A/M/R ; seul le manque administratif différable peut justifier `A_COMPLETER` ; M bloque jusqu'à documentation par un professionnel habilité ; R bloque sans dérogation ; OCR non confirmé considéré manquant.
+3. D33 : scan obligatoire seulement lorsque le profil pays l'exige ; OCR seul ne rend pas le scan obligatoire ; le scan ne remplace pas l'original sans confirmation de sa valeur probante.
+4. D34 : suppression de k=3 comme règle courante ; k=5, suppression secondaire et anti-croisement présentés uniquement comme recommandation de la source v1.1, D34 non arbitrée.
+5. D39 : hors ligne limité dans la proposition à la première délivrance SIMPLE ; exclusions explicites des réglementées, renouvellements, reliquats, reprises partielles et OCR serveur hors ligne ; revalidation complète au retour réseau.
+6. D36, D37 option B et D40 deux jours comptables conservés sans réinterprétation ; scénarios de tests identifiés comme spécifications et non comme résultats.
+7. Référence au présent addendum conservée dans l'en-tête de la copie.
+
+La relecture a confirmé la présence des règles mises à jour et l'absence de k=3 présenté comme seuil courant. Les statuts PO n'ont pas été modifiés : D27–D36 et D38–D39 restent proposées ; D37 et D40 restent arbitrées.
+
+La source EXT03 v1.1 et ses pièces de revue restent inchangées dans `07_SOURCES_ORIGINALES/`. Cette mise à jour ne vaut pas validation globale d'EXT03.
 
 ## 6. Limites
 
