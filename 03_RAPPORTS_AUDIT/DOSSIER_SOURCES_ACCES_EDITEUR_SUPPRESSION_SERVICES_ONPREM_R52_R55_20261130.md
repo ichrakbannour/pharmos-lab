@@ -240,3 +240,16 @@ Le formulaire mentionne la nationalité tunisienne et l'absence d'antécédents,
 Le manuel de procédures INPDP d'octobre 2021 précise la voie déclaration/autorisation et reconnaît des imprécisions ou contradictions dans les textes et leur pratique. Les formulaires publics constituent une preuve de procédure administrative publiée, mais ne prouvent pas qu'APEX, PHARM'OS, une pharmacie ou un hébergeur ont déjà obtenu une déclaration, une autorisation ou une accréditation.
 
 **R52, R53, R54 et R55 restent OUVERTS.** Les conditions de l'article 22, les formalités INPDP, la qualification des acteurs, la durée des journaux, les modalités de destruction et l'applicabilité du régime ANCS doivent encore être confirmées.
+
+
+### 6.5 Rapprochement exact des articles 8, 16 et 22
+
+La reproduction française du JORT hébergée par le ministère de la Justice confirme le lien entre ces dispositions :
+
+- l'article 8 demande, pour un dossier d'autorisation, une déclaration que les conditions de l'article 22 sont réunies ;
+- l'article 16 exempte certains traitements RH de l'employeur des articles 7, 8, 27, 28, 31 et 47 ;
+- l'article 22, qui n'est pas dans cette liste, pose les conditions de nationalité tunisienne, résidence en Tunisie et absence d'antécédents judiciaires pour la personne physique ou le représentant légal, leurs agents, ainsi que le sous-traitant et ses agents.
+
+Source primaire : [Ministère de la Justice — loi organique 2004-63, JORT n°61 du 30/07/2004](https://www.justice.gov.tn/fileadmin/medias/organisation_juridictionelle/Loi2004_63fr.pdf), articles 8, 16 et 22.
+
+**Portée opérationnelle à confirmer :** cette lecture textuelle rend indispensable l'inventaire des représentants, agents de support/maintenance, administrateurs, opérateurs d'hébergement et sous-traitants ultérieurs qui peuvent traiter des données personnelles. Il faut demander à l'INPDP si les conditions s'appliquent à chaque catégorie et à chaque forme d'accès (consultation humaine, maintenance technique sans lecture en clair, traitement automatisé, intervention depuis l'étranger). Le texte ne doit pas être dilué en simple clause contractuelle ; il ne doit pas non plus être étendu à des personnes sans qualification préalable du traitement. Aucune équipe n'est déclarée conforme ou non conforme dans le présent audit.
