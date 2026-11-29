@@ -1,3 +1,5 @@
+- **[Audit documentaire global v0.66](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.66.md)** — 29/11/2026 ; matrice unique EXT02–EXT06 : statuts PO, provenance, QPF-19, permissions de correction/annulation, tiers payant CNAM hors V1 et réserves réglementaires consolidés.
+
 - **[Audit documentaire global v0.65](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.65.md)** — 29/11/2026 ; EXT04 : signalétique option B harmonisée par addendum, tiers payant CNAM/mutuelles hors V1, D45–D58 proposés, R23–R33 ouverts ; provenance d'archive non vérifiable.
 
 - **[Audit documentaire global v0.64](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.64.md)** — 29/11/2026 ; P91 confronté à A2 et P92 : A2 reste une exception ponctuelle, aucun palier général de nettoyage autorisé ; séquence et portes STOCK P92 préservées.
