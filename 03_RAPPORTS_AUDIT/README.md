@@ -1,4 +1,4 @@
-- **[Audit documentaire global v0.67](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.67.md)** — 29/11/2026 ; provenance complète de l'archive source (1 917 entrées), versions EXT02/EXT04/EXT05/EXT06, registre R1–R55 retrouvé, couverture EXT06 v1.1.6 et correction du constat de provenance EXT04.
+- **[Audit documentaire global v0.67](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.67.md)** — 29/11/2026 ; provenance complète de l'archive source (1 917 entrées), versions EXT02/EXT04/EXT05/EXT06, registre R1–R55 retrouvé, couverture EXT06 v1.1.6 et correction du constat de provenance EXT04. Voir aussi l'[addendum de réconciliation détaillée EXT06](../02_EXTENSIONS/EXT06_ADDENDUM_RECONCILIATION_SOURCE_V1_1_6_MATRICE_PO_V1_3_5_20261129.md).
 
 - **[Audit documentaire global v0.66](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.66.md)** — 29/11/2026 ; matrice unique EXT02–EXT06 : statuts PO, provenance, QPF-19, permissions de correction/annulation, tiers payant CNAM hors V1 et réserves réglementaires consolidés.
 
