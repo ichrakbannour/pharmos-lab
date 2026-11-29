@@ -63,7 +63,7 @@ Le registre cite `PT-16`, `PO-01` et `HAR-36` dans ses notes, mais ne fournit pa
 ## 6. Chantiers documentaires prioritaires — ordre de traitement
 
 1. **Concordance des arbitrages ARB-04 à ARB-14** avec les décisions PO postérieures : repérer ce qui est déjà tranché, ce qui est supersédé et ce qui exige réellement un arbitrage ; aucune question redondante ne sera remontée au PO.
-2. **Traçabilité R1–R22 / EXT03** : première tranche publiée (preuves officielles attendues, interlocuteurs, dépendances et garde-fous). R1–R22 restent ouverts. **Traçabilité R1–R55 publiée en quatre tranches** (EXT03, EXT04, EXT05, EXT06/transversal). Étape suivante : contrôle de cohérence global entre les quatre matrices, le registre et les décisions PO ; aucun statut R n'est fermé.
+2. **Traçabilité R1–R22 / EXT03** : première tranche publiée (preuves officielles attendues, interlocuteurs, dépendances et garde-fous). R1–R22 restent ouverts. **Traçabilité R1–R55 publiée en quatre tranches et contrôlée** : 55/55 identifiants présents une fois, aucun manque/doublon ; dépendances transversales et décisions PO rapprochées. Étape suivante : collecte des sources officielles priorisées (PD-06 reste ouvert) ; aucun statut R n'est fermé.
 3. **Consolidation des suivis HAR/QPF/VEF** : conserver les statuts historiques, isoler les reliquats non résolus et identifier les pièces sources manquantes.
 4. **Dossier de validation formelle des extensions et des contrats** : seulement après réconciliation documentaire ; aucune approbation globale implicite.
 
