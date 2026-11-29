@@ -168,3 +168,7 @@ Rapports d'audit et de suivi PHARM'OS.
 Ce dossier centralise les rapports de missions, audits, tests, anomalies, corrections et validations.
 
 - [Rapport source P43.2 — TVA par produit, prix, correction V1 et constat PM2/DEMO](RAPPORT_P43_2_TVA_PRIX_RESPONSIVE_PM2_v1.0.md) — source historique du 27/11 ; mission PARTIELLE ; résultat final P43.2-B : 975 tests, 971 réussis, 4 échecs connus non résolus. Son périmètre TVA (défaut 7 % uniquement pour MEDICAMENT/PARAPHARMACIE) est dépassé par la clarification PO du 27/11. Un rapport historique ne vaut jamais autorisation technique actuelle.
+
+### Dossier R49 — annulations, journée d'exploitation et clôture (30/11/2026)
+
+- [Sources R49 : annulations, date fiscale, journée d'exploitation et clôture](DOSSIER_SOURCES_ANNULATIONS_JOURNEE_EXPLOITATION_CLOTURE_R49_20261130.md) — date d'opération et numérotation continue ; facture globale quotidienne de certaines ventes de détail ; chronologie comptable ; abrogation de l'ancien état TVA sur affaires annulées ; limites du décret caisse 2019-1126 ; extension facture électronique 2026 ; distinction stricte entre D75 et date fiscale. **R49 reste ouvert**, VEF-07/VEF-12 non obtenues.
