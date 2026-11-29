@@ -1,3 +1,5 @@
+- **[Audit documentaire global v0.55](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.55.md)** — 29/11/2026 ; écart entre TVA PO « chaque produit / 7 % » et P43.2 limité à deux types ; traçabilité des permissions correction/annulation ; tests historiques P43.2 non relancés après corrections.
+
 - **[Audit documentaire global v0.54](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.54.md)** — 29/11/2026 ; récupération des sources D3/architecture ; distinction entre D3 arbitrée, moteur ARB-01 ouvert, recommandation O4/O1 non arbitrée et PT-13/A-JUR-01 non levés.
 
 - **[Audit documentaire global v0.53](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.53.md)** — 29/11/2026 ; récupération des décisions PO de gouvernance des 17/20 novembre ; supersession partielle, pouvoirs du titulaire, droits des collaborateurs et points ouverts.
