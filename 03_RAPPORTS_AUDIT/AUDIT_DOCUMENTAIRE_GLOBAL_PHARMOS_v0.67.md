@@ -37,8 +37,8 @@ Aucune copie courante ne possède le même Git blob que la source archivée corr
 La source v1.1.6 comporte 1 711 lignes contre 1 109 dans la copie actuelle. La comparaison des plans révèle notamment des blocs de source sans section distincte équivalente identifiée dans la copie actuelle :
 
 - compatibilité multi-officines (§1.4 et §5.11) ;
-- validation à distance W4-D avec MFA ;
-- W14 traitement d'une exception comptable, W15 cycle de vie d'un brouillon d'écriture, W16 option « jour d'exploitation » ;
+- workflow W4-D détaillé (le résumé W4/D73 est présent dans la copie) ;
+- W14 traitement d'une exception comptable et W15 cycle de vie d'un brouillon ; W16 n'est pas repris comme workflow autonome, mais ses conditions D75 essentielles figurent déjà au §5.2 ;
 - modèle détaillé M20 et cycle de vie des écritures ;
 - couche métriques et définitions financières détaillées ;
 - analyse de rentabilité commerciale ;
