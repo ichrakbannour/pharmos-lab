@@ -125,3 +125,12 @@ Cette synthèse :
 
 ---
 **Fin de la synthèse documentaire architecture.**
+
+
+## 8. Addendum de contrôle des versions sources — 29/11/2026
+
+Un contrôle plus approfondi de l'archive source du 27/11 a retrouvé le dossier maître `CONCEPTION_PHARMOS_v1.2.16.md` (23/11/2026, 222 926 octets, SHA-256 `0649386a0481bfbb5dc4d23660fe03a155f464214f5a629288b8b011d1cdb2d9`). Il est plus récent que la v1.2.1 actuellement copiée dans GitHub. La v1.2.16 reste explicitement soumise à validation humaine et non validée dans son ensemble ; elle n'est pas encore publiée individuellement dans le dépôt. Elle contient les harmonisations documentaires des versions intermédiaires v1.2.2 à v1.2.15, dont la mise à jour de D40, et ne doit pas être assimilée à la seule correction d'identification documentaire de sa propre version v1.2.16.
+
+Le même contrôle a identifié dans l'archive des versions plus récentes d'EXT02 (v1.0.6), EXT03 (v1.1), EXT05 (v1.0.7) et EXT06 (v1.1.6). Leur comparaison avec les fichiers GitHub et les arbitrages PO v1.3.5 reste à conduire avant toute publication ou promotion. EXT04 de l'archive reste une proposition v1.0 et ne remplace pas le fichier GitHub enrichi après arbitrage option B.
+
+En conséquence, les sections précédentes de la présente synthèse restent une analyse documentaire construite sur les sources alors contrôlées ; elles ne doivent pas être considérées comme un différentiel exhaustif de toutes les versions retrouvées dans l'archive. Voir [audit documentaire global v0.51](../03_RAPPORTS_AUDIT/AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.51.md). Aucune validation de conception ni autorisation technique nouvelle n'en découle.
