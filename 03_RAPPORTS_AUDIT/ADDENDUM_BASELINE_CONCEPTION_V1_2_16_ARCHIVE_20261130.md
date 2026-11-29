@@ -49,6 +49,8 @@ La v1.2.16 de l'archive comporte 1 800 lignes contre 1 393 pour la v1.2.1. Les �
 
 Cela confirme que la v1.2.1 ne suffit plus comme document maître unique pour relire les arbitrages de novembre. Le dépôt possède déjà des pièces ultérieures (matrice D1–D86 v1.3.5, registre R1–R55 v1.2.13, addenda et décisions), mais ne possède pas le maître de conception v1.2.16 qui les rassemble.
 
+**Réserve importante :** même la v1.2.16 ne constitue pas à elle seule une baseline intégrée de tous les documents courants. Son tableau des livrables en première page continue de citer la matrice D1–D86 v1.2.1 et le registre R1–R55 v1.2.1. Les versions courantes retrouvées dans le dépôt sont la matrice v1.3.5 et le registre v1.2.13 ; les clarifications PO et addenda postérieurs prévalent selon leurs propres périmètres. La v1.2.16 est donc la dernière conception maîtresse retrouvée dans l'archive, mais elle doit être lue avec la matrice, le registre et le tableau de pilotage courants, pas comme un document autosuffisant.
+
 ## 4. Recommandation documentaire
 
 1. **Conserver** `CONCEPTION_PHARMOS_v1.2.1.md` sans modification comme version historique déjà publiée.
