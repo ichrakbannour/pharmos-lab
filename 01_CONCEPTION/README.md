@@ -21,7 +21,7 @@ Les cinq livrables complémentaires cités dans l'en-tête du dossier v1.2.1 ont
 
 ## Rapprochement des points ouverts
 
-- [Audit documentaire global v0.48](../03_RAPPORTS_AUDIT/AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.48.md) — 29/11/2026 ; met en correspondance le registre historique v1.2.1 avec les décisions PO v1.3.5, les addenda et les statuts courants des points R/PD/ARB/PT. Il signale l'écart ARB-03 / INC-06 sans modifier la matrice PO.
+- [Audit documentaire global v0.49](../03_RAPPORTS_AUDIT/AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.49.md) — 29/11/2026 ; met en correspondance le registre historique v1.2.1 avec les décisions PO v1.3.5, les addenda et les statuts courants des points R/PD/ARB/PT. Il signale l'écart ARB-03 / INC-06 sans modifier la matrice PO.
 
 ## Règle de lecture
 
