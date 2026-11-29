@@ -74,7 +74,7 @@ En particulier, les formulations de §11 qui présentent certains choix comme «
 
 ## 5. Provenance et limite
 
-La copie EXT04 publiée dans `02_EXTENSIONS/EXT04_CNAM_CONVENTIONS_ASSURANCES.md` affiche la version 1.0 enrichie après l'arbitrage option B. Le dossier des sources originales actuellement accessible dans le dépôt ne fournit pas la source EXT04 d'archive annoncée dans les historiques précédents ; aucune comparaison octet par octet n'est donc revendiquée dans cet addendum. La présente réconciliation porte sur la copie GitHub publiée et les décisions PO accessibles.
+La source EXT04 v1.0 a été retrouvée dans l'archive complète `PHARMOS_SOURCE_EXPORT_20261127(1).zip` : 78 637 octets, 847 lignes, SHA-256 `eb1993be0b5ccc1c7dd21bdf8ac11f83cdbde2b62972e0484ca7f067451846fe`. La copie GitHub publiée fait 84 294 octets et 855 lignes (Git blob `07fa87bd0a35d53411b4aff3300740bbe7fc8a53`) ; elle est enrichie après l'arbitrage option B et n'est pas identique octet pour octet à la source. La présente réconciliation porte sur la copie GitHub publiée et les décisions PO courantes. Voir l'[addendum de provenance complet EXT02–EXT06 / R1–R55](ADDENDUM_PROVENANCE_RECONCILIATION_SOURCES_EXT02_EXT04_EXT05_EXT06_20261129.md) pour l'identité de l'archive et la correction du constat v0.65.
 
 ---
 **Fin de l'addendum EXT04.**
