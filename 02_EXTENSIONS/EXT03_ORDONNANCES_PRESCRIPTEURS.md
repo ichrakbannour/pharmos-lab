@@ -2,7 +2,7 @@
 
 **Produit** : PHARM'OS — APEX AI DEV
 **Version** : 1.0 (proposition) — 2026-11-03
-**Statut** : **PROPOSITION TECHNIQUE — AUCUN CODE**. Les arbitrages D27–D39 ne sont pas globalement approuvés ; exception : D37 est **ARBITRÉE** dans INC-06 (option B) selon la matrice maître D1–D86 v1.3.5. Le modèle complet est prévu, mais le périmètre v1 est limité au remboursement par l'assuré et aux conventions privées ; aucune convention n'est active par défaut. Le tiers payant CNAM/mutuelles est exclu de la v1 ; toute activation CNAM ultérieure exige vérification officielle et validation PO distincte. D40 est **ARBITRÉE** : réservation sans avance, durée par défaut de deux jours comptables, configurable par l'administrateur ; les règles détaillées de D40 dans la matrice v1.3.5 prévalent sur toute formulation antérieure de cette proposition. Les exigences réglementaires restent à valider. Les modules existants ne sont pas modifiés :
+**Statut** : **PROPOSITION TECHNIQUE — AUCUN CODE**. Selon la matrice PO D1–D86 v1.3.5, D27–D36 et D38–D39 restent **PROPOSÉES** ; D37 et D40 sont **ARBITRÉES**. Pour D37, appliquer INC-06 option B : remboursement par l'assuré et conventions privées dans le périmètre V1, aucune convention active par défaut, tiers payant CNAM/mutuelles hors V1 ; activation CNAM future soumise à vérification officielle et décision PO distincte. Pour D40, appliquer exclusivement la décision PO : aucune avance, réservation par défaut de deux jours comptables, configurable par l'administrateur, échéance notifiée et aucune annulation/confiscation silencieuse ; la matrice v1.3.5 prévaut. Les autres recommandations de cette proposition ne sont pas des décisions. Les exigences réglementaires restent à valider. Voir l'[addendum de réconciliation EXT03 du 29/11/2026](EXT03_ADDENDUM_RECONCILIATION_V1_1_MATRICE_PO_V1_3_5_20261129.md). Les modules existants ne sont pas modifiés :
 les changements qu'ils nécessitent sont listés au §3 et ne seront reportés dans le dossier principal
 qu'après validation des arbitrages du §13.
 **Module créé** : **M17 Ordonnances & prescripteurs**
@@ -111,16 +111,13 @@ L'objectif est de ne pas ralentir le comptoir : tout se fait au clavier et au le
   pharmacie, puis la recherche phonétique FR/AR ; la spécialité est remplie automatiquement.
 - **Création rapide** d'un prescripteur (nom, prénom, spécialité, ville) avec contrôle immédiat des doublons ;
   la fiche est créée au statut `A_COMPLETER`.
-- **Création rapide** d'un patient (nom, prénom, téléphone facultatif) ; option « patient non identifié »
-  pour les ordonnances simples si la règle le permet **[ARBITRAGE D28]**.
+- **Création rapide** d'un patient (nom, prénom, téléphone facultatif). L'option « patient non identifié » n'est proposée que si le profil de conformité du pays l'autorise pour ce type d'ordonnance ; elle est interdite pour les ordonnances renouvelables ou réglementées et dès qu'un produit/classe impose l'identification. Contrôle serveur non abaissable par un paramètre local. D28 reste PROPOSÉE ; R2 reste à confirmer.
 - **Lignes** : scan du produit délivré → la ligne prescrite correspondante est proposée (même produit ou même DCI) ;
   la quantité prescrite est saisie en boîtes ou en unités ; la quantité délivrée est proposée = reste, modifiable.
 - **Substitution** : si le produit scanné diffère du prescrit, le système qualifie l'écart (même DCI-dosage-forme,
   autre dosage, autre forme) et applique les règles du §4.4.
-- **Scan / photo** de l'ordonnance (caméra du poste, de la tablette ou du smartphone appairé), non bloquant sauf
-  règle contraire.
-- **Statut à compléter** : si l'ordonnance est incomplète et que la règle l'autorise, la vente peut être validée
-  et l'ordonnance apparaît dans la liste « à compléter » **[ARBITRAGE D29]**.
+- **Scan / photo** de l'ordonnance (caméra du poste, de la tablette ou du smartphone appairé) : obligatoire seulement lorsque le profil pays applicable l'exige ; facultatif sinon. L'OCR ne rend pas le scan obligatoire à lui seul. Le scan ne remplace pas l'original papier tant que sa valeur probante et les conditions réglementaires ne sont pas confirmées. D33 reste PROPOSÉE ; R6 reste ouvert.
+- **Statut à compléter** : `A_COMPLETER` ne peut être utilisé que pour une pièce manquante administrative différable (catégorie A). Un manque médical/pharmaceutique (M) bloque jusqu'à établissement/documentation par un professionnel habilité ; un manque réglementaire (R) bloque sans dérogation. Un `rx.override` ne lève pas un blocage M/R ; une donnée OCR non confirmée est considérée manquante. D29 reste PROPOSÉE.
 
 ### 2.3 Workflow W1 — Première délivrance
 
@@ -319,8 +316,12 @@ par défaut sont paramétrables dans `prescription_rules` et dans le profil de c
 
 | Règle | Niveau par défaut |
 |---|---|
-| Ordonnance de type `REGLEMENTEE` : patient identifié obligatoire | BLOQUANT **[À VALIDER]** |
-| Ordonnance `SIMPLE` : patient non identifié autorisé | Paramétrable **[ARBITRAGE D28]** |
+| Ordonnance renouvelable ou réglementée, ou produit/classe imposant l'identification : patient identifié obligatoire | BLOQUANT ; contrôle serveur selon profil pays, non abaissable localement **[D28 PROPOSÉE, R2 À CONFIRMER]** |
+| Ordonnance simple sans patient identifié | Autorisée uniquement si le profil pays l'autorise pour le type concerné ; sinon BLOQUANT. Aucune dérogation pour une ordonnance renouvelable/réglementée ou une ligne imposant l'identification **[D28 PROPOSÉE]** |
+| Information manquante catégorie A (administrative) | Peut seule justifier `A_COMPLETER`, si le profil pays l'autorise **[D29 PROPOSÉE]** |
+| Information manquante catégorie M (médicale/pharmaceutique) | BLOQUANT jusqu'à établissement et documentation par un professionnel habilité ; `rx.override` ne lève pas le blocage **[D29 PROPOSÉE]** |
+| Information manquante catégorie R (réglementaire) | BLOQUANT absolu, sans dérogation **[D29 PROPOSÉE]** |
+| Donnée extraite par OCR mais non confirmée | Considérée manquante ; aucun contournement du contrôle de complétude **[D29 PROPOSÉE]** |
 | Le client de passage (`is_walk_in`) ne peut pas être sélectionné comme patient nominatif | BLOQUANT |
 | Création d'un patient : contrôle de doublon (nom normalisé + phonétique + téléphone + année de naissance) | ALERTE avec proposition de la fiche existante |
 | Ordonnance pour un tiers (enfant, parent) : le patient est la personne soignée ; le payeur peut être un autre client | Règle de modèle (patient ≠ client payeur de la vente) |
@@ -351,7 +352,7 @@ par défaut sont paramétrables dans `prescription_rules` et dans le profil de c
 | Ordonnance `CLOTUREE`, `EXPIREE` ou `ANNULEE` : aucune nouvelle délivrance | BLOQUANT |
 | Ordonnance déjà délivrée présentée à nouveau (même numéro externe, même prescripteur, même patient) | ALERTE « possible doublon » |
 | Doublon de DCI dans le panier (deux produits de même DCI) | ALERTE informative (règle, pas avis médical) |
-| Scan de l'ordonnance obligatoire | Paramétrable par type (ex. obligatoire pour `REGLEMENTEE`) **[À VALIDER]** |
+| Scan de l'ordonnance | Obligatoire seulement si le profil pays applicable l'exige ; facultatif sinon. OCR seul ne rend pas le scan obligatoire. Ne remplace pas l'original tant que sa valeur probante n'est pas confirmée **[D33 PROPOSÉE ; R6 OUVERT]** |
 
 ### 4.4 Substitution
 
@@ -523,8 +524,7 @@ d'un patient exige `rx.read.nominative` et est journalisée avec un motif.
 | **C. Par médicament** | Nb délivrances sur ordonnance, quantités, montants, nb prescripteurs distincts, répartition par spécialité, évolution | Période, produit / DCI / catégorie, spécialité | Agrégé (liste des prescripteurs selon droits) |
 | **D. Par patient** | Historique des ordonnances, dates de délivrance, médicaments délivrés, prescripteurs | Patient (obligatoire), période | **Patient nominatif** : accès `rx.report.patient`, motif, journalisé |
 
-- **Seuil de petits effectifs** : dans les états agrégés, une cellule correspondant à moins de *k* patients distincts
-  (par défaut *k* = 3) est masquée (« < 3 ») pour éviter la réidentification indirecte **[ARBITRAGE D34]**.
+- **Confidentialité des petits effectifs** : la source EXT03 v1.1 recommande *k* = 5, suppression secondaire et contrôles anti-croisement pour limiter les réidentifications par recoupement, soustraction ou requêtes répétées. Cette valeur est une recommandation documentaire seulement : D34 reste PROPOSÉE, aucun seuil n'est arbitré et aucune valeur ne doit être présentée comme règle légale ou validée avant décision PO et vérification réglementaire.
 - **Impression** : mise en page A4 (portrait/paysage), en-tête de la pharmacie, filtres appliqués, date et auteur
   d'édition, pagination ; versions FR et AR (RTL).
 - **Exports** : Excel (XLSX) et PDF ; CSV en option. Les exports agrégés sont immédiats ; les exports nominatifs patient
@@ -664,7 +664,7 @@ un test automatisé l'atteste (§12.2).
 | M08 Finance | Aucun en v1 ; tiers payant ultérieur | Futur |
 | M12 Rapports / métriques | `rx_facts`, `rx_metrics_monthly`, dimension `sale_mode` | M12 consomme |
 | M13 IA | Analyseurs P1 à P5 sur agrégats | M13 consomme |
-| M14 PWA hors-ligne | Ventes sur ordonnance hors ligne : non autorisées pour les réglementées ; ordonnances simples à synchroniser **[ARBITRAGE D39]** | À arbitrer |
+| M14 PWA hors-ligne | Proposition restrictive D39 : seule la première délivrance d'une ordonnance SIMPLE peut être préparée hors ligne ; aucune réglementée, aucun renouvellement, aucun reliquat ni reprise de délivrance partielle, aucun OCR serveur hors ligne ; revalidation complète côté serveur au retour du réseau et traitement explicite des anomalies. D39 reste PROPOSÉE. | Non arbitré |
 
 Événements de domaine ajoutés : `prescription.created`, `prescription.dispensed`, `prescription.rectified`,
 `prescription.closed`, `prescription.expired`, `prescriber.created`, `prescriber.updated`, `prescriber.merged`,
@@ -695,6 +695,8 @@ Pré-requis bloquants avant le lot 5b : validation des exigences R1 à R6 (au mi
 
 ### 12.2 Tests obligatoires
 
+Les scénarios ci-dessous sont des **spécifications de tests** à exécuter après autorisation et réalisation du lot concerné. Leur présence dans ce document ne prouve ni implémentation ni exécution ; aucun test EXT03 n'a été exécuté dans le cadre de la réconciliation documentaire du 29/11/2026.
+
 | Domaine | Tests |
 |---|---|
 | **Prescrit / délivré** | Délivrance partielle puis reliquat ; dépassement refusé ; arrondi au conditionnement ; quantités en boîtes et en unités ; somme des délivrances = délivré affiché |
@@ -717,18 +719,18 @@ Pré-requis bloquants avant le lot 5b : validation des exigences R1 à R6 (au mi
 | # | Question | Options | Recommandation |
 |---|---|---|---|
 | **D27** | Modèle du patient | A. Facette `patient_profiles` de la fiche client unique · B. Table patients séparée | **A** (source unique, conforme au cahier des charges) |
-| **D28** | Ordonnance simple sans patient identifié | Autorisée · Interdite | Autorisée pour les ordonnances simples, interdite pour les réglementées (à confirmer R2) |
-| **D29** | Validation d'une vente sur ordonnance incomplète (prescripteur à compléter, scan manquant) | Bloquer · Autoriser avec statut `A_COMPLETER` | Autoriser avec statut `A_COMPLETER` et rappel, sauf pour les réglementées |
+| **D28** | Ordonnance sans patient identifié | Autorisée · Interdite | Proposition : seulement si le profil pays l'autorise pour ce type ; interdite pour les renouvelables/réglementées et les lignes imposant l'identification ; contrôle serveur non abaissable localement. R2 à confirmer. |
+| **D29** | Validation d'une ordonnance incomplète | Bloquer · Autoriser avec `A_COMPLETER` | Proposition A/M/R : seul un manque administratif différable (A) peut justifier `A_COMPLETER` ; manque médical/pharmaceutique (M) bloquant ; réglementaire (R) blocage absolu. OCR non confirmé = donnée manquante. D29 reste proposée. |
 | **D30** | Niveau de saisie des lignes | Produit délivré seulement · Prescrit + délivré | Prescrit + délivré (exigé pour les reliquats et les statistiques), saisie accélérée quand ils sont identiques |
 | **D31** | Spécialité dans les statistiques | Instantané à la date de l'ordonnance · Spécialité actuelle du médecin | Instantané (historique stable) |
 | **D32** | Référentiel des spécialités | Liste APEX commune modifiable localement · Liste propre à chaque pharmacie | Liste APEX commune, avec ajouts locaux contrôlés |
-| **D33** | Scan des ordonnances | Facultatif · Obligatoire pour certains types | Obligatoire pour les réglementées, facultatif sinon |
-| **D34** | Seuil de petits effectifs dans les états agrégés | k = 3 · k = 5 · aucun | k = 3 |
+| **D33** | Scan des ordonnances | Facultatif · Obligatoire selon profil pays | Obligatoire seulement lorsque le profil pays l'exige ; facultatif sinon ; OCR seul ne rend pas le scan obligatoire ; ne remplace pas l'original sans valeur probante confirmée |
+| **D34** | Seuil de petits effectifs dans les états agrégés | k = 3 · k = 5 · aucun | Source v1.1 recommande k = 5 + suppression secondaire + anti-croisement ; recommandation non arbitrée, aucun seuil PO validé |
 | **D35** | Nom des prescripteurs transmis au LLM | Pseudonymisé · En clair | Pseudonymisé |
 | **D36** | Journal des accès sensibles | Table dédiée · Dans le journal d'audit général | Table dédiée (volumétrie, revue) |
 | **D37** | Tiers payant (CNAM, mutuelles) | Option B arbitrée : remboursement par l'assuré et conventions privées en v1 ; tiers payant CNAM/mutuelles hors v1 | Modèle complet ; périmètre v1 limité au remboursement par l'assuré et aux conventions privées ; aucune convention active par défaut ; tiers payant CNAM/mutuelles hors v1 |
 | **D38** | Posologie | Non saisie · Facultative · Obligatoire | Facultative, non utilisée par l'IA ni par les rapports |
-| **D39** | Ventes sur ordonnance hors ligne | Interdites · Ordonnances simples uniquement | Ordonnances simples uniquement, synchronisées et contrôlées au retour du réseau |
+| **D39** | Ventes sur ordonnance hors ligne | Interdites · Ordonnances simples uniquement | Proposition : seule première délivrance SIMPLE préparée hors ligne ; aucune réglementée, renouvellement, reliquat ou délivrance partielle ; pas d'OCR serveur hors ligne ; revalidation serveur complète au retour réseau |
 | **D40** | Réservation de stock pour les reliquats `PATIENT_REVIENDRA` | Décision PO du 10/11/2026 : aucune avance ; réservation par défaut de deux jours comptables, configurable par l'administrateur ; échéance notifiée ; aucune annulation ou confiscation silencieuse. La règle PO complète de la matrice v1.3.5 prévaut. | **ARBITRÉE — ne pas reprendre la recommandation historique « réservation courte paramétrable » comme règle suffisante.** |
 
 ### 13.2 Exigences réglementaires
