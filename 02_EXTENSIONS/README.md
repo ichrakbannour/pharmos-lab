@@ -1,3 +1,5 @@
+- **Addendum EXT04 — réconciliation option B / matrice PO v1.3.5** : [addendum du 29/11/2026](EXT04_ADDENDUM_RECONCILIATION_OPTION_B_MATRICE_PO_V1_3_5_20261129.md). Il précise la lecture de tous les blocs EXT04 : remboursement par l'assuré et conventions privées dans le périmètre V1 de conception, aucune convention active par défaut, tiers payant CNAM/mutuelles désactivé et lot 7b futur non autorisé ; D45–D58 proposées, R23–R33 ouverts. La provenance de la source d'archive EXT04 n'est pas vérifiable dans les sources GitHub actuellement accessibles ; voir l'audit v0.65.
+
 # PHARM'OS — Référentiel des extensions fonctionnelles
 
 ## Copies actuellement publiées dans ce dossier
