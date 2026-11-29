@@ -41,3 +41,8 @@
 Pour proposer une évolution de statut, conserver : titre exact, numéro, article/annexe, version, date d'effet, source institutionnelle vérifiable, date de consultation, champ d'application, exceptions, réponse écrite si interprétation nécessaire et conséquence fonctionnelle validée séparément par le PO.
 
 **Conclusion : R23 à R33 restent OUVERTS.** L'option B et l'exclusion du tiers payant CNAM/mutuelles de la V1 sont préservées. Aucun accord CNAM, taux, référentiel, service de vérification, avis fiscal/comptable ou GO d'activation n'est acquis par cette cartographie.
+
+
+## Complément de source — transmission de données aux organismes (30/11/2026)
+
+Voir le [Dossier sources protection des données](DOSSIER_SOURCES_PROTECTION_DONNEES_R1_R10_R16_R20_R22_R52_R53_R55_20261130.md), notamment loi organique 2004-63, art. 20, 47 et 51–52 : sous-traitance contractuelle, communication à des tiers et transfert à l'étranger. L'application aux dossiers assureurs/mutuelles et aux flux transfrontières doit être confirmée pour chaque finalité. Option B (CNAM/mutuelles hors V1) inchangée ; R29 reste ouvert.
