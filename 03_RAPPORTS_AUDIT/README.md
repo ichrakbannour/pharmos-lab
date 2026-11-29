@@ -1,3 +1,5 @@
+- **[Contrôle d’intégrité du registre R1–R55 et de ses références](CONTROLE_INTEGRITE_REGISTRE_R1_R55_ET_REFERENCES_20261129.md)** — 29/11/2026 ; relève les références historiques PT-16/PO-01/HAR-36 non définies dans le registre, distingue le comptage historique des suivis courants et maintient tous les statuts et réserves.
+
 - **[Synthèse de cohérence transversale EXT02–EXT06](SYNTHESE_COHERENCE_TRANSVERSALE_EXT02_EXT06_20261129.md)** — 29/11/2026 ; règles communes, hiérarchie documentaire et points fonctionnels/réglementaires à préserver ; aucun arbitrage ou GO nouveau.
 
 - **[Audit documentaire global v0.73](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.73.md)** — 29/11/2026 ; intégration dans EXT05 des décisions PO sur rupture fournisseur, corrections financières, avances, paiements fractionnés et permission corrective proposée `finance.operations.correct` ; D61/D66 caduques, D74/D75 préservées.
