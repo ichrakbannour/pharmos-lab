@@ -48,7 +48,7 @@ La source v1.1.6 comporte 1 711 lignes contre 1 109 dans la copie actuelle. La c
 
 **Portée du constat :** absence de sections distinctes dans le document courant ; cela ne prouve pas l'absence de fonctionnalité dans le logiciel. L'équivalence éventuelle dans d'autres passages ou documents reste à contrôler.
 
-La copie actuelle ne doit pas être remplacée par v1.1.6 : la source est historique et antérieure aux décisions D72–D86 et à INC-06. La suite correcte est une reprise sélective des exigences encore pertinentes, avec maintien des décisions PO postérieures.
+La source v1.1.6 contient déjà le cadre D72–D86, mais avec les statuts et formulations de son époque. Elle est antérieure à la matrice PO courante v1.3.5, à la clarification TVA du 27/11 et à INC-06 option B. La copie actuelle ne doit donc pas être remplacée par v1.1.6 : il faut reprendre sélectivement les exigences techniques encore pertinentes et préserver les statuts/clarifications PO courants.
 
 ## 5. Registre réglementaire R1–R55 retrouvé
 
