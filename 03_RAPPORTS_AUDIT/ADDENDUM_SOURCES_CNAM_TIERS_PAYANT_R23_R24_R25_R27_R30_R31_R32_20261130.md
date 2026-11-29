@@ -1,0 +1,81 @@
+# PHARM'OS — Addendum de sources CNAM / tiers payant (R23–R33)
+
+**Date de vérification :** 30/11/2026  
+**Dépôt :** `ichrakbannour/pharmos-lab`, branche `main`  
+**Portée :** complément de preuve à la traçabilité EXT04 ; aucune activation CNAM, aucun changement de statut R et aucune modification de l'option B.
+
+## 1. Sources consultées
+
+1. **Journal officiel de la République tunisienne n° 34 du 26 avril 2019**, arrêté du ministre des Affaires sociales du 17 avril 2019 approuvant la convention sectorielle des pharmaciens d'officine de détail CNAM–SPOT conclue le 14 février 2019. Source JORT officielle :
+   https://lake.jort.tn/journal-officiel/fr/2019/034.pdf
+   - Articles 17–20 : ordonnance originale, règles d'accès, délai de dispensation de dix jours après prescription pour la couverture CNAM et vérification de l'authenticité/conformité.
+   - Articles 25–32 : médicaments couverts, vérification des droits/support, prescripteur conventionné, APCI et accord préalable.
+   - Articles 33–34 : échange électronique prévu ; conditions d'exploitation et obligations à fixer par avenant.
+   - Articles 35–38 : distinction paiement direct par l'assuré avec remboursement ultérieur et tiers payant payé directement à la pharmacie conventionnée.
+   - Articles 43–53 : mentions sur ordonnance, justificatifs, facturation informatisée/non informatisée, vignettes, bulletin de soins, décompte et délais.
+   - Articles 52–54 : décompte de tiers payant, pièces originales, délai de dépôt de 60 jours et reçu mécanisé.
+   - Article 89 : disposition transitoire de tiers payant (30 % perçu du bénéficiaire et solde réclamé à la CNAM), dans l'attente du système d'information prévu à l'article 33.
+2. **Agence Tunis Afrique Presse (TAP), 30 octobre 2026, 18:22**, « Le Syndicat des pharmaciens d'Officine de Tunisie suspend le système du tiers payant avec la CNAM » :
+   https://www.tap.info.tn/fr/Portail-Titres-de-l-actualit%C3%A9/20749684-le-syndicat-des
+   - TAP rapporte que le SPOT a annoncé le 30 octobre 2026 la suspension du tiers payant à compter du 1er novembre 2026.
+   - La source rapporte une annonce syndicale. Elle ne constitue pas, à elle seule, une décision réglementaire de résiliation/abrogation de la convention ni une notification officielle CNAM.
+3. **La Presse de Tunisie, 28 octobre 2025**, rappel de la poursuite exceptionnelle du tiers payant et des mesures temporaires de remboursement annoncées par la CNAM après la crise de 2025 :
+   https://www.lapresse.tn/2025/10/28/bonne-nouvelle-la-cnam-maintient-le-systeme-du-tiers-payant-avec-les-pharmacies/
+   - Source historique de contexte uniquement ; ne prouve pas une procédure applicable en novembre 2026.
+4. **Tunisie Numérique, 1er novembre 2026**, analyse des conséquences et mention que les modalités de remboursement propres à la nouvelle suspension n'étaient pas encore détaillées à cette date :
+   https://www.tunisienumerique.com/cnam-pharmacies-suspension-tiers-payant-1er-novembre-2026-assures/
+   - Source secondaire de contexte, non substitutive aux instructions CNAM écrites.
+
+## 2. Ce que la convention JORT de 2019 établit
+
+| Articles | Éléments traçables | Lecture correcte pour PHARM'OS |
+|---|---|---|
+| 17–20 | Ordonnance originale, délai de 10 jours après prescription pour la couverture CNAM, vérification des documents | Règles conventionnelles du périmètre CNAM ; ne pas les généraliser à la vente ordinaire ou aux conventions privées. |
+| 25–32 | Conditions de couverture, identité/support d'accès, prescripteur conventionné, APCI et accord préalable | Toute future intégration exige des référentiels et preuves de droits datés ; une saisie locale ne vaut pas vérification CNAM. |
+| 33–34 | Échange électronique annoncé ; conditions d'exploitation et obligations à fixer par avenant | L'article 33 n'est pas une spécification API complète. L'avenant d'application et la documentation technique actuelle manquent. |
+| 35–38 | Deux modalités : paiement direct par l'assuré avec remboursement ultérieur (art. 37), ou tiers payant direct à la pharmacie conventionnée (art. 38) | Confirme la distinction conceptuelle entre remboursement assuré et tiers payant. L'article 37 ne suffit pas à définir le dossier de remboursement applicable en novembre 2026. |
+| 40–42 | Paiement de la pharmacie et traitement des factures dans le circuit tiers payant | Délais et garanties conventionnels historiques ; ne pas présumer leur exécution effective à la date actuelle sans avenants et preuve de situation. |
+| 43–51 | Exactitude, lisibilité, usage des formulaires, mentions sur ordonnance, code pharmacien, détails de facturation, vignettes et bulletin de soins | Références utiles pour comprendre les pièces et données de l'ancien dispositif conventionnel. Elles ne deviennent pas automatiquement les exigences du remboursement assuré V1. |
+| 52–54 | Décompte CNAM, pièces originales, délai de 60 jours, période maximale de 60 jours et reçu de dépôt | Hors V1 avec le tiers payant ; à ne pas implémenter comme flux actif. |
+| 89 | Disposition transitoire liée à l'attente du système d'information, 30 % payé par le bénéficiaire et solde réclamé à la caisse | Ne pas traiter ce mécanisme comme une règle actuelle : il est expressément transitoire et dépend de l'attente du système visé à l'article 33. |
+
+## 3. Situation opérationnelle rapportée au 30 novembre 2026
+
+La TAP rapporte une annonce du SPOT du 30 octobre 2026, avec suspension annoncée à compter du 1er novembre 2026. Cette information est importante pour le risque métier, mais la preuve collectée ne contient pas :
+- une décision CNAM publiée ou une notification formelle adressée à chaque pharmacie ;
+- un avenant signé de suspension, de résiliation ou de renouvellement de la convention ;
+- une procédure officielle CNAM de remboursement assuré spécifiquement applicable depuis le 1er novembre 2026 ;
+- une confirmation officielle que tous les profils d'assurés et toutes les pharmacies sont soumis au même traitement ;
+- les conditions de reprise, d'exception, d'APCI ou de traitement des dossiers en cours.
+
+**Qualification à retenir :** « suspension opérationnelle annoncée par le SPOT au 1er novembre 2026 », et non « convention légalement abrogée » ou « tiers payant supprimé par décision réglementaire ». Il faut obtenir la position écrite CNAM et les éventuels actes conventionnels pour trancher la situation juridique exacte.
+
+## 4. Conséquences et garde-fous par point R
+
+- **R23 — OUVERT, futur / hors V1.** La convention officielle 2019 est identifiée ; l'annonce de suspension du 01/11/2026 est rapportée par TAP. La validité, les avenants, la notification CNAM et la situation contractuelle actuelle ne sont pas établis. La règle option B demeure : aucune activation CNAM en V1.
+- **R24 — OUVERT.** Les articles 43–53 montrent que les pièces varient selon remboursement et tiers payant. Il faut la procédure 2026 de remboursement assuré, les formulaires en vigueur et les règles par catégorie de dossier ; ne pas réutiliser automatiquement la checklist de tiers payant.
+- **R25 — OUVERT.** La convention 2019 impose des pièces et des décomptes dans son propre circuit, mais ne résout pas la durée de conservation de chaque pièce dans PHARM'OS. Croiser convention, règles comptables/fiscales et loi données personnelles ; aucune durée unique déduite.
+- **R27 — OUVERT.** Les articles 16, 26 et 27 supposent des supports et vérifications dans le cadre conventionnel. Aucun service/API actuel de vérification des droits n'est prouvé par ces sources.
+- **R30 — OUVERT.** L'article 37 confirme le principe du paiement intégral par l'assuré puis remboursement ultérieur par la caisse. Il ne détaille pas, à lui seul, le formulaire, les pièces, les délais ou le canal applicables à la situation née le 01/11/2026. Obtenir une instruction CNAM datée avant toute checklist produit.
+- **R31 — OUVERT.** Les articles 23, 36 et 39 mentionnent le médicament le moins cher disponible, les prix publics, le référentiel de prise en charge, les catégories VEIC et les prix de référence. Obtenir les fichiers officiels et leurs versions/dates d'effet ; ne pas assimiler le répertoire PCT des prix à la liste CNAM des médicaments pris en charge.
+- **R32 — OUVERT.** Les règles de paiement et de décompte de la convention 2019 ne constituent pas un schéma comptable validé pour PHARM'OS. Pas de compte auxiliaire, créance, provision ou écriture activée par cette source.
+- **R29 — OUVERT.** Les articles 43 et 52 impliquent la communication de données à la CNAM dans le cadre conventionnel, mais ne remplacent pas la qualification INPDP, la minimisation, les rôles responsable/sous-traitant et les garanties de transfert.
+
+## 5. Questions écrites à adresser à la CNAM et au SPOT
+
+1. Confirmer le statut juridique et opérationnel exact de la convention du 14/02/2019 au 30/11/2026, les avenants applicables et l'effet précis de l'annonce du 30/10/2026.
+2. Confirmer le périmètre de la suspension annoncée au 01/11/2026 : toutes pharmacies conventionnées ou cas particuliers, filières, APCI, ordonnances en cours et dossiers antérieurs.
+3. Fournir la procédure officielle actuelle de remboursement assuré (formulaire, facture, ordonnance, vignettes, pièces, destinataire, délai, dépôt papier/numérique, accusé de réception et recours).
+4. Fournir l'avenant visé par les articles 33–34, le cahier des charges et les spécifications d'échange de données encore applicables.
+5. Fournir le référentiel CNAM à jour (médicaments pris en charge, catégories VEIC, prix de référence, accords préalables, date d'effet et historique).
+6. Confirmer la validité actuelle des délais conventionnels de dix jours, 14 jours ouvrables, 60 jours et les dispositions transitoires de l'article 89, ou fournir les textes qui les ont modifiés.
+
+## 6. Décision produit préservée
+
+L'option B de l'addendum EXT04 reste inchangée :
+- remboursement par l'assuré : dans le périmètre de conception V1, sans créance organisme ;
+- conventions privées : support conceptuel seulement, aucune convention active par défaut ;
+- tiers payant CNAM et mutuelles : hors V1 et désactivé ;
+- toute réintégration future : preuves officielles à jour, clôture des points réglementaires pertinents, arbitrage PO explicite puis autorisation technique distincte.
+
+**Aucun point R23–R33 n'est fermé. Aucun parcours CNAM n'est activé. Aucun formulaire de remboursement 2026 n'est présumé.**
