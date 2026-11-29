@@ -14,3 +14,8 @@ Le dossier [EXPORT_SOURCES_AUDIT_PHARMOS_20261127](EXPORT_SOURCES_AUDIT_PHARMOS_
 Les 42 fichiers publiés ont été comparés aux octets de l'archive source par empreinte Git blob : **42/42 correspondances exactes**. Aucun fichier source n'a été réécrit. Le détail des SHA-256, tailles et chemins d'origine figure dans le [manifeste](MANIFESTE_SHA256_EXPORT_20261127.md).
 
 Cette archive est un miroir documentaire. Elle ne remplace pas les documents canoniques classés dans les autres dossiers du dépôt et ne constitue pas une validation métier ou une autorisation d'exécution technique.
+
+
+## Compléments de provenance de l'archive source complète
+
+L'archive complète `PHARMOS_SOURCE_EXPORT_20261127(1).zip` (47 582 269 octets, 1 917 entrées, SHA-256 `9efbd14b4449d11a08b8ddd87efb170496c3275800763a96b6959b6cdea4c3ef`) contient également des documents post-audit du 10/11/2026 qui ne font pas partie du miroir de 42 fichiers ci-dessus. Leur chemin d'origine, taille, nombre de lignes et SHA-256 sont consignés dans le [manifeste des compléments de l'archive](MANIFESTE_COMPLEMENTS_ARCHIVE_SOURCE_EXPORT_20261127.md). Le manifeste ne prétend pas que ces fichiers ont été copiés octet pour octet dans le dépôt ; l'archive demeure leur support source.
