@@ -26,3 +26,13 @@ Ce manifeste complète le miroir de 42 fichiers déjà publié dans `07_SOURCES_
 - Les documents cités par C1 sont des propositions, constats ou sources historiques ; ils ne valent pas décision du PO tant qu'une validation écrite n'est pas retrouvée.
 
 **Nature :** manifeste d'intégrité et de provenance ; aucune décision métier, fermeture de point, autorisation technique ou validation externe.
+
+## 3. Chaîne du dossier maître de conception
+
+| Fichier dans l'archive | Taille (octets) | Lignes | SHA-256 | Relation au dépôt |
+|---|---:|---:|---|---|
+| `docs/CONCEPTION_PHARMOS_v1.2.1.md` | 129 283 | 1 393 | `05b3361bd29922b048554b4b09442b66950ed7986fc8a992b07b3e13ce359a9e` | Présent dans GitHub sous `01_CONCEPTION/CONCEPTION_PHARMOS_v1.2.1.md` ; blob Git identique après retrait du seul saut de ligne final |
+| `docs/CONCEPTION_PHARMOS_v1.2.15.md` | 222 234 | 1 799 | `a53e4f8de8651ef4a94544ba6e45b6a87b140abdd2c24e76d5a08ee9ca7bb084` | Absent de GitHub ; dernier changement substantiel identifié (A2) |
+| `docs/CONCEPTION_PHARMOS_v1.2.16.md` | 222 926 | 1 800 | `0649386a0481bfbb5dc4d23660fe03a155f464214f5a629288b8b011d1cdb2d9` | Absent de GitHub ; dernière version de conception retrouvée dans l'archive, correction d'identification seulement |
+
+Le diff v1.2.15 → v1.2.16 ne porte que sur le titre, la ligne de version, la note d'identification et le pied de page. La v1.2.16 est donc le maître de conception le plus récent retrouvé dans l'archive ; la copie du dépôt reste la v1.2.1. Voir [l'addendum de baseline v1.2.16](../03_RAPPORTS_AUDIT/ADDENDUM_BASELINE_CONCEPTION_V1_2_16_ARCHIVE_20261130.md).
