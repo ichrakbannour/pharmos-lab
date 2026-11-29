@@ -46,3 +46,13 @@ Pour proposer une évolution de statut, conserver : titre exact, numéro, articl
 ## Complément de source — transmission de données aux organismes (30/11/2026)
 
 Voir le [Dossier sources protection des données](DOSSIER_SOURCES_PROTECTION_DONNEES_R1_R10_R16_R20_R22_R52_R53_R55_20261130.md), notamment loi organique 2004-63, art. 20, 47 et 51–52 : sous-traitance contractuelle, communication à des tiers et transfert à l'étranger. L'application aux dossiers assureurs/mutuelles et aux flux transfrontières doit être confirmée pour chaque finalité. Option B (CNAM/mutuelles hors V1) inchangée ; R29 reste ouvert.
+
+## Complément de sources — convention CNAM 2019 et situation rapportée au 30/11/2026
+
+Voir l'[addendum de sources CNAM / tiers payant R23–R33](ADDENDUM_SOURCES_CNAM_TIERS_PAYANT_R23_R24_R25_R27_R30_R31_R32_20261130.md).
+
+Le JORT n°34 du 26/04/2019 publie l'arrêté du 17/04/2019 approuvant la convention sectorielle CNAM–SPOT conclue le 14/02/2019. Ses articles 35–38 distinguent paiement direct par l'assuré avec remboursement ultérieur et tiers payant payé à la pharmacie conventionnée ; les articles 43–53 décrivent des pièces et formalités propres au cadre conventionnel. L'article 37 ne suffit pas à définir le circuit de remboursement applicable à la situation de novembre 2026.
+
+La TAP rapporte que le SPOT a annoncé le 30/10/2026 la suspension du tiers payant à compter du 01/11/2026. Cette annonce syndicale établit une alerte opérationnelle, pas à elle seule une abrogation ou résiliation juridique de la convention. La notification CNAM, les avenants et les instructions de remboursement 2026 restent à obtenir.
+
+**Conséquence :** R23/R24/R25/R27/R29/R30/R31/R32 restent ouverts. Option B inchangée : CNAM/mutuelles hors V1 ; aucun flux, connecteur ou créance CNAM ne doit être activé sur la base de cette collecte.
