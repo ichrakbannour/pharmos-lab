@@ -1069,6 +1069,119 @@ Numérotation à la suite d'EXT05 (D59 à D71). Le tableau ci-dessous est conser
 
 ---
 
+## 11.1.2 Compléments détaillés de conception issus de la source v1.1.6
+
+**Portée :** cette section réintègre les garanties et spécifications qui manquaient comme blocs autonomes dans la copie courante. Elle ne modifie aucun statut D, ne crée aucune table ou permission et ne constitue pas un GO technique. Les détails et la comparaison de provenance restent dans l'[addendum de réconciliation source v1.1.6 / matrice PO v1.3.5](EXT06_ADDENDUM_RECONCILIATION_SOURCE_V1_1_6_MATRICE_PO_V1_3_5_20261129.md).
+
+### A. W4-D — validation à distance D73
+
+La validation à distance est une exception sécurisée, jamais un droit général ni une délégation de l'autorité de l'administrateur.
+
+1. **Demande serveur** : liée à une opération précise, au demandeur et à l'officine ; motif obligatoire ; expiration bornée côté serveur ; notification à l'administrateur actif.
+2. **Examen** : l'administrateur consulte l'opération exacte, ses lignes et montants, le demandeur, le motif et le plafond concerné.
+3. **Décision** : confirmation explicite de cette seule opération, motif obligatoire même en cas de refus, MFA renforcée au moment de la décision. Le PIN de caisse ne constitue pas un facteur MFA distant.
+4. **Contrôles serveur** : décideur = administrateur actif ; décideur distinct du demandeur ; session valide ; MFA récent ; demande non expirée ; empreinte de l'opération inchangée.
+5. **Autorisation** : usage unique, liée à l'opération, à l'officine, au demandeur et à son expiration. Seul un hachage du jeton peut être conservé ; le secret ne doit jamais être journalisé ou stocké en clair.
+6. **Exécution atomique** : l'autorisation est consommée avec l'opération. Si elle est expirée, déjà utilisée, révoquée ou si l'opération a changé, l'ensemble échoue.
+7. **Invalidation** : changement d'administrateur entre demande, décision et exécution entraîne expiration ou révocation. Aucune substitution ou sous-délégation du pouvoir de décider.
+8. **Exclusions** : aucune validation distante pour les produits réglementés.
+9. **Journal** : demande, notification, consultation, décision, échec MFA, expiration, révocation, tentative de réutilisation et consommation ; aucun secret MFA ou jeton en clair.
+
+Les noms `operation_fingerprint`, `approval_token_hash`, `remote_approval_ttl` et les structures de stockage cités dans la source sont des repères de conception, non un schéma validé. Leur traduction technique dépend du choix de moteur après arbitrage ARB-01/PT-13.
+
+### B. W13 — clôture mensuelle de pré-comptabilité (spécification)
+
+La clôture mensuelle proposée ne peut être engagée qu'après contrôles documentés, notamment :
+
+- sessions de caisse clôturées/validées, bordereaux traités et rapprochements bancaires effectués ;
+- événements métier de la période associés à une écriture validée ou à une exception ouverte ;
+- aucune exception BLOQUANTE ouverte ; exceptions MAJEURES résolues ou justifiées ;
+- brouillons comptables comptabilisés, abandonnés ou reportés avec motif ;
+- équilibre débit/crédit recalculé depuis les lignes ;
+- contrôles d'intégrité et rapprochements stock, créances, dettes, caisse et métriques ;
+- validation de période, cliché des indicateurs et export contrôlé ;
+- après verrouillage, correction par régularisation dans une période ouverte ; réouverture exclusivement selon D82, interdite après export définitif.
+
+Ce workflow reste une spécification de conception. Il ne valide pas une clôture comptable réelle et ne ferme pas R46.
+
+### C. W14 — registre des exceptions comptables (spécification)
+
+La conception prévoit de suivre les anomalies de génération, déséquilibre, rapprochement, tiers, caisse, stock, métriques, brouillon, intégrité et export. Chaque exception doit être reliée à l'événement d'origine et documenter au minimum son montant/écart, sa gravité, son responsable et son échéance.
+
+Voies de résolution envisagées : correction du paramétrage puis régénération idempotente ; écriture de régularisation ; contre-passation et reprise ; ou écart justifié sans écriture. Une erreur comptable ne doit jamais annuler, masquer ou réécrire silencieusement une opération métier validée. Les exceptions majeures/bloquantes exigent une résolution ou justification contrôlée.
+
+Le registre et ses structures demeurent une proposition : aucune table `accounting_exceptions` n'est déclarée créée ou validée ici.
+
+### D. W15 — cycle des brouillons d'écritures (spécification)
+
+- Seul un brouillon EN_COURS est modifiable.
+- Un brouillon ne reçoit pas de numéro d'écriture et n'apparaît ni au grand livre, ni à la balance, ni aux exports.
+- Sa validation exige un valideur distinct de l'auteur, une période ouverte, des comptes actifs et l'équilibre débit/crédit.
+- La validation de l'écriture et le changement d'état du brouillon sont atomiques.
+- Un rejet conserve son motif et permet une nouvelle version ; une écriture comptabilisée ou un brouillon abandonné est figé.
+
+Ces règles décrivent le modèle cible, pas des fonctionnalités livrées ou des tests réussis.
+
+### E. M20 — invariants CP1–CP13
+
+Les invariants fonctionnels à préserver pour la conception M20 sont :
+
+| Réf. | Invariant |
+|---|---|
+| CP1 | Immutabilité des écritures validées |
+| CP2 | Correction par contre-passation liée et nouvelle écriture |
+| CP3 | Séparation stricte brouillons / écritures validées |
+| CP4 | Unicité d'une écriture par événement et version de règle |
+| CP5 | Changement de version de règle sans double écriture active |
+| CP6 | Idempotence des traitements |
+| CP7 | Relance technique sans doublon |
+| CP8 | Batch atomique avec contrôle débit/crédit sur l'ensemble |
+| CP9 | Scellement empêchant l'ajout de lignes après validation |
+| CP10 | Contrôle d'intégrité avant validation et export |
+| CP11 | Numérotation continue par journal et exercice |
+| CP12 | Interdiction d'écrire dans une période verrouillée ou exportée |
+| CP13 | Contrôles d'export et conservation de l'empreinte |
+
+**ARB-01 demeure ouvert.** Les propositions SQLite de la source (déclencheurs, contraintes différées, batch D1, `RAISE(ABORT)`) ne sont pas des choix d'architecture approuvés. Les invariants D80 sont arbitrés ; leur réalisation dépend du moteur retenu et de prototypes/tests autorisés distinctement.
+
+### F. Exceptions comptables EX1–EX11
+
+La source propose onze contrôles couvrant : enregistrement de toute anomalie ; rattachement à son origine ; montants concernés ; affectation d'un responsable ; suivi jusqu'à clôture ; non-altération de l'opération métier validée ; déduplication ; reprise idempotente ; régularisation par brouillon/contre-passation ; rapport mensuel ; exclusion des données de santé et des données individuelles de paie des détails et de l'IA externe.
+
+Ces contrôles restent des spécifications à valider, pas une preuve de conformité comptable ni une implémentation.
+
+### G. MT1–MT11 — couche métriques
+
+La source distingue chiffre d'affaires, chiffre d'affaires encaissé, marge commerciale, marge réalisée, résultat de gestion, coût des ventes, créances, dettes, encaissements, décaissements, trésorerie et charges d'exploitation. Les contrôles MT1–MT11 portent notamment sur la granularité officine/jour/métrique/dimension, l'unicité, les dimensions simples et multiples, la distinction flux/stock, le rattachement temporel des corrections, le recalcul idempotent depuis les registres, le gel après verrouillage et les contrôles quotidiens.
+
+Les définitions et calculs sont indicatifs tant que R46 n'est pas validé. Ils ne constituent pas des règles comptables officielles. Toute métrique liée aux organismes payeurs doit en outre respecter l'option B EXT04 et l'exclusion du tiers payant CNAM/mutuelles en V1.
+
+### H. G25 — rentabilité commerciale et contrôle D79
+
+Les indicateurs proposés couvrent marge et rotation, capital immobilisé, risque de péremption, rentabilité par famille et performance par laboratoire/marque. Les seuils restent paramétrables, sans seuil universel imposé. Toute donnée de marge, y compris G25, est soumise à `analytics.margin.read` sur les écrans, API, agrégats et exports. Les prix réglementés ne sont jamais présentés comme levier d'action ; R51 demeure ouvert.
+
+### I. MO1–MO10 — compatibilité multi-officines future
+
+Cette section ne crée pas un module multi-officines. Elle fixe seulement les garde-fous de compatibilité future :
+
+- une officine = un tenant, avec base physiquement distincte, utilisateurs, permissions, paramètres, stock et comptabilité propres (D3) ;
+- toute vue propriétaire future serait en lecture seule et limitée aux agrégats, après autorisation explicite de chaque administrateur d'officine ;
+- aucun stock partagé, aucune comptabilité consolidée et aucun transfert direct entre officines ;
+- dépôts et annexes d'une même officine ne deviennent pas des officines distinctes ;
+- aucune table d'organisation multi-officines n'est créée par cette spécification.
+
+La vue propriétaire, ses conditions d'accès, sa base légale et les responsabilités restent à vérifier ; R50, R52 et R55 demeurent ouverts.
+
+### J. Suites de tests source
+
+Les séries S-ACC, S-EXC, S-MET, S-MOF et S-RNT sont des **spécifications de tests uniquement**. Aucun scénario n'est déclaré préparé, exécuté ou PASS. Leur exécution nécessite une autorisation technique distincte, un moteur arrêté après ARB-01, un environnement identifié et des preuves conservées.
+
+### K. Réserves externes maintenues
+
+R44 (TVA), R46 (comptabilité M20), R47 (services), R48 (responsabilité et validation distante), R49 (annulations/clôtures), R50 (paie et agrégats multi-officines), R51 (référentiels réglementaires) et R52–R55 (accès éditeur, suppression, services nominatifs, On-Prem) restent ouverts. VEF-01 à VEF-13 demeurent NON OBTENUES selon le registre historique.
+
+---
+
 ## 12. Positionnement dans le plan de développement
 
 EXT06 touche des fondations (droits, catalogue, stock) qui doivent être correctes **dès les premiers lots**, et des
