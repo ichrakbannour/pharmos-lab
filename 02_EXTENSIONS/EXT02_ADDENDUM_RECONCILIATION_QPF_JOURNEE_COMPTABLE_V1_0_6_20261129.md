@@ -1,7 +1,7 @@
 # PHARM'OS — EXT02 : addendum de réconciliation QPF / journée comptable
 
 **Date :** 29/11/2026  
-**Base publiée :** `02_EXTENSIONS/EXT02_RH_TEAM_MANAGEMENT.md` (v1.0 du 03/11/2026).  
+**Base publiée :** `02_EXTENSIONS/EXT02_RH_TEAM_MANAGEMENT.md` (v1.0 du 03/11/2026, complétée par intégration sélective §7.7 et §9.4 le 29/11/2026 ; 872 lignes, Git blob `58084f812f55bac8fb25302f051db2cb531730f0`).  
 **Source historique :** EXT02 v1.0.6 du 10/11/2026, `docs/EXT02_RH_TEAM_MANAGEMENT_v1.0.6.md`, empreinte SHA-256 `f25e7e5a4af283b5e5ed89cc8dd24586ae3bb415124fb553487526adca0603c0` (94 301 octets, 947 lignes), identifiée et vérifiée dans l'audit v0.59.  
 **Autorité :** décisions PO QPF du 10/11, décision PO gouvernance ADMIN-PHARMACIEN titulaire du 20/11, matrice PO D1–D86 v1.3.5.  
 **Statut :** addendum documentaire ; aucune décision D nouvelle, aucun schéma, aucune permission créée ou définitivement arrêtée, aucun code ou GO technique créé.
@@ -85,9 +85,9 @@ Les repères `DSP-16.x`, `HAR-xx` et `QPF-xx` sont des identifiants documentaire
 
 ## 6. Consignes pour la prochaine révision contrôlée d'EXT02
 
-1. Intégrer les règles des §2.1 à §2.3 dans les sections de caisse et de clôture, avec renvoi au présent addendum.
+1. Intégration effectuée dans EXT02 §7.7 ; conserver le renvoi au présent addendum pour les détails QPF.
 2. Préserver la distinction entre journée comptable, session de caisse et période comptable M20.
-3. Ne pas inventer le schéma de la journée ni la permission de clôture ; maintenir QPF-19 ouvert jusqu'à spécification/arbitrage explicite.
+3. Ne pas inventer le schéma de la journée ; conserver `cash.accounting_day.close` comme nom proposé uniquement, sans le présenter comme permission créée ou définitivement arrêtée ; maintenir QPF-19 / QPF-24 ouverts.
 4. Ne pas transformer les QPF en arbitrage global de D17–D26.
 5. Conserver la décision PO du 20/11 sans la confondre avec l'approbation d'écarts de caisse.
 6. Ne pas publier EXT02 v1.0.6 comme version courante sans réconciliation contrôlée de ses autres sections et dépendances.
