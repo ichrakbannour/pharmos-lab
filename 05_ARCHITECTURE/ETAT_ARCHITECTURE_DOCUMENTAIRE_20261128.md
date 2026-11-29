@@ -134,3 +134,19 @@ Un contrôle plus approfondi de l'archive source du 27/11 a retrouvé le dossier
 Le même contrôle a identifié dans l'archive des versions plus récentes d'EXT02 (v1.0.6), EXT03 (v1.1), EXT05 (v1.0.7) et EXT06 (v1.1.6). Leur comparaison avec les fichiers GitHub et les arbitrages PO v1.3.5 reste à conduire avant toute publication ou promotion. EXT04 de l'archive reste une proposition v1.0 et ne remplace pas le fichier GitHub enrichi après arbitrage option B.
 
 En conséquence, les sections précédentes de la présente synthèse restent une analyse documentaire construite sur les sources alors contrôlées ; elles ne doivent pas être considérées comme un différentiel exhaustif de toutes les versions retrouvées dans l'archive. Voir [audit documentaire global v0.51](../03_RAPPORTS_AUDIT/AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.51.md). Aucune validation de conception ni autorisation technique nouvelle n'en découle.
+
+
+## 9. Sources d'architecture du 23/11 retrouvées et publiées — statut d'autorité
+
+Deux documents présents dans l'archive source ont été publiés individuellement dans ce dossier après contrôle de provenance :
+
+1. [Clarification architecturale D3 v1.0](CLARIFICATION_ARCHITECTURALE_D3_PHARMOS_v1.0.md), source du 23/11/2026, 11 400 octets, SHA-256 `02233934a773c6278f7fa6a4ba6297f896459665419440236181f354591ba2d1`. Il s'agit d'une analyse des lectures L1–L4 ; elle indique expressément qu'elle ne tranche pas D3 et ne ferme pas ARB-01.
+2. [Recommandation technique d'architecture cible v1.0](ARCHITECTURE_CIBLE_PHARMOS_RECOMMANDATION_v1.0.md), source du 23/11/2026, 8 523 octets, SHA-256 `d6a7430993ba89fcf4f399172600caa33c46f710c601ff1af891de64ebe28e9e`. Elle recommande O4 (ports/adaptateurs) avec O1 (Node + SQLite fichier) comme socle de travail, mais précise que PT-13 n'est pas exécuté et que la recommandation doit être consignée par le PO.
+
+**Lecture impérative :** ces documents sont des analyses/recommandations techniques sous délégation, pas des arbitrages PO. La recommandation SQLite n'est pas un choix de moteur approuvé. La décision D3 porte sur une base physiquement distincte par pharmacie et ne choisit pas SQLite, PostgreSQL ou D1. **ARB-01 reste OUVERT ; PT-13 NON EXÉCUTÉ ; A-JUR-01 non obtenu** dans les sources examinées.
+
+Les chiffres P61 cités dans la recommandation (93 tests, tests V-7, six officines entrelacées, mesures de sauvegarde/restauration sur un fichier de 11 Mo) restent des constats historiques de cette pièce. Ils n'ont pas été rejoués dans cette mission et ne valent ni validation actuelle de PR-0, ni résultat PT-13, ni preuve de restauration indépendante d'une officine au sein d'un parc multi-officines.
+
+Deux autres pièces citées restent non publiées individuellement : `ETUDE_ARCHITECTURE_ARB01_PHARMOS_v1.0.md` (étude comparative, 18 590 octets, SHA-256 `670f7ecc268316f1f080fd3c89ece0c07ec6020824de010c085a4195e1f6d621`) et `A-JUR-01_QUESTIONS_JURIDIQUES_PHARMOS_v1.0.md` (dossier préparatoire, 14 815 octets, SHA-256 `e46627851fcfd920a1e43c0420cd5c78d5effc2fd057b56cc9b5003f1d604312`). Le second n'est pas un avis juridique ; aucun juriste désigné ni avis obtenu n'est attesté par ce document.
+
+Voir [audit documentaire global v0.54](../03_RAPPORTS_AUDIT/AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.54.md) et le [README Architecture](README.md).
