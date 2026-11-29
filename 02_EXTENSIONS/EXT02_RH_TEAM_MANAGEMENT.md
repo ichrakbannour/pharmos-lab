@@ -556,6 +556,37 @@ Aucune API ne permet la modification ou la suppression d'un mouvement, y compris
 
 ---
 
+### 7.7 Journée comptable et clôture des sessions — décisions PO QPF du 10/11/2026
+
+La journée comptable est une entité métier distincte des sessions de caisse :
+
+- Plusieurs sessions de collaborateurs différents peuvent être rattachées à une même journée comptable.
+- Chaque collaborateur ouvre et clôture sa propre session ; la clôture d'une session ne clôture pas automatiquement la journée.
+- Les opérations réalisées hors session sont rattachées explicitement à la journée concernée.
+- La journée ouverte est proposée par défaut ; un autre jour déjà ouvert peut être sélectionné avec traçabilité. En l'absence de journée ouverte, l'ADMIN de la pharmacie en ouvre une.
+- La clôture définitive relève de l'autorité de l'ADMIN-PHARMACIEN titulaire, dans le cadre des permissions applicables.
+
+**Blocages obligatoires de clôture définitive :** aucune clôture tant qu'une session concernée est :
+- `cash_sessions.statut` = `OUVERTE`, `SUSPENDUE` ou `EN_COMPTAGE` ;
+- `cash_sessions.statut` = `A_VALIDER` ou `CONTESTEE` ;
+- `cash_sessions.ecart_statut` = `A_REGULARISER`.
+
+L'interface doit identifier la session bloquante, le collaborateur responsable et le motif. Aucun forçage ou contournement silencieux. **`A_REGULARISER` est une valeur de `ecart_statut`, jamais un statut de session.** La clôture ne devient possible qu'après examen et résolution ou régularisation avec trace.
+
+**Régularisation d'un écart `A_REGULARISER` — décision PO « PHARM'OS CONTROL & AUDIT », 10/11/2026 :**
+- L'ADMIN conserve le droit de régularisation et peut le déléguer à un collaborateur nommément désigné.
+- La délégation peut être limitée à certains types d'écarts ; elle est contrôlée et révocable par l'ADMIN.
+- La trace conserve au minimum : nature et motif de l'écart, montant constaté et montant régularisé, mode de régularisation, référence de l'opération d'origine, identité de l'exécutant, date/heure, résultat et justificatif lorsque requis.
+- L'opération d'origine et son historique sont conservés ; aucune régularisation exécutée ne peut être modifiée ou supprimée silencieusement.
+
+**Solde espèces et moyens de paiement :** pour les espèces, le solde théorique est fond initial + entrées espèces − sorties espèces. Le comptage physique est obligatoire ; l'écart est calculé automatiquement, jamais ajusté automatiquement, et reste visible/traçable. Toute sortie physique est enregistrée ; le retrait d'espèces en vue d'un dépôt bancaire est immédiatement déduit du solde physique. Pour un paiement mixte, seule la composante espèces entre dans la caisse physique.
+
+**Limites maintenues :**
+- Le contrôle des chèques et tickets carte à la clôture, distinct du solde des espèces, n'est pas entièrement spécifié (HAR-37 / QPF-11).
+- La structure de la journée comptable, son lien éventuel avec `accounting_periods`, la structure de trace détaillée et les types d'écarts délégables ne sont pas définis.
+- Le nom exact de la permission de clôture de la journée et les modalités techniques de délégation ne sont pas spécifiés. **QPF-19 reste OUVERT.** Aucun nom de table, colonne ou permission n'est inventé.
+- Ces règles métier ne valent pas validation comptable, fiscale ou réglementaire externe ; VEF-01 à VEF-13 restent NON OBTENUES dans le registre historique.
+
 ## 8. Système de KPI et d'évaluation
 
 ### 8.1 Principes
@@ -671,6 +702,36 @@ ce qui garantit que la somme des indicateurs individuels et les KPI collectifs r
    l'espace manager.
 
 ---
+
+### 9.4 Alertes PHARM'OS CONTROL & AUDIT — décisions PO E, F et I du 10/11/2026
+
+Les alertes de cette capacité suivent les règles ci-dessous. **Une alerte n'est jamais, à elle seule, une preuve de fraude.** Les garde-fous du §9.3 sont conservés : audiences restreintes, faits mesurés sans jugement de valeur et aucune alerte RH nominative sur un écran public ou de caisse.
+
+**Niveaux (décision E)**
+- `CRITIQUE` : risque immédiat, opération sensible potentiellement irrégulière.
+- `ÉLEVÉ` : anomalie à vérifier rapidement.
+- `INFORMATION` : événement normal à surveiller.
+
+Chaque alerte comporte une explication, sa source, sa date, son niveau de priorité et une action recommandée. Les seuils quantitatifs pertinents sont configurables par l'ADMIN.
+
+**Cycle de vie (décision F)**
+
+`Nouvelle` → `Prise en charge` → `En cours d'analyse` → `Résolue` → `Clôturée`.
+
+Les changements de statut, responsable désigné, commentaires, justificatifs, dates et décisions sont conservés. Une alerte critique n'est jamais supprimée pour masquer un incident. Toute clôture exige un commentaire de résolution et conserve les preuves. Une alerte clôturée peut être rouverte sans perte d'historique.
+
+**Prise en charge et clôture (décision F)**
+- Un collaborateur autorisé prend en charge l'alerte et réalise les vérifications relevant de ses permissions.
+- Le pharmacien responsable clôture les alertes de son périmètre.
+- L'ADMIN clôture toutes les alertes de sa pharmacie.
+- Une alerte critique exige une validation finale de l'ADMIN ou d'un pharmacien responsable explicitement habilité par l'ADMIN.
+
+**Accès aux rapports (décision I)**
+- ADMIN : tous les rapports de sa pharmacie.
+- Pharmacien responsable : selon les périmètres attribués.
+- Collaborateurs : leurs propres indicateurs ou les rapports expressément autorisés.
+
+**Points non tranchés — aucune règle ajoutée :** définition et périmètre du « pharmacien responsable » ; articulation de son rôle avec les audiences antérieures ; articulation de la validation finale d'une alerte critique avec les autorisations antérieures ; seuils numériques ; permissions nommées ; homonymie entre le statut d'alerte « Clôturée » et les autres clôtures. Le §9.3 conserve en particulier la visibilité titulaire uniquement des anomalies de caisse : son articulation avec la prise en charge par un collaborateur autorisé et la clôture par le pharmacien responsable n'est pas arbitrée. Ces points ne sont pas clos par cette insertion.
 
 ## 10. Tableau de bord RH
 
