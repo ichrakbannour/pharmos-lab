@@ -106,3 +106,20 @@ Pour les décisions et statuts actuels, appliquer l'ordre suivant :
 
 La copie EXT02 courante fait désormais **872 lignes**, Git blob `58084f812f55bac8fb25302f051db2cb531730f0`. Les ajouts sont une intégration de décisions PO déjà présentes dans la source v1.0.6 ; ils ne créent aucune décision D, permission, table ou colonne. D17–D26 restent proposées. QPF-19 et les questions d'alertes non tranchées restent ouvertes.
 
+
+
+## 6. Intégration sélective dans la copie EXT05 (29/11/2026)
+
+La copie principale `EXT05_ANNULATIONS_RETOURS_DELEGATIONS.md` a été complétée par :
+
+- **§4.9.1** : remboursement au moyen d'origine pour une vente hors stock payée mais non livrée en cas de rupture fournisseur ; règle limitée à ce scénario, autres cas ouverts.
+- **§4.9.2** : aucune modification silencieuse d'une opération financière clôturée ou rapprochée ; correction liée, motivée, datée et attribuée ; origine conservée.
+- **§4.9.3** : aucune confiscation automatique d'avance ; examen humain explicite en cas d'annulation client ou de non-retrait ; traçabilité.
+- **§4.9.4** : contrôle des paiements sur les montants affectés, plafond du cumul affecté, rendu distinct en espèces.
+- **§4.9.5** et catalogue §5.1 : permission proposée `finance.operations.correct`, distincte de `sale.void.*` et de la modification ordinaire ; octroi nominatif/délégable prévu dans la source, mais code non créé et périmètre/plafonds à préciser.
+- **§4.8** : indicateurs de contrôle issus de la décision G (annulations, corrections, régularisations, délégations et opérations sous délégation) ; un volume élevé n'est pas une faute.
+
+La décision PO du 20/11 demeure prioritaire pour l'exécution des opérations propres : droit correspondant préattribué explicitement au collaborateur ; aucune approbation transactionnelle systématique. D61/D66 restent caduques ; D74/D75 prévalent. Les points HAR-33/HAR-34, QPF-21/QPF-24, R38/R40 et VEF-13 restent ouverts selon leur portée.
+
+La copie EXT05 courante compte désormais **864 lignes**, Git blob `6ae0446582516cac499268e2e391ceddcfed2de2`. Les ajouts n'autorisent ni implémentation ni test ; D59–D71 ne sont pas globalement arbitrées.
+
