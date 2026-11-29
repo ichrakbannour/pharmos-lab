@@ -52,3 +52,7 @@ Le [Dossier sources protection des données](DOSSIER_SOURCES_PROTECTION_DONNEES_
 ### Précision INPDP sur les données, le transfert et la suppression (30/11/2026)
 
 Le manuel de procédures INPDP (octobre 2021) et les formulaires officiels santé/transfert fournissent une checklist opérationnelle : serveurs locaux/distants, destinataires, durées, accès, sauvegarde, destruction, journalisation, chiffrement et sécurité du transport ; la demande d'autorisation santé doit être jointe à la déclaration générale, et le transfert à l'étranger dispose d'un formulaire préalable distinct. Sources : [manuel INPDP](https://www.inpdp.tn/Manuel_procedures_INPDP.pdf), [formulaire santé](https://www.inpdp.tn/sante.pdf), [formulaire transfert](https://www.inpdp.tn/transfert.pdf). La procédure exacte pour les bases séparées par pharmacie, sauvegardes et agents APEX reste à confirmer ; aucun dépôt/accord PHARM'OS n'est acquis. R50/R52/R53/R55 restent ouverts.
+
+### Complément de source — référentiel des groupes génériques (30/11/2026)
+
+Le [dossier de sources prescription/dispensation](DOSSIER_SOURCES_PRESCRIPTION_DISPENSATION_R2_R7_R17_R19_R34_R37_20261130.md) référence le répertoire officiel ANMPS/DPM des médicaments génériques, version janvier 2024, couvrant les spécialités enregistrées jusqu'au 31/12/2023 et annonçant une révision annuelle. Il fournit groupes, spécialités de référence/génériques, dosage, forme, titulaire AMM et excipients à effet notoire. La version la plus récente pour novembre 2026 n'a pas été identifiée ; R43 reste ouvert.
