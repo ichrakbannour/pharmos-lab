@@ -1,5 +1,7 @@
 - **[Audit documentaire global v0.57](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.57.md)** — 29/11/2026 ; rapprochement ciblé conception v1.2.16 / PO v1.3.5 / P92 ; ambiguïté de canonisation des deux fichiers EXT06.
 
+- **[Audit documentaire global v0.59](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.59.md)** — 29/11/2026 ; EXT02 v1.0.6 : harmonisations QPF du 10/11, journée comptable et clôture, QPF-19 ouvert, D17–D26 toujours proposés.
+
 - **[Audit documentaire global v0.58](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.58.md)** — 29/11/2026 ; résolution de la canonisation EXT06 par historique Git ; README Extensions corrigé.
 
 - **[Audit documentaire global v0.57](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.57.md)** — 29/11/2026 ; rapprochement ciblé conception v1.2.16 / PO v1.3.5 / P92 ; ambiguïté EXT06 ensuite résolue par v0.58.
