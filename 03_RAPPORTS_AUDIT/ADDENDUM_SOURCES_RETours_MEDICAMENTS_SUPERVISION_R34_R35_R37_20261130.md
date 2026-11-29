@@ -92,3 +92,16 @@ Les réponses doivent être datées, signées ou publiées sur un canal officiel
 - Aucune validation juridique externe n'est acquise.
 
 **Références croisées :** [Traçabilité réglementaire R34–R41 / EXT05](TRA%C3%87ABILITE_REGLEMENTAIRE_R34_R41_EXT05_20261130.md) ; [Dossier de sources prescription/dispensation](DOSSIER_SOURCES_PRESCRIPTION_DISPENSATION_R2_R7_R17_R19_R34_R37_20261130.md) ; [Tableau de pilotage documentaire courant](TABLEAU_PILOTAGE_DOCUMENTAIRE_COURANT_PHARMOS_20261130.md).
+
+
+## 6. Complément R35 — substances vénéneuses et stupéfiants (30/11/2026)
+
+Le contrôle du corpus officiel de la DPM confirme que le cadre des substances réglementées ne se limite pas à la loi 69-54 :
+
+- La [DPM — réglementation du contrôle et du suivi des stupéfiants et psychotropes](https://dpm.tn/accueil/reglementation/28-banner/172-reglementation-du-controle-et-du-suivi-des-stupefiants-et-psychotropes) recense notamment la loi n° 69-54 du 26 juillet 1969, la loi n° 92-52 du 18 mai 1992 relative aux stupéfiants, ses textes modificatifs, ainsi que plusieurs arrêtés de mise à jour des tableaux et circulaires.
+- La [loi n° 69-54, JORT n° 29 du 5 août 1969](https://lois.tn/doc/48801?lang=fr&pdf=fr) classe les substances en tableaux A, B et C et soumet les substances et préparations à des régimes distincts.
+- Les articles 79 à 81 du texte reproduit traitent notamment de l'inscription de certaines prescriptions de tableau B dans le registre d'ordonnances, de la mention du numéro et de la date d'exécution sur l'ordonnance, et de la conservation pendant trois ans des prescriptions non renouvelables concernées.
+
+**Limites :** la conservation de trois ans mentionnée à l'article 81 concerne les prescriptions visées par cet article ; elle ne peut être extrapolée à tous les registres de substances, aux opérations correctives, aux pièces comptables ou aux données de santé. Le catalogue DPM identifie les textes à consulter, mais les éléments récupérés ne fournissent pas de procédure générale complète de retour patient, de reprise fournisseur, de destruction avec témoins ou de rectification d'un registre après sortie.
+
+**Conséquence R35 :** le périmètre réglementaire est mieux identifié, mais la procédure opérationnelle applicable doit être vérifiée par substance/tableau et par texte en vigueur, y compris les arrêtés de mise à jour. R35 reste **OUVERT**. Aucun workflow de retour/destruction ni règle de conservation n'est déclaré conforme sur cette seule base.
