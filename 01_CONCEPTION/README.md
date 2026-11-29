@@ -19,6 +19,10 @@
 
 Les cinq livrables complémentaires cités dans l'en-tête du dossier v1.2.1 ont été retrouvés dans l'archive source du 27/11/2026 et leurs empreintes SHA-256 ont été vérifiées. Ils ne sont pas encore copiés individuellement dans ce dossier GitHub. Voir le [manifeste de récupération](MANIFESTE_RECUPERATION_LIVRABLES_V1_2_1_20261128.md). Leur publication devra conserver exactement les octets d'origine ; leur présence ne vaudra pas validation de la conception.
 
+## Rapprochement des points ouverts
+
+- [Audit documentaire global v0.48](../03_RAPPORTS_AUDIT/AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.48.md) — 29/11/2026 ; met en correspondance le registre historique v1.2.1 avec les décisions PO v1.3.5, les addenda et les statuts courants des points R/PD/ARB/PT. Il signale l'écart ARB-03 / INC-06 sans modifier la matrice PO.
+
 ## Règle de lecture
 
 La v1.2.1 est la version consolidée la plus récente retrouvée dans les sources actuellement accessibles, mais elle précède les décisions stock P81–P91 de novembre. Elle est archivée ici comme source de référence historique, **pas déclarée automatiquement comme dossier actif**.
