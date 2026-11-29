@@ -76,5 +76,39 @@ En particulier, les formulations de §11 qui présentent certains choix comme «
 
 La source EXT04 v1.0 a été retrouvée dans l'archive complète `PHARMOS_SOURCE_EXPORT_20261127(1).zip` : 78 637 octets, 847 lignes, SHA-256 `eb1993be0b5ccc1c7dd21bdf8ac11f83cdbde2b62972e0484ca7f067451846fe`. La copie GitHub publiée fait 84 294 octets et 855 lignes (Git blob `07fa87bd0a35d53411b4aff3300740bbe7fc8a53`) ; elle est enrichie après l'arbitrage option B et n'est pas identique octet pour octet à la source. La présente réconciliation porte sur la copie GitHub publiée et les décisions PO courantes. Voir l'[addendum de provenance complet EXT02–EXT06 / R1–R55](ADDENDUM_PROVENANCE_RECONCILIATION_SOURCES_EXT02_EXT04_EXT05_EXT06_20261129.md) pour l'identité de l'archive et la correction du constat v0.65.
 
+
+
+## 6. Contrôle détaillé des écrans et workflows de la source v1.0
+
+Le contrôle de la source archivée (sections §2.1–2.13, §3, §4, §5 et §9) confirme que les écrans et workflows décrivent le modèle complet historique. Leur présence dans le document ne les rend pas opérationnels dans la V1.
+
+| Source EXT04 | Contenu historique | Lecture après INC-06 / option B |
+|---|---|---|
+| T1–T4 / W1 | Organismes, conventions, règles, listes de référence et validation par le titulaire | Le référentiel et la conception des conventions privées restent dans le périmètre B, mais aucune convention n'est active par défaut. Les règles et listes doivent être rattachées à une source/contrat applicable et validées ; D45–D58 ne sont pas globalement arbitrées. |
+| T5 / W2 | Couverture nominative patient, justificatifs et niveaux DECLAREE/JUSTIFIEE/VERIFIEE | Le parcours historique de couverture conçu pour le tiers payant ne doit pas être activé par simple présence d'un dossier patient. R24/R25/R30 et les exigences de minimisation/confidentialité restent à instruire. |
+| T6 / W3 | Vente avec répartition par payeur, calcul de parts, encaissement de la seule part patient | Parcours de tiers payant générique de la cible historique ; **CNAM/mutuelles exclus de la V1**. Le document ne suffit pas à autoriser l'activation d'un tiers payant privé : le périmètre opérationnel exact des conventions privées doit être confronté aux sources contractuelles et aux décisions PO applicables, sans présumer D45–D58 arbitrées. |
+| T14 / W4 | Remboursement par l'assuré et remise de justificatifs | Parcours directement cohérent avec le périmètre V1 : paiement intégral par l'assuré, justificatifs tracés, aucun partage de paiement et aucune créance organisme. R24/R25/R30 restent ouverts pour les obligations et pièces exactes. |
+| T7–T13 / W5–W11 | Créances, bordereaux, décomptes, rejets, règlements, retenues, litiges, suspensions et retours liés au tiers payant | Ces parcours décrivent le cycle de créances du modèle complet. Ils ne constituent pas une activation V1 du tiers payant CNAM/mutuelles ni une autorisation de créer des créances organismes en remboursement par l'assuré. Leur application éventuelle à des conventions privées dépend du périmètre contractuel et des décisions PO encore ouvertes. |
+| §3–4 | Tables de couverture, partage de vente, créances, bordereaux, règlements, règles de calcul et états | Schéma conceptuel historique uniquement. Aucune table ou relation n'est validée/créée par la présence dans EXT04. Le remboursement par l'assuré ne crée pas de créance organisme. |
+| §5 | Permissions de gestion, validation, couverture nominative, créances, bordereaux et lettrage | Catalogue et matrice de permissions restent des propositions pour les droits non arbitrés ; D57 (rôle dédié) demeure PROPOSÉE. Aucun rôle ni droit de tiers payant ne doit être exposé comme opérationnel par simple reprise du tableau. |
+| §6–7 | Dépendances modules, IA, stocks et comptabilité | Les effets relatifs aux parts organismes et créances de tiers payant restent futurs/inactifs en V1 hors périmètre contractuel explicitement validé. Aucun numéro d'affiliation ou donnée nominative ne doit être transmis à l'IA ; agrégats seulement selon les règles de confidentialité applicables. |
+| §9 | TP-01 à TP-42 | Spécifications de tests, non exécutées. TP-22 est le scénario du remboursement par l'assuré ; TP-42 confirme le refus du tiers payant hors ligne. Les tests de calcul de parts, créances, bordereaux, rejets et règlements ne prouvent aucune activation. |
+| §10–11 | D44–D58 et lots de développement | D44 option B arbitrée ; D45–D58 restent proposées. Le lot 7b tiers payant est une cible future et non une autorisation de développement ou de mise en service. |
+
+## 7. Limite à conserver sur les conventions privées
+
+L'option B inclut les conventions privées dans le modèle à préparer, sans convention active par défaut. Elle ne transforme pas automatiquement toutes les propositions détaillées d'EXT04 en règles applicables. En particulier, le libellé « conventions privées » ne suffit pas, à lui seul, à arbitrer le détail du paiement partagé, des parts organismes, des créances, des bordereaux, des rejets, des retenues, des litiges, des rôles et des permissions.
+
+En conséquence :
+
+1. aucune convention privée n'est active par défaut ;
+2. toute convention envisagée doit reposer sur un contrat/document source applicable, être vérifiée et recevoir les validations prévues ;
+3. D45–D58 et R23–R33 gardent leurs statuts ouverts/proposés selon la matrice et le registre ;
+4. aucun flux CNAM/mutuelle n'est activable en V1 ;
+5. aucun flux tiers payant privé ne doit être considéré comme approuvé au-delà du périmètre explicitement confirmé par le PO et des sources contractuelles disponibles ;
+6. aucun schéma, permission, rôle, test exécuté ou lot de développement n'est validé par le présent addendum.
+
+Cette précision préserve l'option B sans inventer une interdiction générale des conventions privées ni leur attribuer implicitement des fonctionnalités de tiers payant qui n'ont pas été explicitement arbitrées.
+
 ---
 **Fin de l'addendum EXT04.**
