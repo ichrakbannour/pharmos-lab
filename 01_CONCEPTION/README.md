@@ -21,7 +21,9 @@ Les cinq livrables complémentaires cités dans l'en-tête du dossier v1.2.1 ont
 
 ## Rapprochement des points ouverts
 
-- [Audit documentaire global v0.55](../03_RAPPORTS_AUDIT/AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.56.md) — rapprochement des versions de conception et EXT02–EXT06 avec les décisions PO postérieures, notamment la clarification TVA du 27/11.
+- [Audit documentaire global v0.62](../03_RAPPORTS_AUDIT/AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.62.md) — cohérence interne de la conception v1.2.1 et de ses addenda ; P10/P19 TVA, statuts D27–D40, compteurs historiques et pièces compagnons.
+
+- [Audit documentaire global v0.56](../03_RAPPORTS_AUDIT/AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.56.md) — rapprochement des versions de conception et EXT02–EXT06 avec les décisions PO postérieures, notamment la clarification TVA du 27/11.
 - [Audit documentaire global v0.50](../03_RAPPORTS_AUDIT/AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.50.md) — 29/11/2026 ; met en correspondance le registre historique v1.2.1 avec les décisions PO v1.3.5, les addenda et les statuts courants des points R/PD/ARB/PT. Il signale l'écart ARB-03 / INC-06 sans modifier la matrice PO.
 
 ## Règle de lecture
