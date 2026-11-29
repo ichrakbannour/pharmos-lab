@@ -53,12 +53,12 @@ Les SHA-256 ci-dessous portent sur les octets extraits de l'archive. Les SHA Git
 
 ### 3.4 EXT06 — gouvernance, catalogue, services et finance
 
-- La source v1.1.6 de 1 711 lignes est retrouvée ; elle est antérieure aux arbitrages PO de fin novembre.
+- La source v1.1.6 de 1 711 lignes est retrouvée ; elle contient déjà le cadre D72–D86 (notamment D73, D75, D78, D80, D82–D86), mais avec les statuts et formulations de son époque, antérieurs aux clarifications PO de fin novembre.
 - La copie courante de 1 109 lignes a été mise à jour dans GitHub les 27–29/11 pour refléter la matrice PO v1.3.5, D72–D86, la clarification TVA et les exclusions CNAM/mutuelles en V1.
 - La copie courante est donc la référence publiée pour les décisions PO postérieures, mais elle n'est **pas une reprise intégrale** de la source v1.1.6.
 - Plusieurs blocs structurants de la source v1.1.6 ne figurent pas comme sections distinctes dans la copie actuelle : compatibilité multi-officines (§1.4, §5.11), W4-D validation à distance MFA, W14–W16 (exceptions comptables, cycle des brouillons d'écriture, jour d'exploitation), modèle M20 détaillé et cycle de vie des écritures, couche métriques, analyse de rentabilité, règles d'immutabilité/idempotence/atomicité, exceptions comptables, ainsi que les groupes de tests S-ACC, S-EXC, S-MET, S-MOF et S-RNT.
 - Il s'agit d'un **écart de couverture documentaire constaté par comparaison des plans et titres**, pas d'une preuve d'absence de fonctionnalité dans le logiciel. L'équivalence éventuelle de certains éléments dans d'autres sections de la copie doit être vérifiée avant tout transfert.
-- La copie actuelle ne doit pas être remplacée par v1.1.6 : celle-ci précède D72–D86 et INC-06. Il faut transférer sélectivement les éléments encore pertinents, sans réintroduire les règles historiques contraires aux arbitrages PO.
+- La copie actuelle ne doit pas être remplacée par v1.1.6 : la source contient déjà le cadre D72–D86, mais précède la matrice PO v1.3.5 courante, la clarification TVA du 27/11 et INC-06 option B. Il faut transférer sélectivement les éléments encore pertinents, sans réintroduire les statuts ou formulations historiques contraires aux clarifications PO postérieures.
 
 ## 4. Registre réglementaire R1–R55 retrouvé dans la même archive
 
