@@ -1,3 +1,5 @@
+- **[Addendum EXT03 — réconciliation v1.1 / PO v1.3.5](../02_EXTENSIONS/EXT03_ADDENDUM_RECONCILIATION_V1_1_MATRICE_PO_V1_3_5_20261129.md)** — 29/11/2026 ; rétablit les précisions D28/D29/D33/D34/D39 sans modifier les statuts PO.
+
 - **[Audit documentaire global v0.63](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.63.md)** — 29/11/2026 ; comparaison exacte de la source EXT03 v1.1 avec la copie publiée : écarts D28/D29/D33/D34/D39 ; D37/D40 postérieures PO préservées.
 
 - **[Audit documentaire global v0.62](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.62.md)** — 29/11/2026 ; cohérence conception v1.2.1 / addenda : TVA P10/P19, statuts D27–D40, compteurs historiques, pièces compagnons et correction des index.
