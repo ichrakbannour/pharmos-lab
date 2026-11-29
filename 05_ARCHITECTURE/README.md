@@ -1,16 +1,30 @@
-Architecture technique PHARM'OS.
+# PHARM'OS — Référentiel Architecture
 
-Ce dossier centralise :
-- Architecture générale.
-- Architecture SaaS et On-Premises.
-- Gestion multi-pharmacies et isolation des bases.
-- Sécurité et authentification.
-- Base de données et modèles.
-- Sauvegarde et restauration.
-- Déploiement et infrastructure.
+Ce dossier rassemble les analyses et recommandations d'architecture. Il ne constitue pas, à lui seul, une architecture technique validée ni un choix de moteur de base de données.
 
-## État documentaire disponible
+## Sources d'architecture publiées
 
-- **[Audit documentaire global v0.51](../03_RAPPORTS_AUDIT/AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.51.md)** — signale la conception v1.2.16 et les versions EXT02/EXT03/EXT05/EXT06 plus récentes retrouvées dans l'archive, sans les promouvoir ni les déclarer validées.
+- **[État documentaire de l'architecture cible](ETAT_ARCHITECTURE_DOCUMENTAIRE_20261128.md)** — synthèse non validée comme architecture technique de réalisation ; D3 arbitrée pour une base physiquement distincte par pharmacie ; moteur non choisi ; ARB-01 ouvert.
+- **[Clarification architecturale D3 v1.0](CLARIFICATION_ARCHITECTURALE_D3_PHARMOS_v1.0.md)** — analyse du 23/11/2026 ; explicite les lectures L1–L4 de « base physiquement distincte » ; ne tranche pas D3 et ne résout pas ARB-01.
+- **[Recommandation technique d'architecture cible v1.0](ARCHITECTURE_CIBLE_PHARMOS_RECOMMANDATION_v1.0.md)** — recommandation de l'équipe technique du 23/11/2026 : O4 (ports/adaptateurs) avec O1 (Node + SQLite fichier) comme socle de travail. **Ce n'est pas un arbitrage PO ni un choix de moteur approuvé.** PT-13 est explicitement non exécuté ; les mesures P61 citées sont historiques et non revalidées par le présent dépôt.
+- **[Audit documentaire global v0.54](../03_RAPPORTS_AUDIT/AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.54.md)** — provenance, portée et limites des deux sources d'architecture récupérées.
 
-- **[État documentaire de l'architecture cible — 28/11/2026](ETAT_ARCHITECTURE_DOCUMENTAIRE_20261128.md)** — synthèse sourcée ; D3 arbitrée, D2/D15 à réexaminer, ARB-01 ouvert ; les cinq livrables v1.2.1 absents de GitHub ont été retrouvés et authentifiés dans l'archive source, publication individuelle restant à faire ; document non validé comme architecture technique de réalisation.
+## Règles d'autorité
+
+1. **D3 est arbitrée** : une base de données physiquement distincte par pharmacie, en SaaS comme en On-Premises ; serveur partagé possible ; aucun serveur physique dédié obligatoire.
+2. **D3 ne choisit pas le moteur.** L'interprétation « fichier SQLite par pharmacie » est une lecture technique/recommandation, pas l'arbitrage du moteur.
+3. **ARB-01 reste OUVERT.** SQLite, PostgreSQL, D1 et l'hybride O4 ne sont pas déclarés choisis par le PO.
+4. **PT-13 reste NON EXÉCUTÉ** dans les sources examinées. Aucune comparaison technique ne peut être présentée comme une preuve de décision.
+5. **A-JUR-01 reste à instruire.** Les questions d'hébergement, localisation, données de santé et accès de l'éditeur nécessitent un avis juridique ; aucune conclusion juridique n'est présumée.
+6. Les résultats P61 cités dans les documents du 23/11 (tests V-7, 6 officines entrelacées, mesures de sauvegarde/restauration sur une officine de 11 Mo) sont des constats historiques de ces rapports ; ils ne valent pas validation actuelle de PR-0, PT-13, ni preuve multi-officines en production.
+
+## Pièces source retrouvées mais non publiées individuellement
+
+L'archive source contient également :
+- `ETUDE_ARCHITECTURE_ARB01_PHARMOS_v1.0.md` — étude comparative ARB-01, 23/11/2026 ; ARB-01 reste officiellement ouvert ; PT-13 et A-JUR-01 non réalisés/obtenus selon cette étude.
+- `A-JUR-01_QUESTIONS_JURIDIQUES_PHARMOS_v1.0.md` — dossier préparatoire de questions pour juriste ; ce n'est pas un avis juridique.
+
+Ces deux pièces ne sont pas déclarées publiées dans GitHub à ce stade. Leur publication et leur contrôle de provenance restent à effectuer.
+
+---
+Aucune recommandation technique, étude ou synthèse d'architecture ne vaut décision PO, validation réglementaire ou autorisation de développement.
