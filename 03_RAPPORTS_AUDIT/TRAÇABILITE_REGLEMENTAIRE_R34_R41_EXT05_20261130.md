@@ -34,3 +34,7 @@ Pour chaque évolution de statut : texte ou contrat exact, article/clause, versi
 ## Complément de source — conservation et destruction (30/11/2026)
 
 Le [Dossier sources protection des données](DOSSIER_SOURCES_PROTECTION_DONNEES_R1_R10_R16_R20_R22_R52_R53_R55_20261130.md) relève notamment les articles 45 et 64 de la loi organique 2004-63 : durée nécessaire/inscrite et formalité de destruction prévue par l'article 45. La portée concrète de cette formalité pour les dossiers pharmaceutiques, pièces comptables, sauvegardes et copies doit être confirmée. R41 reste ouvert.
+
+### Précision sur supervision pharmaceutique et délégation (30/11/2026)
+
+Le code de déontologie pharmaceutique (décret n° 75-835 du 14/11/1975), référencé par la DPM, prévoit à l'article 12 l'exercice personnel du pharmacien et la surveillance attentive des actes pharmaceutiques qu'il n'accomplit pas lui-même ; l'article 10 impose le secret professionnel aux pharmaciens. Source : CNOPT, [code de déontologie](https://cnopt.tn/wp-content/uploads/2023/07/code-de-deontologie.pdf). Ce texte éclaire la supervision, mais ne tranche pas seul la liste des actes délégables ni les catégories de collaborateurs autorisées ; la décision PO R-4 reste la règle fonctionnelle et l'avis externe reste requis. R37 demeure ouvert.
