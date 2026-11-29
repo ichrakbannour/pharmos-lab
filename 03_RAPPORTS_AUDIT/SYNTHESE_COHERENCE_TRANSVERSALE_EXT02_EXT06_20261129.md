@@ -87,3 +87,35 @@ Cette synthèse n'autorise aucun code, schéma, migration, test, build, prototyp
 
 ---
 **Fin de la synthèse de cohérence transversale EXT02–EXT06.**
+
+## 7. Plan d'achèvement accéléré — lots consolidés
+
+Ce plan remplace les vérifications dispersées par trois lots de clôture documentaire. Il ne modifie aucun statut R, D, QPF, HAR, VEF ou PR-0.
+
+### Lot A — Cohérence interne et décisions PO (priorité immédiate)
+
+| Sous-ensemble | Contrôle groupé | Résultat exigé |
+|---|---|---|
+| EXT02 / caisse-finance | QPF-18 à QPF-24, HAR-37 à HAR-48, permissions de clôture, dates et dépôts | Une seule lecture cohérente entre EXT02, EXT05, EXT06 et les décisions PO ; chaque reliquat est explicitement conservé |
+| EXT04 / conventions | D44, D45–D58, R23–R33, remboursement assuré et conventions privées | Frontière V1/futur sans activer implicitement un flux privé ou CNAM/mutuelle |
+| EXT05 / opérations correctives | Décision PO du 20/11, D59–D71, D61/D66 caduques, D74/D75, avances et corrections financières | Aucun droit proposé présenté comme créé ; aucune ancienne règle caduque réintroduite |
+| EXT06 / gouvernance-finance | D72–D86, W4-D, W13–W15, CP/EX/MT/MO, M20 et multi-officines | Détails de conception conservés sans choix de moteur, implémentation ou validation comptable fictive |
+| Registre R1–R55 | Concordance de chaque point avec les clarifications PO postérieures | Maintien des 55 points ouverts tant qu'une preuve externe compétente n'est pas reçue |
+
+### Lot B — Dossier unique des validations externes
+
+Regrouper les VEF-01 à VEF-13 et les R concernés dans une seule table de suivi : autorité ou interlocuteur compétent, pièce attendue, point bloqué et conséquence produit. Les validations externes ne seront jamais déclarées acquises sur la seule base d'une source secondaire, d'une hypothèse ou d'un document de conception.
+
+### Lot C — Conditions de reprise technique
+
+Consolider, sans exécution, les prérequis techniques qui restent distincts de l'audit documentaire : ARB-01/PT-13 (moteur), preuves de sécurité et d'isolation par officine, PR-0 STOCK NON VALIDÉ, migration 0022 absente et phase 2 SUSPENDUE. Aucun test, prototype, build, migration ou déploiement ne démarre sans autorisation PO explicite et périmètre défini.
+
+### Règles de clôture de la mission documentaire
+
+- Un seul rapport final consolidé sera produit après les lots A et B ; les rapports intermédiaires ne seront ajoutés qu'en présence d'une anomalie substantielle nécessitant une trace autonome.
+- Les points R ne sont pas fermés par une clarification métier PO lorsqu'une validation réglementaire ou contractuelle externe est exigée.
+- Les décisions déjà arbitrées ne seront pas redemandées ; les propositions, décisions caduques et validations manquantes resteront clairement distinguées.
+- La mission documentaire ne vaut ni validation technique, ni GO de mise en service.
+
+---
+**Note de pilotage :** les lots A et B constituent le travail restant de l'audit documentaire. Le lot C est un relevé de prérequis pour une phase ultérieure, pas une autorisation de l'engager.
