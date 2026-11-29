@@ -68,7 +68,7 @@ La même archive contient `docs/REGISTRE_POINTS_OUVERTS_PHARMOS_v1.2.13.md` :
 - SHA-256 : `5bd149551ce4d4ba7cfa1bb485d74f0cf8e0257b414b81025d557b29d7e65313` ;
 - version : 1.2.13 du 11/11/2026 ; correctif annoncé comme terminologique uniquement, sans changement de règle, statut ou identifiant.
 
-Une copie de consultation normalisée est maintenant publiée dans `01_CONCEPTION/REGISTRE_POINTS_OUVERTS_PHARMOS_v1.2.13.md` (479 lignes ; Git blob `1fa4a164779a47457407b287715f6d40698b1051`). Elle n'est pas garantie octet pour octet identique à la source archivée (480 lignes ; SHA-256 ci-dessus) ; l'archive complète reste la preuve d'intégrité.
+Une copie de consultation normalisée est maintenant publiée dans `01_CONCEPTION/REGISTRE_POINTS_OUVERTS_PHARMOS_v1.2.13.md` (479 lignes de contenu source, 481 lignes au total avec l'en-tête de provenance). Elle n'est pas garantie octet pour octet identique à la source archivée (480 lignes ; SHA-256 ci-dessus) ; l'archive complète reste la preuve d'intégrité.
 
 Le registre comporte 55 points réglementaires R1–R55, 8 points documentaires PD-01 à PD-08, 14 arbitrages ARB-01 à ARB-14 et 13 prototypes PT-01 à PT-13. Ses totaux historiques sont 90 points : 89 ouverts et 1 fermé (ARB-02).
 
