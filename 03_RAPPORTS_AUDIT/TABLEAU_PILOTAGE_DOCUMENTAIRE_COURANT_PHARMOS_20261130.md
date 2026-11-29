@@ -103,3 +103,8 @@ Le jeu Idaraty associé à la circulaire PCT 2026/30 (306 lignes, juillet) n'est
 ### Complément documentaire R42/R43/R45/R46 (30/11/2026)
 
 Dossier publié : [sources référentiels, immobilisations et comptabilité](${dossier}). R42 : les sources ANMPS 2025 confirment des catégories et traçabilités spécifiques pour les dispositifs médicaux, mais pas une matrice complète de vente officinale/vigilance. R43 : AMM DPM 07/10/2026 et répertoire génériques ANMPS janvier 2024 sont distincts ; licence ATC/DDD non confirmée. R45 : seuil fiscal 500 TND confirmé par note DGI 2/2019, sans équivalence automatique avec une règle comptable d'expense ; NC 05 impose une analyse distincte. R46 : loi 96-112 et NC 01 précisent le chemin de révision et les exigences des journaux informatisés ; le schéma/export PHARM'OS n'est pas validé. **R42/R43/R45/R46 restent ouverts.**
+
+
+### Complément documentaire R47/R48 (30/11/2026)
+
+Dossier publié : [sources services pharmaceutiques et responsabilité du titulaire](${dossier}). R47 : injections/vaccinations encadrées par un arrêté du 15/07/2021, avec qualification/attestation pour les préparateurs et registre spécial coté/paraphé ; D78, journal générique de service, ne couvre pas à lui seul ces mentions. Les autres actes et services restent à confirmer. R48 : les textes distinguent titulaire, gérant/associé, pharmacien assistant et remplaçant ; une délégation logicielle ne transfère ni qualité professionnelle ni autorisation administrative. **R47/R48 restent ouverts** ; ARB-11 reste à instruire, aucune décision PO nouvelle n'est présumée.
