@@ -8,6 +8,14 @@ Ce dossier centralise les décisions métier confirmées, les arbitrages en atte
 - Cette décision préserve les documents historiques ; elle ne vaut pas GO PR-0, GO réalisation R3b, autorisation de tests/builds/migration 0022, intervention DEMO/services, nettoyage supplémentaire ni réparation EXT4.
 - **État au 28/11/2026 : PR-0 NON VALIDÉ ; phase 2 SUSPENDUE ; migration 0022 NON CRÉÉE.** Les réserves et points non vérifiés sont listés dans la décision elle-même.
 
+## Gouvernance ADMIN-PHARMACIEN TITULAIRE — décisions du 17 et du 20/11/2026
+
+- **[Décision PO du 20/11/2026 — autorité du titulaire et droits des collaborateurs](DECISION_PO_GOUVERNANCE_ADMIN_PHARMACIEN_TITULAIRE_20261120.md)** — référence prévalente pour les points qu'elle tranche ; complément et supersession partielle des textes du 17/11. L'ADMIN titulaire peut corriger/annuler ses propres opérations sans approbation tierce ; les collaborateurs agissent immédiatement dans leurs permissions explicites ; le remplaçant temporaire n'obtient aucun pouvoir ADMIN implicite.
+- [Décision PO du 17/11/2026 — rôle double ADMIN–PHARMACIEN](DECISION_PO_ADMIN_PHARMACIEN_TITULAIRE_ROLE_DOUBLE_20261117.md) — source historique conservée ; rôle double du titulaire, sans privilège APEX ni accès inter-pharmacies. Lire avec la décision du 20/11, qui prévaut en cas de supersession.
+- [Note préliminaire de délégation des fonctions ADMIN–PHARMACIEN](NOTE_PRELIMINAIRE_DELEGATION_ADMIN_PHARMACIEN_20261117.md) — proposition non implémentée ; ne vaut pas décision de réalisation. Les questions non tranchées restent ouvertes.
+
+**Réserve impérative :** la décision du 20/11 n'attribue aucun D87. Les noms/découpages de permissions de correction/annulation, la portée des opérations propres, les durées/limites, l'alignement du code et plusieurs questions de délégation restent ouverts. Aucun mandat technique n'en découle. Voir [audit documentaire v0.53](../03_RAPPORTS_AUDIT/AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.53.md).
+
 ## Sources actuellement présentes dans le dossier canonique
 
 - **[Clarification PO TVA du 27/11/2026](CLARIFICATION_PO_TVA_20261127.md)** — champ TVA présent dès l'origine ; 7 % prérempli ; taux modifiable par produit par l'ADMIN-PHARMACIEN titulaire, y compris 0 % ; historisation et taux figé sur chaque vente. Clarification sans création de D87 ; R44 réglementaire reste à confirmer.
