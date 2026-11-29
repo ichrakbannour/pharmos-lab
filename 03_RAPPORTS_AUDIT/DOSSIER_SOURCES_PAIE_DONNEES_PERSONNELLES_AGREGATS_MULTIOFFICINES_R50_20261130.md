@@ -155,3 +155,16 @@ Le rapprochement avec le dossier transversal de protection des données déjà p
 Référence complémentaire : [dossier transversal de sources protection des données R1/R10/R16/R20/R22/R50/R52/R53/R55](DOSSIER_SOURCES_PROTECTION_DONNEES_R1_R10_R16_R20_R22_R52_R53_R55_20261130.md).
 
 **R50 reste OUVERT** ; VEF-10 demeure NON OBTENUE.
+
+
+### Précision sur les articles 8, 16 et 22 — portée de l'exception RH
+
+Le texte français hébergé par le ministère de la Justice (reproduction du JORT n°61 du 30/07/2004) permet de préciser la lecture :
+
+- L'article 8 prévoit que les demandes d'autorisation contiennent une déclaration selon laquelle les conditions de l'article 22 sont réunies.
+- L'article 16 écarte, pour le traitement de la situation professionnelle de l'employé effectué par l'employeur et nécessaire au fonctionnement/à l'organisation du travail, les articles 7, 8, 27, 28, 31 et 47.
+- **L'article 22 ne figure pas dans cette liste d'exclusion.** Il pose séparément les conditions de nationalité tunisienne, de résidence en Tunisie et d'absence d'antécédents judiciaires pour la personne physique ou le représentant légal, leurs agents, ainsi que le sous-traitant et ses agents.
+
+Source primaire consultée : [Ministère de la Justice — loi organique 2004-63, texte français publié au JORT](https://www.justice.gov.tn/fileadmin/medias/organisation_juridictionelle/Loi2004_63fr.pdf), notamment articles 8, 16 et 22.
+
+**Réserve d'interprétation :** le texte établit que l'article 22 n'est pas expressément écarté par l'article 16 ; il ne suffit pas à lui seul à résoudre toutes les questions de portée sur les catégories d'agents, les prestations externalisées ou les accès techniques automatisés. Une interprétation écrite INPDP/juriste est indispensable avant de conclure à l'éligibilité des équipes, support et sous-traitants. Aucun dossier RH ou contrat n'est réputé conforme par cette analyse.
