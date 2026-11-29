@@ -200,3 +200,8 @@ Les dossiers R50 et R52–R55 ont été complétés après vérification des for
 
 
 **Précision juridique R50/R52–R55 :** L'article 8 prévoit que les demandes d'autorisation contiennent une déclaration selon laquelle les conditions de l'article 22 sont réunies ; l'article 16 écarte certains articles pour le traitement RH employeur (dont 7 et 8), mais n'énumère pas l'article 22. Le texte du ministère de la Justice (JORT n°61/2004, art. 8, 16, 22) impose donc de clarifier l'application des conditions de nationalité tunisienne, résidence et absence d'antécédents aux représentants, agents, sous-traitants et sous-traitants ultérieurs. Une interprétation INPDP écrite est requise ; aucune conformité individuelle n'est présumée. Voir les dossiers R50 et R52–R55 pour les liens vers la source primaire et les questions de portée.
+
+
+### Inventaire de baseline — sources maîtresses archive vs dépôt (30/11/2026)
+
+- [Inventaire de baseline des sources maîtresses](ADDENDUM_BASELINE_SOURCES_MAITRES_ARCHIVE_VS_DEPOT_20261130.md) — comparaison des versions, tailles, lignes et empreintes de l'archive complète avec les copies GitHub. Écarts confirmés : conception v1.2.16 et registre d'actions v1.3.11 absents du dépôt ; matrice PO v1.3.5 du dépôt postérieure à la v1.3.3 d'archive ; EXT02/EXT03/EXT05/EXT06 à réconcilier section par section ; EXT04 du dépôt enrichie par l'option B ; R1–R55 même version annoncée mais copie normalisée. Aucune source n'est substituée automatiquement.
