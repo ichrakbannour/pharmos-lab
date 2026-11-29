@@ -85,9 +85,6 @@ Aucune conclusion de conformité réglementaire, fiscale, comptable, juridique o
 
 Cette synthèse n'autorise aucun code, schéma, migration, test, build, prototype, déploiement, intervention DEMO, opération PM2/systemd, nettoyage, réparation EXT4 ou changement de service. Les autorisations techniques restent celles explicitement données par le PO, dans leur périmètre et leur séquence propres.
 
----
-**Fin de la synthèse de cohérence transversale EXT02–EXT06.**
-
 ## 7. Plan d'achèvement accéléré — lots consolidés
 
 Ce plan remplace les vérifications dispersées par trois lots de clôture documentaire. Il ne modifie aucun statut R, D, QPF, HAR, VEF ou PR-0.
@@ -117,5 +114,10 @@ Consolider, sans exécution, les prérequis techniques qui restent distincts de 
 - Les décisions déjà arbitrées ne seront pas redemandées ; les propositions, décisions caduques et validations manquantes resteront clairement distinguées.
 - La mission documentaire ne vaut ni validation technique, ni GO de mise en service.
 
+
 ---
 **Note de pilotage :** les lots A et B constituent le travail restant de l'audit documentaire. Le lot C est un relevé de prérequis pour une phase ultérieure, pas une autorisation de l'engager.
+
+
+---
+**Fin de la synthèse de cohérence transversale EXT02–EXT06.**
