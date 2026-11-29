@@ -42,7 +42,7 @@ Ce tableau est la vue de travail unique pour éviter de suivre séparément des 
 | PD-03 | Dossier v1.1 et README | PARTIELLEMENT TRAITÉ — README actualisé, dossier historique conservé |
 | PD-04 | Grilles d'arbitrage | OUVERT — matrice PO courante utilisée ; ne pas confondre cela avec la clôture du PD |
 | PD-05 | Schéma détaillé par lot | OUVERT — livrable ultérieur, seulement après choix technique et autorisation |
-| PD-06 | Sources juridiques | OUVERT — deux dossiers initiaux : protection des données (loi 2004-63, décret 2007-3004, manuel/formulaires INPDP) et prescription/dispensation (lois 73-55, 69-54, 2009-30, arrêté 2008, répertoire ANMPS 2024) ; applications SaaS, corpus à jour, registres numériques et autres domaines à confirmer |
+| PD-06 | Sources juridiques | OUVERT — trois dossiers de sources : protection des données (loi 2004-63, décret 2007-3004, INPDP), prescription/dispensation (lois 73-55, 69-54, 2009-30, arrêté 2008, ANMPS 2024) et fiscalité/prix (FAQ TVA 6 %, loi finances 2026, prix PCT 2026/30) ; SaaS, corpus à jour, registres numériques et autres domaines à confirmer |
 | PD-07 | Maquettes par format | OUVERT — livrable design ultérieur |
 | PD-08 | Documents contractuels | OUVERT — rédaction juridique nécessaire |
 
@@ -64,11 +64,13 @@ Le registre cite `PT-16`, `PO-01` et `HAR-36` dans ses notes, mais ne fournit pa
 
 1. **Concordance ARB-04 à ARB-14** : publiée ; les couvertures partielles, sujets supersédés et questions réellement ouvertes sont distingués. Aucun arbitrage PO nouveau demandé.
 2. **Traçabilité R1–R55** : publiée en quatre tranches et contrôlée ; 55/55 identifiants présents une fois, aucun manque/doublon. Les 55 points restent ouverts.
-3. **Sources juridiques officielles** : deux dossiers publiés — protection des données (procédure INPDP santé/transfert identifiée) et prescription/dispensation (ordonnances, substitution, substances réglementées, ordonnanciers). Priorité : avis INPDP/juriste sur SaaS et agents ; actualisation des listes ANMPS/tableaux et validation de l'équivalence numérique des registres ; autres domaines à collecter. PD-06 reste ouvert.
+3. **Sources juridiques officielles** : trois dossiers publiés — protection des données, prescription/dispensation et fiscalité/prix. La source officielle du Ministère des Finances indique 6 % pour les médicaments (et suspension dans certains cas), en contradiction avec le préremplissage PO de 7 % : arbitrage PO requis avant toute qualification de taux légal. Reste aussi à valider SaaS/agents, les listes à jour et l'équivalence numérique des registres ; PD-06 reste ouvert.
 4. **Consolidation des suivis HAR/QPF/VEF** : conserver les statuts historiques, isoler les reliquats non résolus et identifier les pièces sources manquantes.
 5. **Validation formelle des extensions et contrats** : après réconciliation documentaire ; aucune approbation globale implicite.
 
 ## 7. Garde-fous inchangés
+
+- **R44 — arbitrage PO requis :** le paramétrage métier 7 % par défaut est conservé comme décision historique, mais la FAQ officielle du Ministère des Finances indique 6 % pour les médicaments depuis le 01/01/2016 et une suspension dans certains cas. Aucun changement de valeur n'est fait sans arbitrage PO et validation fiscale.
 
 - Matrice PO v1.3.5 et clarifications PO datées prévalent sur les propositions historiques.
 - Les conventions privées sont dans le modèle option B, mais aucune n'est active par défaut ; le périmètre opérationnel ne doit pas être extrapolé. CNAM/mutuelles en tiers payant restent hors V1.
