@@ -1,3 +1,5 @@
+- **[Audit documentaire global v0.54](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.54.md)** — 29/11/2026 ; récupération des sources D3/architecture ; distinction entre D3 arbitrée, moteur ARB-01 ouvert, recommandation O4/O1 non arbitrée et PT-13/A-JUR-01 non levés.
+
 - **[Audit documentaire global v0.53](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.53.md)** — 29/11/2026 ; récupération des décisions PO de gouvernance des 17/20 novembre ; supersession partielle, pouvoirs du titulaire, droits des collaborateurs et points ouverts.
 
 - **[Audit documentaire global v0.52](AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.52.md)** — 29/11/2026 ; réconciliation EXT02–EXT06 et conception avec les arbitrages PO ; clarification TVA 7 % ; compléments EXT02 v1.0.6 absents de la copie GitHub ; non-substitution des sources historiques.
