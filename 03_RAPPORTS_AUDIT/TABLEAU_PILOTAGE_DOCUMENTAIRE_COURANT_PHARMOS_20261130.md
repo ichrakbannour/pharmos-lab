@@ -216,3 +216,12 @@ Ces opérations sont éditoriales uniquement. Aucun rôle, permission, conventio
 - La correction v1.2.16 par rapport à v1.2.15 est seulement documentaire (titre/pied de page). En revanche, la v1.2.15 contient les harmonisations PO v1.2.5–v1.2.15 : §6.10 autorisations, §9.3 ventes hors stock/réservations avec avance, §8.3/§9.5/§9.6 finance, QPF-11 à QPF-24 et arbitrage D40.
 - Anomalie interne §18 : compteurs historiques 16/63 subsistent à côté de la mise à jour 17/62 ; 69 décisions non arbitrées selon la note v1.2.13. La matrice PO v1.3.5 et les décisions postérieures priment.
 - **Décision d'audit :** aucune copie maître écrasée ; v1.2.16 non promue car antérieure aux décisions PO des 20–30/11 (gouvernance titulaire, TVA, option B tiers payant, stock P83–P91). Réconciliation ciblée requise. Aucun statut D/R/ARB/PT/QPF/HAR/VEF, test ou GO technique modifié.
+
+
+### Croisement v1.2.16 avec les décisions PO postérieures — 30/11/2026
+
+- Livrable : [croisement v1.2.16 / décisions PO](CROISEMENT_V1_2_16_DECISIONS_PO_POSTERIEURES_20261130.md).
+- §6.10 doit être lu avec la décision PO du 20/11 : titulaire autorité locale, remplaçant sans pouvoir implicite, permissions distinctes d'exécution et de correction/annulation ; aucune validation transactionnelle systématique après octroi explicite.
+- DSP-15.5 reste une règle métier ; HAR-36 est un reliquat de conception (stock reçu non affecté non vendable) et demeure ouvert.
+- Matrice PO v1.3.5 : 20/61/3/2 ; elle prévaut sur les compteurs historiques 17/62/5/2 de la v1.2.16. Option B tiers payant et clarification TVA du 27/11 prévalent sur les formulations antérieures.
+- QPF-19/QPF-24, HAR-37, R réglementaires et VEF-01 à VEF-13 restent sous leurs statuts courants ; les permissions financières proposées ne sont pas créées. Aucun test, migration ou GO technique.
