@@ -140,3 +140,50 @@ Source de la page d'accueil et des titres : https://spot.tn/ ; page article n°7
 | Manuel tiers payant et Ap | Titre SPOT 02/11/2026 | Manuel intégral, version, champ d'application, procédure actuelle et articulation contractuelle |
 
 **Conclusion inchangée :** Option B ; aucun tiers payant CNAM/mutuelles activé ou autorisé V1 ; R23–R33 restent ouverts. La présence d'un manuel opérationnel ne constitue pas un GO produit et ne lève pas les exigences de preuve contractuelle/réglementaire.
+
+
+## 9. Contrôle croisé avec l'index juridique et les publications de novembre 2026
+
+### 9.1 Résultat de l'index juridique consulté
+
+Une recherche ciblée dans l'index Juridoc relatif à la loi n°2004-71 fait apparaître des références d'approbation de la convention pharmaciens et de plusieurs avenants :
+- convention sectorielle approuvée par arrêté du 17 avril 2019 ;
+- avenant n°1 approuvé par arrêté du 22 mai 2020 ;
+- avenant n°2 approuvé par arrêté du 12 février 2021 ;
+- avenant n°3 approuvé par arrêté du 17 janvier 2022 ;
+- avenant n°4 approuvé par arrêté du 12 septembre 2023.
+
+En revanche, la liste consultée ne fait pas apparaître, dans les extraits retournés, d'arrêté d'approbation des avenants pharmaciens n°5, n°6 ou n°7. Cette absence dans un index secondaire ne démontre ni inexistence ni absence d'approbation : elle constitue une lacune de recherche à vérifier directement dans les JORT et auprès du ministère/CNAM.
+
+**Point de vigilance majeur :** les numéros d'avenants de la convention des pharmaciens ne doivent pas être confondus avec les avenants de la convention des médecins libéraux. L'arrêté du 23 janvier 2025 relatif à l'avenant n°6 des médecins libéraux, par exemple, ne prouve rien sur l'avenant n°6 pharmaciens. De même, l'avenant n°17 publié au JORT n°46/2025 concerne la convention collective sectorielle des pharmacies (relations employeurs-salariés), et non la convention CNAM de tiers payant.
+
+### 9.2 Suspension annoncée à compter du 1er novembre 2026
+
+L'agence TAP rapporte le 30/10/2026 que le SPOT a annoncé la suspension du système de tiers payant CNAM à compter du 01/11/2026. La Presse de Tunisie rapporte la même annonce et précise que le syndicat indique avoir écrit à la CNAM le 19/10/2026 pour coordonner le traitement des dossiers des assurés. Ces articles établissent une annonce publique du syndicat, pas une décision administrative de la CNAM ni une modification formelle de la convention.
+
+Une publication médiatique du 06/11/2026 rapporte par ailleurs la position du SPOT selon laquelle les textes applicables prévoiraient un délai de règlement de 14 jours. Cette affirmation syndicale doit être rattachée à l'article précis de la convention/avenant en vigueur et à une confirmation officielle ; elle ne doit pas être transcrite comme règle définitivement vérifiée sur la seule base de l'article de presse.
+
+Références de recherche :
+- TAP, 30/10/2026 : https://www.tap.info.tn/fr/Portail-Titres-de-l-actualit%C3%A9/20749684-le-syndicat-des
+- La Presse de Tunisie, 30/10/2026 : https://www.lapresse.tn/2026/10/30/pharmacies-privees-suspension-du-tiers-payant-a-partir-du-1er-novembre/
+- Mosaïque FM, 06/11/2026 : https://www.mosaiquefm.net/mobile/fr/national-tunisie/1535971/spot-la-cnam-tenue-de-payer-les-pharmaciens-sous-14-jours
+- Index juridique secondaire consulté : https://www.juridoc.tn/document/loi-n--2004-71-du-2-aout-2004-portant-institution-d-un-regime-d-assurance-maladie/3266
+
+### 9.3 Pièces à obtenir en priorité
+
+1. Copies certifiées/intégrales des avenants n°5, n°6 et n°7, avec annexes, signatures et dates d'effet.
+2. Arrêtés d'approbation correspondants et références JORT exactes ; si aucun arrêté n'existe, confirmation écrite de l'autorité compétente sur leur statut.
+3. Confirmation CNAM/ministère de la convention et des avenants effectivement applicables au 30/11/2026.
+4. Courrier SPOT du 19/10/2026 et réponse CNAM, ainsi que tout acte ou notification CNAM encadrant la suspension opérationnelle annoncée.
+5. Affiches SPOT FR/AR du 02/11/2026 et manuel tiers payant : fichiers intégraux, version, date, portée, source d'autorité et articulation avec les textes contractuels.
+6. Confirmation officielle de la procédure applicable aux assurés et pharmacies pendant la suspension, y compris les dossiers antérieurs et créances en attente.
+
+### 9.4 Conclusion probatoire
+
+- Avenants n°5 et n°6 : existence d'entrées SPOT repérée ; texte intégral et approbation réglementaire non établis.
+- Avenant n°7 : PDF direct SPOT repéré ; contenu, signatures et approbation non contrôlés.
+- Suspension au 01/11/2026 : annonce SPOT rapportée par TAP et la presse ; acte CNAM ou décision administrative sous-jacente non obtenu.
+- Délai de 14 jours : position publique attribuée au SPOT ; clause exacte et applicabilité actuelle à confirmer.
+- Aucune conclusion juridique sur la continuité conventionnelle ne peut être tirée de ces seuls éléments.
+
+**Gouvernance PHARM'OS inchangée :** option B ; aucun tiers payant CNAM/mutuelles activé ou autorisé V1 ; R23–R33 restent ouverts. Cette recherche n'autorise aucun développement, test, migration, activation ni GO.
