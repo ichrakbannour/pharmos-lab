@@ -39,7 +39,7 @@ Un contrôle complémentaire de l'arbre Git complet de la branche `main` a recen
 ## 5. Recontrôle sur la branche de réconciliation (30/11/2026, après lot CNAM)
 
 Le contrôle a été rejoué sur l'arbre complet de `audit/remediation-documentaire-20261130`, après les ajouts CNAM et la mise à jour des index :
-- README d'audit : **147 occurrences** de liens Markdown locaux, **0 cible manquante** ; 139 cibles uniques.
+- README d'audit : **148 occurrences** de liens Markdown locaux, **0 cible manquante** ; 139 cibles uniques.
 - Arbre Git : **231 fichiers Markdown** dans l'ensemble du dépôt ; arbre non tronqué.
 - Branche candidate : 75 commits en avance sur `main`, 0 en retard ; PR #1 toujours ouverte, en brouillon et non fusionnée.
 
