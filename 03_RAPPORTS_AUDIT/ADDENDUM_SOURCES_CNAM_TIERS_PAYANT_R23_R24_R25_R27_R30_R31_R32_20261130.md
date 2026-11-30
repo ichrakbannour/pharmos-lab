@@ -241,3 +241,24 @@ La convention initiale prévoit un mécanisme de renonciation **par pharmacien**
 Cette lecture ne permet pas de conclure que chaque officine a renoncé à son conventionnement ni que toutes les créances seront effectivement payées sans examen des avenants, des faits et du droit applicable. Elle identifie une pièce et des questions précises à instruire auprès de la CNAM : accusés de réception individuels, date effective de cessation, état des créances antérieures, règles de liquidation et éventuelles dérogations postérieures.
 
 Aucune règle de gestion CNAM n'est créée dans PHARM'OS sur cette seule base. R23–R33 restent ouverts ; option B inchangée ; aucun flux CNAM/mutuelle activé ou autorisé V1.
+
+
+
+## 13. Contradiction à résoudre sur les délais de paiement : 14 jours ouvrables vs 60 jours (30/11/2026)
+
+Le contrôle du JORT n°34/2019 a permis de lire l'article 40 dans la traduction française informative : la CNAM règle intégralement le pharmacien dans un délai de **14 jours ouvrables** à compter de la réception du décompte. Le même article prévoyait exceptionnellement, à titre transitoire et jusqu'au 31/12/2019, une prolongation possible jusqu'à 80 jours. L'article 53 est différent : il impose au pharmacien un délai maximal de **60 jours pour transmettre son décompte** après la dernière dispensation (avec règle spécifique pour décembre) ; ce n'est pas le délai de paiement de la CNAM.
+
+Sources : [JORT n°34/2019, art. 40–41, pages 1289–1290](https://lake.jort.tn/journal-officiel/fr/2019/034.pdf) ; repérage textuel des articles : https://spot.tn/media/articles/SPOT-CNAM-Convention-14-Fev-2019-.pdf. La traduction française est informative ; le texte arabe officiel doit être contrôlé.
+
+**Nouveau signal secondaire sur l'avenant n°5 :** La Presse du 25/12/2024 rapporte que la vice-présidente du SPOT présentait l'« avenant n°5/2024 » comme prolongeant le délai maximum de paiement à **60 jours**. Mosaïque FM du 11/12/2024 rapporte également la position du SPOT selon laquelle l'annexe/avenant n°5 fixe un délai de 60 jours, alors que le délai de la convention initiale était de 14 jours. Ces articles sont des sources secondaires et ne remplacent pas le texte de l'avenant :
+- https://www.lapresse.tn/2024/12/25/convention-sectorielle-entre-la-cnam-et-le-syndicat-des-pharmaciens-les-pharmaciens-se-rebiffent-contre-la-cnam/
+- https://www.mosaiquefm.net/mobile/fr/national-tunisie/1354393/pharmacies-privees-cnam-negociations-tendues
+
+Un autre article rapporte qu'un accord de prolongation de la convention a été signé le 27/12/2024 avec prise d'effet au 01/01/2025 ; l'entrée SPOT « Avenant N 6-2025 » est publiée le 03/01/2025. Le rapprochement chronologique est cohérent, mais l'identité exacte des documents, leurs clauses et leur numérotation doivent être confirmées sur les originaux :
+- https://www.webdo.tn/fr/actualite/national/tunisie-la-convention-cnam-pharmaciens-renouvelee/218667/
+- https://www.tunisienumerique.com/prolongation-de-laccord-entre-la-cnam-et-les-pharmaciens-a-partir-du-1er-janvier-2025/
+- https://spot.tn/index.php?cat=14&mayor=articles&page=4
+
+**Point de contradiction à ne pas masquer :** le 06/11/2026, le SPOT a rappelé publiquement un délai de 14 jours ; les articles de décembre 2024 attribuaient à l'avenant n°5 une extension à 60 jours. L'avenant n°7, lu dans cette passe, ne fixe pas explicitement un nombre de jours de paiement : il institue le principe premier déposé–premier payé et harmonise les délais de traitement. Sans lecture de l'avenant n°5, de l'avenant n°6 et de leurs éventuelles approbations, il est impossible de conclure si le délai contractuel applicable en 2026 est 14 jours ouvrables, 60 jours, ou s'il existe une autre articulation.
+
+**Conséquence produit et preuve :** ne pas encoder 14 ou 60 jours comme règle CNAM courante dans PHARM'OS. Obtenir les originaux n°5 et n°6, l'arrêté/JORT éventuel, la version arabe et une confirmation CNAM écrite du délai applicable aux créances selon date de dépôt, régime (ordinaire/APCI/accord préalable), et catégorie de dossier. R23–R33 restent ouverts ; aucun flux activé ; option B inchangée.
