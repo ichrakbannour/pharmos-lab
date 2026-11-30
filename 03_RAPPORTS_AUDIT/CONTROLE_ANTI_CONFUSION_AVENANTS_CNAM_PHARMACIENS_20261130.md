@@ -250,3 +250,18 @@ La Presse du 16/01/2026 rapporte la signature de l'avenant n°7 la veille et la 
 **Cette section 11 remplace les affirmations contraires de la section 10** selon lesquelles le PDF n°7 n'aurait pas été lu ou ses signatures et clauses n'auraient pas été contrôlées. La section 10 reste conservée comme trace de l'état antérieur de la recherche.
 
 R23–R33 restent ouverts ; option B inchangée ; aucun flux CNAM/mutuelle activé ou autorisé V1.
+
+
+
+## 12. Clauses de la convention JORT 2019 : renonciation individuelle et créances antérieures
+
+Le PDF français du JORT n°34 du 26/04/2019 (traduction informative) a été contrôlé aux articles 92 et 95–97 : [PDF JORT](https://lake.jort.tn/journal-officiel/fr/2019/034.pdf). Le texte arabe publié au JORT fait foi.
+
+- Art. 92 : la convention initiale prend fin au 31/01/2020 et sa reconduction est prévue par avenant entre les parties signataires au moins un mois avant expiration ; elle entre en application à compter de son approbation ministérielle.
+- Art. 95 : renonciation individuelle par lettre recommandée avec accusé de réception adressée à la CNAM ; prise d'effet au 31e jour après réception.
+- Art. 96 : la cessation d'adhésion n'efface pas les obligations relatives à l'activité conventionnelle antérieure ; la CNAM reste tenue aux règlements dus pour les prestations antérieures à la cessation effective.
+- Art. 97 : réadhésion conditionnée au règlement des litiges et sanctions éventuels, et au délai minimal d'un an après effet de la renonciation.
+
+**Portée :** ces dispositions imposent de ne pas confondre suspension collective annoncée par le SPOT et renonciation individuelle de chaque officine. Elles identifient aussi un enjeu de créances historiques : les factures correspondant à l'activité antérieure à une cessation effective restent dans le champ des obligations contractuelles, sous réserve des avenants applicables et des faits propres à chaque officine. La version arabe officielle et les modifications ultérieures doivent être contrôlées avant conclusion juridique.
+
+R23–R33 restent ouverts ; aucune règle PHARM'OS n'est créée ni aucun flux autorisé.
