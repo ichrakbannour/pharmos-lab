@@ -199,7 +199,7 @@ S1, les actions dont la colonne « Effet sur P0 » indique « S1 : bloque le dé
 | Marché | Pharmacies d'officine en Tunisie ; interface FR, AR (RTL), EN | [DÉCIDÉ] | Dossier §2, §5.3 |
 | Modules | M00 à M20 (gouvernance, vente, caisse, stock, achats, catalogue, finance, ordonnances, tiers payant, corrections, comptabilité indicative, RH, laboratoire, IA…) | Périmètre consolidé ; extensions EXT03 v1.1, EXT04, EXT05 [PROPOSÉ] | Dossier §4 |
 | Modes de déploiement | A — SaaS (hébergé par APEX) ; B — installation locale autonome | [DÉCIDÉ] (exigence du propriétaire) | Dossier §5.1 |
-| Hors périmètre de la v1 | À préciser par lot ; tiers payant selon ARB-03 | [À CONFIRMER] | INC-06 |
+| Hors périmètre de la v1 | À préciser par lot ; tiers payant selon ARB-03 | [HISTORIQUE — supersédé par l’arbitrage PO option B du 27/11/2026, D6/D37/D44 ; voir addendum v1.3.3] | INC-06 |
 | Objet du présent plan | Conduire le projet de l'état « conception consolidée » jusqu'à la commercialisation, par phases contrôlées A à I | [RECO] | Missions v1.3, v1.3.1 et v1.3.2 |
 
 ---
@@ -622,7 +622,7 @@ propriétaire [RECO].
 
 ---
 
-*Fin du plan directeur de finalisation v1.3.2 — document de planification ; l'orientation GO P0 CONDITIONNEL ne vaut pas autorisation (RÉF-1) ; aucun développement autorisé.*
+*Fin du contenu source du plan directeur v1.3.2 — conservé comme historique ; l'addendum de réconciliation v1.3.3 ci-dessous fait foi pour INC-06 / ARB-03, A-PRO-12 et A-PRO-18. L'orientation GO P0 CONDITIONNEL ne vaut pas autorisation (RÉF-1) ; aucun développement autorisé.*
 
 ---
 
