@@ -377,7 +377,7 @@ restent non autorisés.
 
 ---
 
-*Fin du tableau de synthèse v1.3.2 — l'orientation GO P0 CONDITIONNEL ne vaut pas autorisation (RÉF-1).*
+*Fin du contenu source du tableau de synthèse v1.3.2 — conservé comme historique ; l'addendum de réconciliation v1.3.3 ci-dessous fait foi pour INC-06 / ARB-03, A-PRO-12 et A-PRO-18. L'orientation GO P0 CONDITIONNEL ne vaut pas autorisation (RÉF-1).*
 
 ---
 
