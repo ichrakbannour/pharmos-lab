@@ -1,9 +1,9 @@
-# PHARM'OS — Registre d'actions v1.3.2
+# PHARM'OS — Registre d'actions v1.3.3
 
 **Version** : **1.3.3** (réconciliation documentaire ciblée A-PRO-12 / A-PRO-18, sans modification du référentiel commun RÉF-1 à RÉF-10) — 2026-11-30 · candidate dérivée de la v1.3.2, conservée sans modification
 **Historique** : v1.3 — 65 actions · v1.3.1 — échelle P0-BLOQUANT / P0-PARALLÈLE / P1 / P2, 71 actions actives · **v1.3.2 — dépendances A-TEC-09 et A-JUR-01 de A-TEC-13 rendues conditionnelles (A-JUR-01 reste obligatoire pour ARB-01), colonne « Caractère obligatoire » séparée de la priorité, 9 priorités réexaminées et reclassées, justification de chaque P1 (§8), réexamen détaillé (§9).** Détail : `JOURNAL_CORRECTIONS_PHARMOS_v1.3.2.md`.
 **Objet** : actions nécessaires pour lever les écarts, contradictions, points ouverts et prérequis identifiés par `RAPPORT_AUDIT_FINAL_COHERENCE_PHARMOS_v1.3.2.md` et ordonnancés par `PLAN_DIRECTEUR_FINALISATION_PHARMOS_v1.3.2.md`.
-**Statut** : registre **proposé** ; aucune action n'est engagée, aucune n'est réalisée. Les responsables sont des **rôles attendus** ; leur attribution nominative appartient au propriétaire (A-PRO-20, A-PRO-24).
+**Statut** : registre **proposé**. A-PRO-12 est clôturée uniquement pour l'arbitrage du périmètre INC-06 ; cette mention ne clôt aucune exigence réglementaire ni action technique. Toutes les autres actions conservent leur statut de la v1.3.2, notamment A-PRO-18 qui reste ouverte. Les responsables sont des **rôles attendus** ; leur attribution nominative appartient au propriétaire (A-PRO-20, A-PRO-24).
 
 **Légende**
 - **Priorité opérationnelle** : échéance réelle (RÉF-10 A : P0-BLOQUANT, P0-PARALLÈLE, P1, P2).
