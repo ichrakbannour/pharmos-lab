@@ -206,3 +206,20 @@ Le tableau de qualité des preuves doit donc distinguer : (a) existence d'une en
 La recherche confirme que le n°6 du SPOT concerne le dossier CNAM–pharmaciens dans son catalogue d'actualités, tandis que le JORT n°9/2025 concerne un avenant n°6 de la convention des médecins libéraux : homonymie de numéro, pas identité de convention. Les avenants de la convention collective de travail des pharmacies relèvent d'un autre champ.
 
 **Correction du constat antérieur :** les avenants 5 et 6 ne sont plus « non retrouvés » ; leurs entrées SPOT sont retrouvées, mais leur preuve réglementaire complète reste incomplète. Aucun statut R n'est fermé.
+
+
+## 10. Rectification VEF — définitions canoniques retrouvées dans l'archive source
+
+La recherche initiale limitée à l'arborescence GitHub n'avait pas permis de retrouver les enregistrements FINANCE originaux. L'archive complète `PHARMOS_SOURCE_EXPORT_20261127(1).zip` a été retrouvée dans la bibliothèque de fichiers et inspectée. Elle contient :
+- `ENREGISTREMENT_ARBITRAGES_FINANCE_QPF_2026-11-10.md` : définitions VEF-01 à VEF-12 ;
+- `ENREGISTREMENT_ARBITRAGES_FINANCE_QPF_11_17_2026-11-10.md` : ajout de VEF-13 ;
+- `ENREGISTREMENT_ARBITRAGES_FINANCE_QPF_18_24_2026-11-10.md` : rattachements aux questions QPF-18 à QPF-24.
+
+La matrice source-backed v1.1 est publiée sous `MATRICE_PROVENANCE_VEF_01_13_20261130.md`. Elle retranscrit les définitions canoniques, notamment :
+- VEF-03 : données de carte, titulaire (INPDP) ;
+- VEF-09 : limites éventuelles sur espèces, retraits et dépôts, sans règle connue ni affirmée dans la source ;
+- VEF-11 : obligations bancaires et justificatifs pour dépôts, virements, retraits, frais, valeur d'un enregistrement déclaré et import de relevés ;
+- VEF-12 : clôture de caisse/journée comptable et conservation/protection des données financières ;
+- VEF-13 : avances, crédit, réservation avec avance, traitement comptable/fiscal/juridique et corrections.
+
+**Rectification du constat précédent :** 13/13 définitions canoniques sont maintenant récupérées ; il est inexact de dire que les définitions intégrales restent introuvables. En revanche, les enregistrements sources déclarent explicitement les 13 validations **NON OBTENUES**. La récupération des définitions ne vaut ni avis externe ni conformité. Aucun statut R n'est fermé, aucun interlocuteur n'est désigné par les sources, aucun GO n'est donné.
