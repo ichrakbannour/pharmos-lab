@@ -1,3 +1,6 @@
+**État de version de la branche candidate — 30/11/2026**  
+La matrice PO D1–D86 **v1.3.6** est disponible dans cette branche candidate à `../04_DECISIONS_PO/MATRICE_DECISIONS_D1_D86_v1.3.6.md`. La branche `main` conserve la v1.3.5 jusqu'à une décision de promotion du PO. Les références v1.3.5 ci-dessous décrivent donc l'état de référence antérieur ou les addenda historiques ; elles ne doivent pas être confondues avec la candidate v1.3.6. La conception v1.2.16 reste une source d'archive non publiée individuellement et non validée dans son ensemble.
+
 - [Audit documentaire global v0.73](../03_RAPPORTS_AUDIT/AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.73.md) — 29/11/2026 ; intégration dans EXT05 des décisions PO sur les avances et corrections financières, sans changement des statuts D.
 
 # Référentiel de conception PHARM'OS
