@@ -1,3 +1,6 @@
+**État de version de la branche candidate — 30/11/2026**  
+La matrice D1–D86 **v1.3.6** est candidate dans cette branche ; `main` conserve la v1.3.5 tant que le PO n'a pas autorisé sa promotion. Les addenda qui citent la v1.3.5 restent des traces de réconciliation historiques, à lire avec la matrice candidate v1.3.6 et les décisions PO datées. Aucun statut D1–D86 n'a été changé dans cette candidate.
+
 **EXT05 — intégration sélective (29/11/2026) :** §4.9 et §5.1 intègrent les clarifications PO sur rupture fournisseur, opérations financières finalisées, avances, paiements fractionnés et permission proposée `finance.operations.correct` (non créée). D61/D66 restent caduques ; D74/D75 prévalent. Voir [EXT05 courante](EXT05_ANNULATIONS_RETOURS_DELEGATIONS.md), l'[addendum comparatif EXT02–EXT05](ADDENDUM_COMPARAISON_DETAILLEE_EXT02_EXT05_SOURCES_V1_0_6_V1_0_7_20261129.md) et l'[audit v0.73](../03_RAPPORTS_AUDIT/AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.73.md).
 
 **EXT02 — complément QPF (29/11/2026) :** §7.7 et l'[addendum QPF](EXT02_ADDENDUM_RECONCILIATION_QPF_JOURNEE_COMPTABLE_V1_0_6_20261129.md) détaillent désormais contrôles chèques/cartes, dépôt interne en deux étapes, dates comptables et proposition `cash.accounting_day.close` (non créée). QPF-19/QPF-24 restent ouverts. Voir [audit v0.72](../03_RAPPORTS_AUDIT/AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.72.md).
