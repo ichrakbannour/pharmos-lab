@@ -252,6 +252,7 @@ Les dossiers R50 et R52–R55 ont été complétés après vérification des for
 
 - **[Croisement gouvernance P0 — décisions PO, plan et registre](CROISEMENT_GOUVERNANCE_P0_DECISIONS_PO_PLAN_REGISTRE_20261130.md)** — 30/11/2026 ; distingue PO/propriétaire du projet, SUPERADMIN APEX et ADMIN-PHARMACIEN TITULAIRE ; précise la portée d'A-PRO-20 et le statut documentaire de Genspark ; GO P0 non autorisé, aucune attribution nominative ni permission nouvelle.
 
+- **[Tableau de pilotage documentaire courant — candidate v1.1](TABLEAU_PILOTAGE_DOCUMENTAIRE_COURANT_PHARMOS_v1.1_20261130.md)** — 30/11/2026 ; addendum courant qui supersède les constats historiques ARB-03/INC-06 et les compteurs A-PRO-18 ; quatre conditions bloquantes P0, 64 décisions actives par lot, aucun GO P0/GO STOCK.
 - **[Cartographie des actions PO A-PRO-01 à A-PRO-24 — candidate v1.1](CARTOGRAPHIE_ACTIONS_PO_APRO01_APRO24_ETAT_COURANT_v1.1_20261130.md)** — 30/11/2026 ; alignée sur le registre candidat v1.3.3 et la matrice v1.3.6 ; quatre conditions bloquantes P0, A-PRO-12 réconciliée pour le seul arbitrage de périmètre, A-PRO-18 à 64 décisions actives par lot ; aucun GO P0.
 - **[Croisement des dépendances des actions — P0, PT-13, ARB-01 et Lot 0](CROISEMENT_DEPENDANCES_ACTIONS_P0_ARCHITECTURE_LOTS_20261130.md)** — 30/11/2026 ; chaîne A-PRO-01/02/20 → A-TEC-02 → PT-13 → A-JUR-01/ARB-01 → A-PRO-21/Lot 0 ; identifie l'ambiguïté rédaction/approbation/relecture dans A-PRO-20/A-TEC-02 ; aucun statut ni GO modifié.
 
