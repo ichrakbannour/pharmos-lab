@@ -193,3 +193,14 @@ Le [contrôle des renvois conception / EXT02–EXT06](CONTROLE_RENVOIS_CONCEPTIO
 - La réserve sur EXT05 §5.2 (matrice indicative non arbitrée/non activée) demeure à neutraliser éditorialement ; aucune permission ne doit être créée sur cette base.
 
 **Suivi documentaire DOC-XR-01 à DOC-XR-05 :** actions éditoriales identifiées, sans arbitrage PO nouveau. Aucun statut R/PD/ARB/PT/HAR/QPF/VEF modifié ; aucune validation technique ou autorisation de développement créée.
+
+
+### Exécution DOC-XR — 30/11/2026
+
+- **DOC-XR-01 : réalisé.** En-têtes EXT04/EXT05 alignés sur le dossier consolidé v1.2.1 ; références historiques v1.1 préservées.
+- **DOC-XR-02 : réalisé.** README EXTENSIONS distingue la copie EXT06 courante `(1)` de l'ancienne v1.1 historique et renvoie à l'addendum source v1.1.6.
+- **DOC-XR-03 : réalisé.** README EXTENSIONS signale la copie EXT03 v1.0, la source v1.1 et l'addendum de réconciliation.
+- **DOC-XR-04 : partiel.** README CONCEPTION rappelle la hiérarchie et la priorité de l'addendum option B ; EXT04 §5.2 est balisé comme matrice historique non arbitrée/non activée. La ligne §9.3 historique du dossier v1.2.1 n'est pas réécrite ; l'addendum du 28/11 reste le correctif de lecture.
+- **DOC-XR-05 : réalisé.** EXT05 §5.2 est balisé comme matrice indicative non arbitrée/non activée ; les coches n'attribuent aucun droit. La numérotation §5.2 est préservée pour maintenir les renvois internes.
+
+Ces opérations sont éditoriales uniquement. Aucun rôle, permission, convention, statut D/R/PD/ARB/PT/HAR/QPF/VEF, test, schéma ou autorisation technique n'a été créé ou modifié.
