@@ -342,3 +342,16 @@ Un fournisseur portant un label N-Cloud ou G-Cloud ne doit donc pas être décla
 
 ### Complément de preuve — liste cloud ANCS retrouvée
 La liste publique ANCS des fournisseurs cloud labellisés a été retrouvée : version 6.1 datée du 17/09/2026, PDF https://www.ancs.tn/sites/default/files/2026-10/liste-label-cloud-ANCS-fr-071026.pdf. Elle identifie des offres N-Cloud de Tunisie Télécom, Dataxion, RFC, Next Step IT, NEOledge et Focus Technology Solutions, avec leurs périmètres et observations de renouvellement. Certaines lignes signalent des exigences de renouvellement en attente. Cette liste ne démontre aucun agrément spécifique santé au titre de l'article 16 de la décision n°4/2018. Voir l'addendum cybersécurité distinct pour les détails, les dates et les réserves.
+
+
+### 15. Corroboration institutionnelle complémentaire — CIMS, ANCS et référentiel santé (30/11/2026)
+
+Le document institutionnel INPDP `liens_structures.pdf` (https://www.inpdp.tn/liens_structures.pdf), page 27 « Hôpitaux publics et privés », a été ouvert directement. Il indique dans une note de contexte que l'hébergement du secteur public de santé en Tunisie est assuré par le Centre Informatique du Ministère de la Santé (CIMS), et cite des contrats types/référentiels d'hébergement ainsi qu'un exemple français de certification des hébergeurs de données de santé.
+
+Cette mention CIMS ne vaut pas décision d'agrément au titre de l'article 16, ne couvre pas automatiquement les structures privées, les pharmacies, l'éditeur PHARM’OS ou les environnements SaaS. Le PDF est une ressource de référence/sensibilisation du secteur hospitalier, non un registre officiel d'hébergeurs qualifiés.
+
+Une recherche ciblée complémentaire des domaines institutionnels ANCS et INEAS n'a pas fait apparaître le cahier des charges conjoint santé, une décision conjointe INPDP/ANCS/INEAS, ni un registre ou des décisions individuelles d'agrément santé. Les ressources ANCS retrouvées sur l'audit réglementaire et les labels N-Cloud/G-Cloud concernent la cybersécurité et l'hébergement/cloud au sens général ; elles ne démontrent pas l'agrément spécifique exigé par l'article 16 de la décision n°4/2018.
+
+La substitution de l'ANSI par l'ANCS (décret-loi n°2023-17, art.27 et 29–30, en vigueur depuis le 11/09/2023) est déjà intégrée à la lecture actuelle de l'article 14. L'INEAS demeure le troisième organisme désigné. Aucun élément public consulté dans ce lot ne permet de confirmer qu'une décision conjointe révisée a été publiée après cette substitution.
+
+**Conclusion de recherche, sans extrapolation :** les pièces sont non retrouvées dans le corpus public institutionnel consulté ; leur inexistence n'est pas démontrée. Les demandes de preuve restent : cahier des charges et versions, référence de la décision conjointe, liste officielle des hébergeurs santé, décisions individuelles d'agrément, et clarification des accès distants/support. Aucun contact ou demande d'information n'a été envoyé.
