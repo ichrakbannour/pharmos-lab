@@ -686,7 +686,7 @@ dépendance (lignes 1 à 18) ; la ligne 19 est une exigence plus stricte du doss
 
 ### 10.4 Parallélisation possible
 
-Peuvent avancer en parallèle de P0 sans engager de décision irréversible : arbitrages propriétaires (ARB-03 à ARB-14),
+Peuvent avancer en parallèle de P0 sans engager de décision irréversible : arbitrages propriétaires (ARB-04 à ARB-14 ; ARB-03 supersédé par INC-06 / option B),
 démarches juridiques (R1–R55, PD-06, PD-08), maquettes (PD-07), validation séquentielle des extensions (ARB-14), schéma par lot
 (PD-05) **au niveau documentaire uniquement**.
 
