@@ -266,3 +266,10 @@ Ces opérations sont éditoriales uniquement. Aucun rôle, permission, conventio
 - La décision PO option B du 27/11 arbitre D6/D37/D44 et clôt INC-06 **côté périmètre** ; ARB-03 ne doit plus être compté comme arbitrage à prendre. Tiers payant CNAM/mutuelles exclu de la v1 ; aucune convention privée active par défaut ; activation CNAM future conditionnée à preuve officielle et validation PO distincte.
 - Reliquat repéré : A-PRO-12 reste « Ouverte » dans le registre v1.3.2 malgré l'arbitrage du périmètre. À réconcilier dans une future version contrôlée du registre ; ne pas modifier rétroactivement v1.3.2.
 - R23–R33, confirmations officielles et modalités de conventions/remboursement restent ouverts ; aucune clôture réglementaire ni activation CNAM.
+
+
+## Incohérence interne matrice PO v1.3.5 — ARB-03 — 30/11/2026
+
+- Livrable : [addendum de contrôle ARB-03 dans la matrice PO v1.3.5](ADDENDUM_INCOHERENCE_ARB03_CONTROLE_MATRICE_PO_V1_3_5_20261130.md).
+- Le §8 quaterdecies clôt INC-06 côté arbitrage du périmètre, tandis que le §9.1 inclut encore ARB-03 dans « ARB-03 à ARB-14 : ouverts ». Le tableau courant classe déjà ARB-03 comme supersédé. Cette ligne de contrôle est un reliquat textuel à corriger en prochaine version contrôlée de la matrice.
+- ARB-03 est à exclure des arbitrages restant à prendre ; D6/D37/D44 restent arbitrées ; R23–R33 restent ouverts pour les vérifications réglementaires et conventionnelles. Aucun statut ni décision D modifié.
