@@ -258,3 +258,5 @@ Les dossiers R50 et R52–R55 ont été complétés après vérification des for
 - **[Addendum — incohérence résiduelle ARB-03 dans le contrôle de la matrice PO v1.3.5](ADDENDUM_INCOHERENCE_ARB03_CONTROLE_MATRICE_PO_V1_3_5_20261130.md)** — 30/11/2026 ; le §8 quaterdecies clôt INC-06 côté périmètre, mais le §9.1 inclut encore ARB-03 dans « ARB-03 à ARB-14 : ouverts » ; correction éditoriale recommandée en prochaine version, R23–R33 restent ouverts.
 
 - **[Addendum — compteur obsolète de l'action A-PRO-18](ADDENDUM_COMPTEUR_APRO18_DECISIONS_NON_ARBITREES_20261130.md)** — 30/11/2026 ; le registre v1.3.2 annonce encore 70 décisions non arbitrées, alors que la matrice v1.3.5 compte 20 arbitrées, 61 proposées, 3 à réexaminer et 2 caduques ; 64 décisions actives à examiner par lot, sans blocage global de P0.
+
+- **[Vérification d'intégrité des liens — index et tableau de pilotage](VERIFICATION_INTEGRITE_LIENS_INDEX_PILOTAGE_20261130.md)** — 30/11/2026 ; 126 liens locaux du README et 27 du tableau vérifiés contre l'arbre Git complet ; 0 lien manquant ; chemins URL-encodés inclus.
