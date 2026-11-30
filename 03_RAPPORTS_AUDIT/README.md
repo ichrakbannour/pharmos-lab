@@ -244,3 +244,5 @@ Les dossiers R50 et R52–R55 ont été complétés après vérification des for
 ### Vérification du référentiel commun GO P0 (30/11/2026)
 
 - [Identité du référentiel commun RÉF-1 à RÉF-10 dans les quatre livrables v1.3.2](VERIFICATION_IDENTITE_REFERENTIEL_COMMUN_GO_P0_4_LIVRABLES_20261130.md) — blocs comparés caractère par caractère : 20 445 caractères, strictement identiques dans le rapport d'audit, le plan directeur, le registre publié et la synthèse GO P0. Contrôle documentaire uniquement ; aucun GO ni statut modifié.
+
+- **[Croisement gouvernance P0 — décisions PO, plan et registre](CROISEMENT_GOUVERNANCE_P0_DECISIONS_PO_PLAN_REGISTRE_20261130.md)** — 30/11/2026 ; distingue PO/propriétaire du projet, SUPERADMIN APEX et ADMIN-PHARMACIEN TITULAIRE ; précise la portée d'A-PRO-20 et le statut documentaire de Genspark ; GO P0 non autorisé, aucune attribution nominative ni permission nouvelle.
