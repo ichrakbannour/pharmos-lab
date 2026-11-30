@@ -38,7 +38,7 @@
 | RES2-07 | La valeur par défaut ne neutralise pas l'obligation métier | P87 §4.2 ; P92 §3.1 | `catalogue.js`, `CatalogForms.jsx`, `reference.js`, `ReferenceCatalog.jsx` | P92-RES2-T07 : défaut cohérent pour MÉDICAMENT ; service reste autoritaire | R3b/R4e |
 | RES2-08 | Les médicaments existants non conformes sont « à régulariser », sans conversion automatique | P86 R4e ; P87 ; P92 §3.1 | service catalogue et état des références | P92-RES2-T08 : aucune conversion automatique ; signalement à régulariser | R4e |
 | RES2-09 | V1 et V3 sont traités | P87 §4.2 ; P92 §3.1 | fichiers actifs déterminés au relevé R0 | P92-RES2-T09 : preuve sur les deux portails | R3b |
-| RES2-10 | FR/EN/AR et RTL restent cohérents | P92 §3.1 | interfaces et ressources i18n | P92-RES2-T10 : contrôle par langue et sens d'écriture | R3b |
+| RES2-10 | FR/EN/AR, RTL et affichage mobile restent cohérents | P92 §3.1 ; décision PO de réconciliation P84/P86/P87/P88/P92 §5.1 | interfaces V1/V3, ressources i18n et affichages mobiles | P92-RES2-T10 : contrôle par langue, sens d'écriture et format mobile sur les parcours concernés | R3b |
 | RES2-11 | Les parcours catalogue existants ne régressent pas | P86 R0/R5 ; P92 §3.3 | suites de non-régression catalogue | P92-RES2-T11 : mêmes résultats de base et nouveaux cas verts | R3b/R5 |
 
 ## 3. Fichiers et zones à confirmer — ne pas présumer

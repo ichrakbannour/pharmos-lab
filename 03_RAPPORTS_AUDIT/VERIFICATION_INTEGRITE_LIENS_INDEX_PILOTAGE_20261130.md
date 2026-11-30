@@ -34,3 +34,13 @@ Aucun statut D, R, ARB, PT, QPF, HAR ou VEF n'est modifié. Aucun document maît
 ## 4. Couverture de l'index des rapports
 
 Un contrôle complémentaire de l'arbre Git complet de la branche `main` a recensé **125 fichiers Markdown au total** dans `03_RAPPORTS_AUDIT/`, dont le README. Les **124 rapports** (README exclu) sont tous référencés dans le README : **0 rapport non indexé**. Le contrôle final des liens compte 129 occurrences dans le README et 31 dans le tableau de pilotage, soit 160, sans cible manquante.
+
+
+## 5. Recontrôle sur la branche de réconciliation (30/11/2026, après lot CNAM)
+
+Le contrôle a été rejoué sur l'arbre complet de `audit/remediation-documentaire-20261130`, après les ajouts CNAM et la mise à jour des index :
+- README d'audit : **148 occurrences** de liens Markdown locaux, **0 cible manquante** ; 139 cibles uniques.
+- Arbre Git : **231 fichiers Markdown** dans l'ensemble du dépôt ; arbre non tronqué.
+- Branche candidate : 75 commits en avance sur `main`, 0 en retard ; PR #1 toujours ouverte, en brouillon et non fusionnée.
+
+Ce contrôle confirme la résolution des liens locaux du README dans la branche candidate ; il ne valide ni le contenu juridique des pièces, ni leur exhaustivité, ni un GO.

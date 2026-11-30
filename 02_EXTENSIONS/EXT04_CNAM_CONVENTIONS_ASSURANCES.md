@@ -615,8 +615,6 @@ Les montants des créances sont des projections recalculées depuis `claim_event
 
 > **Réserve de lecture :** ce tableau est une proposition de conception historique. Ses coches ne créent, n'activent ni n'attribuent aucune permission, aucun rôle nouveau et aucune convention. D45–D58 restent proposées selon la matrice PO v1.3.5 ; le tiers payant CNAM/mutuelles demeure exclu de la V1 conformément à l'option B. Toute mise en œuvre exige les arbitrages, sources contractuelles/réglementaires et autorisations distinctes applicables.
 
-### 5.2 Matrice indicative proposée — non arbitrée et non activée
-
 | Permission | Titulaire | Adjoint | Responsable tiers payant *(nouveau rôle, D57)* | Préparateur | Caissier | Comptable | Auditeur |
 |---|---|---|---|---|---|---|---|
 | `payer.read` | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
