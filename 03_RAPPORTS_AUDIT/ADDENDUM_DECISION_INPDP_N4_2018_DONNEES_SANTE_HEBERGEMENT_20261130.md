@@ -119,3 +119,52 @@ Ajouter aux pièces à obtenir et vérifier :
 5. les preuves propres à chaque pharmacie et à chaque configuration SaaS/On-Prem.
 
 Aucun hébergeur, prestataire ou pays n’est déclaré autorisé ou interdit sur la seule base de ce rapport. Aucun choix d’architecture ni aucune modification des statuts PO n’est effectué.
+
+
+## 8. Document ciblé « Obligations légales des pharmaciens » attribué à l’INPDP
+
+Une copie PDF de huit pages intitulée **« Protection des données personnelles — obligations légales des pharmaciens »** a été retrouvée sur le site du Conseil régional de l’Ordre des médecins du Centre :  
+https://www.ordremedecins-centre.org.tn/fileadmin/contenu/Communiques_divers/INPDP/INPDP_guide_pharmaciens.pdf
+
+Le document se présente comme une fiche/standard relatif à la gestion informatisée de la pharmacie et à l’analyse statistique de ses ventes. Il cite expressément la loi organique n° 2004-63 et la délibération INPDP n° 4 du 5 septembre 2018. La copie consultée ne provient pas du domaine INPDP ; son origine éditoriale exacte, sa date et son statut de diffusion officielle doivent être confirmés auprès de l’INPDP ou du CNOPT. Elle est donc traitée comme une source professionnelle attribuée à l’INPDP, non comme un acte normatif autonome.
+
+### 8.1 Périmètre métier décrit
+
+Le document décrit notamment :
+- dispensation et délivrance des produits pharmaceutiques ;
+- traçabilité des produits et ordonnancier ;
+- registres des produits soumis à enregistrement obligatoire ;
+- dossier de suivi pharmaco-thérapeutique ;
+- feuilles de soins, factures subrogatoires et transmission aux organismes d’assurance maladie ;
+- règlements et bordereaux récapitulatifs ;
+- statistiques à partir d’informations anonymisées ;
+- échanges avec les professionnels de santé, dans les conditions décrites.
+
+Il identifie des catégories de données personnelles pertinentes pour une officine : identité et coordonnées, numéro de sécurité sociale et taux de prise en charge, adhésion mutuelle, médicaments/produits délivrés, posologie, dates et durée de prescription, historique de dispensation, informations biologiques/pathologiques nécessaires à la dispensation, identité du prescripteur et informations limitées nécessaires à l’activité.
+
+Le document exclut du périmètre de la norme toute exploitation à d’autres fins, notamment commerciales. Cela doit être rapproché des finalités effectivement décidées par chaque pharmacie et des décisions PO PHARM’OS ; le présent rapport ne redéfinit pas les finalités produit.
+
+### 8.2 Durée, destinataires et information
+
+La fiche indique que le responsable de traitement fixe une durée raisonnable en fonction de la nature et de la finalité du traitement, informe les personnes concernées, notifie la durée à l’INPDP et peut demander son approbation dans la demande d’autorisation. Elle énumère notamment comme destinataires possibles le personnel officinal, certains professionnels de santé avec l’accord de la personne, les agents habilités des organismes d’assurance maladie, les personnels habilités des mutuelles et certains organismes de recherche/évaluation dans les conditions légales.
+
+Elle demande d’informer les patients de l’identité du responsable, des finalités, du caractère obligatoire/facultatif des informations, des destinataires, des droits et des transmissions envisagées ; les mentions doivent figurer sur les formulaires de collecte.
+
+### 8.3 Sécurité et limites
+
+La fiche mentionne l’authentification forte du pharmacien, le verrouillage automatique, le chiffrement des données sensibles et l’usage d’un mot de passe pour le personnel de la pharmacie.
+
+**Limites :** la copie disponible ne suffit pas à démontrer qu’il s’agit de la version actuellement applicable, ni que ses modalités correspondent à chaque configuration SaaS/On-Prem. Les destinataires et transmissions qu’elle énumère ne constituent pas une autorisation générale de transfert ou de communication. La durée qu’elle évoque doit être lue avec la décision n° 4/2018, la loi organique et toute décision INPDP postérieure.
+
+### 8.4 Rapprochement PHARM’OS à conduire (sans activation)
+
+Cette pièce fournit une grille métier de rapprochement à effectuer, sans préjuger du résultat :
+1. vérifier quelles données de santé sont réellement collectées par PHARM’OS et dans quels modules ;
+2. distinguer dispensation, ordonnancier, registres réglementés, suivi pharmaco-thérapeutique, tiers payant et statistiques anonymisées ;
+3. associer à chaque finalité ses destinataires et bases juridiques, sans activer les flux mutuelles/CNAM non autorisés par Option B ;
+4. examiner l’information patient, les droits et la preuve des consentements lorsqu’ils sont requis ;
+5. rapprocher les durées de conservation des règles par domaine et des obligations pharmaceutiques ;
+6. vérifier les mesures d’authentification, de verrouillage, de chiffrement, de journalisation et de contrôle des accès ;
+7. vérifier que les statistiques sont effectivement anonymisées et qu’aucune réutilisation commerciale non prévue n’est introduite.
+
+Aucun statut D/R/VEF/ARB/A-PRO n’est modifié ; aucune permission, transmission, finalité secondaire ou fonctionnalité n’est créée ou activée.
