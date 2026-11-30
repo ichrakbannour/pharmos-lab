@@ -81,3 +81,26 @@ L'option B de l'addendum EXT04 reste inchangée :
 - toute réintégration future : preuves officielles à jour, clôture des points réglementaires pertinents, arbitrage PO explicite puis autorisation technique distincte.
 
 **Aucun point R23–R33 n'est fermé. Aucun parcours CNAM n'est activé. Aucun formulaire de remboursement 2026 n'est présumé.**
+
+## 7. Complément critique — échéance contractuelle de la convention du 14/02/2019
+
+Le contrôle direct du JORT n°34 du 26 avril 2019 apporte une précision déterminante :
+
+- L'arrêté d'approbation et la convention sectorielle des pharmaciens d'officine figurent aux pages 1281 et suivantes du JORT.
+- **L'article 92** indique que la convention entre en application à compter de son approbation par le ministre chargé de la sécurité sociale et « prend fin le 31 janvier 2020 ». Il prévoit que sa reconduction s'effectue par un avenant entre les deux parties signataires, au moins un mois avant l'expiration.
+- **L'article 93** prévoit des concertations en vue d'élaborer un avenant permettant sa reconduction avant le 31/12/2019.
+- L'article 98 indique que cette convention abroge et remplace celle du 26 avril 2007 et ses avenants 1 et 2.
+
+**Conséquence de preuve :** le JORT 2019 établit le contenu de la convention initiale et son échéance contractuelle écrite. Dans les pièces examinées pour le présent audit, aucun avenant de reconduction couvrant la période postérieure au 31/01/2020 n'a été retrouvé. Il serait donc inexact de présenter la convention 2019 comme preuve suffisante d'un conventionnement encore en vigueur au 30/11/2026.
+
+**Formulation de suivi corrigée :** « Convention sectorielle initiale approuvée et publiée en 2019, avec échéance au 31/01/2020 selon son article 92 ; reconduction ultérieure et situation contractuelle au 30/11/2026 non établies dans le dossier documentaire consulté. »
+
+Cette constatation ne permet pas, à elle seule, de conclure à l'absence de tout accord ultérieur, à la nullité d'un avenant non retrouvé, ni à la situation individuelle de chaque officine. Il faut obtenir de la CNAM et/ou du ministère chargé de la sécurité sociale :
+1. le ou les avenants de reconduction, de prorogation ou de remplacement postérieurs à 2019, avec dates d'effet ;
+2. la confirmation écrite de la convention sectorielle applicable au 30/11/2026 ;
+3. les actes ou notifications qui encadrent la suspension opérationnelle annoncée au 01/11/2026 ;
+4. la procédure officielle de remboursement assuré éventuellement applicable depuis cette date.
+
+**Statut :** R23 reste **OUVERT**. R24, R25, R27, R29, R30, R31 et R32 restent **OUVERTS**. Option B reste inchangée : aucun tiers payant CNAM/mutuelles activé ou autorisé pour V1. La présente correction documentaire n'est pas un avis juridique.
+
+**Source primaire contrôlée :** JORT n°34 du 26 avril 2019, arrêté d'approbation et convention sectorielle des pharmaciens d'officine, notamment articles 92, 93 et 98, pages 1281–1298. Le PDF français porte la mention « traduction française pour information » ; le texte arabe officiel demeure à contrôler pour toute interprétation juridique définitive.
