@@ -21,6 +21,7 @@ Ce dossier centralise les décisions métier confirmées, les arbitrages en atte
 - **[Clarification PO TVA du 27/11/2026](CLARIFICATION_PO_TVA_20261127.md)** — champ TVA présent dès l'origine ; 7 % prérempli ; taux modifiable par produit par l'ADMIN-PHARMACIEN titulaire, y compris 0 % ; historisation et taux figé sur chaque vente. Clarification sans création de D87 ; R44 réglementaire reste à confirmer.
 
 - **[Matrice D1–D86 v1.3.5](MATRICE_DECISIONS_D1_D86_v1.3.5.md)** — référence PO courante ; correctif du contrôle de cohérence des compteurs ; arbitrage INC-06 option B (D6, D37, D44) ; 20 arbitrées, 61 proposées, 3 à réexaminer, 2 caduques.
+- **[Matrice D1–D86 v1.3.6](MATRICE_DECISIONS_D1_D86_v1.3.6.md)** — candidate versionnée sur branche de travail ; corrige uniquement le contrôle §9.1 en excluant ARB-03 des arbitrages ouverts ; R23–R33 restent ouverts ; aucun statut D1–D86 ni compteur modifié. La v1.3.5 reste conservée.
 - [Addendum PO INC-06 — option B](INC-06_ARBITRAGE_PO_OPTION_B_20261127.md) — décision du 27/11/2026 : modèle complet ; périmètre v1 limité au remboursement par l'assuré et aux conventions privées ; aucune convention active par défaut ; tiers payant CNAM/mutuelles exclu de la v1 ; activation CNAM ultérieure sous vérification officielle et validation PO distincte.
 - [Matrice D1–D86 v1.3.3](MATRICE_DECISIONS_D1_D86_v1.3.3.md) — version antérieure, conservée sans modification.
 - [Matrice D1–D86 v1.2](MATRICE_DECISIONS_D1_D86_v1.2.md) — historique du 03/11/2026 ; ne remplace pas la matrice courante v1.3.5.
