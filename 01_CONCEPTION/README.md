@@ -12,6 +12,10 @@
 - **[Addendum INC-06 / option B](ADDENDUM_CONCEPTION_v1.2.1_INC-06_OPTION_B_20261127.md)** — 27/11/2026 ; D6/D37/D44 arbitrées ; modèle complet, périmètre v1 limité au remboursement par l'assuré et aux conventions privées ; CNAM/mutuelles exclues de la v1 ; R23–R33 restent à instruire.
 - **[Addendum sécurité et réconciliation option B](ADDENDUM_CONCEPTION_V1_2_1_RECONCILIATION_SECURITE_ET_OPTION_B_20261128.md)** — 28/11/2026 ; corrige la lecture obsolète INC-06 du §9.3 et formalise les contrats de sécurité, les preuves attendues et les limites On-Premises sans réécriture du dossier v1.2.1.
 
+## Référence courante et règle de priorité (30/11/2026)
+
+Le dossier consolidé [v1.2.1](CONCEPTION_PHARMOS_v1.2.1.md) est la base de conception courante publiée, mais demeure **non validé dans son ensemble**. Sa lecture doit intégrer les addenda de réconciliation, notamment l'addendum sécurité / option B du 28/11. Pour le statut des décisions, la matrice PO D1–D86 v1.3.5 et les décisions PO datées prévalent. Les versions v1.1 et v1.2 sont conservées comme sources historiques ; leurs renvois de sections ne constituent pas une base concurrente.
+
 ## Pièces associées à la conception v1.2.1 — état de disponibilité
 
 - [Matrice D1–D86 v1.2.1 — copie source archivée](../07_SOURCES_ORIGINALES/EXPORT_SOURCES_AUDIT_PHARMOS_20261127/1_MATRICE_D1_D86/MATRICE_DECISIONS_D1_D86_v1.2.1.md) — retrouvée dans l'export original ; historique, non substitutive à la matrice PO courante v1.3.5.
