@@ -162,3 +162,12 @@ Voir l'[inventaire de baseline](ADDENDUM_BASELINE_SOURCES_MAITRES_ARCHIVE_VS_DEP
 - EXT03 : grands blocs présents dans la copie ; addendum du 29/11 rétablit les précisions D28/D29/D33/D34/D39 et conserve D36/D37/D40. D37 et D40 sont arbitrées ; les autres décisions concernées restent au statut de la matrice. L’en-tête « version 1.0 » demeure une anomalie documentaire à corriger seulement après concordance intégrale.
 - EXT06 : grands blocs fonctionnels et scénarios S-* présents dans la copie ; matrice PO v1.3.5 prévaut sur les propositions historiques D72–D86, notamment D72/D74/D77/D78/D83. Les tests restent des spécifications non exécutées.
 - Limite : la concordance ligne à ligne des sources d’archive (EXT03 v1.1, EXT06 v1.1.6) n’est pas certifiée par ce livrable ; les écarts de longueur ne sont pas assimilés à des omissions. Aucun statut R, D, ARB, PT, QPF ou VEF n’est modifié.
+
+
+## Vérification de concordance EXT02 / EXT05 — 30/11/2026
+
+- Livrable : [vérification de concordance EXT02–EXT05](VERIFICATION_CONCORDANCE_EXT02_EXT05_ARCHIVE_DEPOT_20261130.md).
+- EXT02 : 13 sections principales présentes ; §7.7 (journée comptable/QPF) et §9.4 (alertes E/F/I) intégrés. QPF-19/QPF-24 et HAR-37 restent ouverts ; `cash.accounting_day.close` reste une permission proposée, non créée.
+- EXT05 : 11 sections principales présentes ; §4.9.1–§4.9.5 intègre les compléments PO. D61/D66 caduques ; D74/D75 et décision PO du 20/11 prévalent. `finance.operations.correct` reste proposée, non créée.
+- Compteurs actuels des copies : EXT02 872 lignes ; EXT05 864 lignes. Les compteurs 805/826 dans les rapports du 29/11 décrivent un état antérieur et restent historiques.
+- La concordance structurelle et métier des écarts déjà identifiés est documentée ; aucune comparaison caractère par caractère n’est revendiquée. Aucun statut D/R/ARB/PT/QPF/HAR/VEF, aucun test ni GO technique modifié.
