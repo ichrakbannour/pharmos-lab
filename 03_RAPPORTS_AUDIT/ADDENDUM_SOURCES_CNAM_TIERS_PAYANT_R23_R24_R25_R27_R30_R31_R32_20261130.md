@@ -156,3 +156,21 @@ Ces informations de presse décrivent un conflit opérationnel et des déclarati
 6. Procédure officielle de remboursement assuré actuellement applicable, avec formulaires, pièces, délais, canal, accusé de dépôt et recours.
 
 **Statut et garde-fou produit :** R23–R33 restent ouverts. Option B inchangée : CNAM/mutuelles hors V1 ; aucun flux tiers payant activé. Cet avenant ne constitue ni une autorisation d'intégration ni un GO technique.
+
+
+## 8. Rectification — avenants n°5-2024 et n°6-2025 repérés dans le catalogue SPOT
+
+Une recherche complémentaire dans les pages d'actualités du Syndicat des pharmaciens d'officine de Tunisie (SPOT) a retrouvé :
+- l'entrée « Avenant N 5-2024 », datée du 28/12/2023, sur https://spot.tn/index.php?cat=14&mayor=articles&page=6 ; la même page référence aussi un communiqué CNAM associé du 28/12/2023 ;
+- l'entrée « Avenant N 6-2025 », datée du 03/01/2025, sur https://spot.tn/index.php?cat=14&mayor=articles&page=4.
+
+**Rectification du constat précédent :** il est inexact de dire que les avenants n°5 et n°6 n'ont pas été retrouvés. Leur existence comme entrées publiées par le SPOT est établie. En revanche, les fichiers intégraux correspondants, leurs signatures, leurs annexes, leurs arrêtés d'approbation, leurs références JORT, leurs dates d'effet et leur articulation juridique avec les autres avenants ne sont pas encore vérifiés ici.
+
+Ne pas confondre :
+- l'avenant n°6-2025 référencé par le SPOT pour la chaîne CNAM–pharmaciens ;
+- l'avenant n°6 à la convention sectorielle des médecins libéraux publié au JORT n°9 du 24/01/2025 ;
+- les avenants de la convention collective sectorielle de travail des pharmacies.
+
+La chaîne de pièces CNAM–SPOT doit désormais être instruite en récupérant les PDF associés aux deux entrées SPOT et les arrêtés/JORT correspondants. Cela ne permet pas de conclure à la validité consolidée de la convention au 30/11/2026 ni de modifier les statuts R23–R33.
+
+**Décision produit inchangée :** Option B ; tiers payant CNAM/mutuelles hors V1 et désactivé ; aucun flux activé.
