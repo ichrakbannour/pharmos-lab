@@ -240,3 +240,12 @@ Ces opérations sont éditoriales uniquement. Aucun rôle, permission, conventio
 - Livrable : [vérification d'identité RÉF-1 à RÉF-10](VERIFICATION_IDENTITE_REFERENTIEL_COMMUN_GO_P0_4_LIVRABLES_20261130.md).
 - Les quatre copies GitHub v1.3.2 (rapport, plan, registre et synthèse) contiennent un bloc RÉF-1 à RÉF-10 de 20 445 caractères, identique caractère par caractère.
 - Aucun écart rédactionnel dans ce référentiel commun ; le GO P0 demeure non autorisé selon le texte commun. Ce contrôle ne constitue ni une validation des exigences ni une autorisation technique.
+
+
+## Croisement gouvernance P0 / décisions PO — 30/11/2026
+
+- Livrable : [croisement gouvernance P0, plan directeur et registre](CROISEMENT_GOUVERNANCE_P0_DECISIONS_PO_PLAN_REGISTRE_20261130.md).
+- Clarification de lecture : **PO / propriétaire du projet**, **SUPERADMIN APEX** (rôle global de plateforme) et **ADMIN-PHARMACIEN TITULAIRE** (autorité locale) sont trois fonctions distinctes ; les annotations historiques « PO/SUPERADMIN » ne prouvent aucune délégation de l'autorité PO.
+- A-PRO-20 reste à compléter par une attribution nominative des rôles P0 ; la qualification de Genspark comme exécutant documentaire ne lui confère aucune autorité d'approbation ou d'exécution technique.
+- La décision PO du 20/11 prévaut pour le titulaire, le remplaçant et les permissions de correction/annulation ; les noms et découpages techniques restent ouverts. Le plan v1.3.2 du 04/11 est une baseline historique, le tableau du 30/11 reste le suivi courant.
+- **GO P0 non autorisé** : aucune C-01 ni attribution A-PRO-20 n'est réputée satisfaite. Aucun statut D/R/ARB/PT/QPF/HAR/VEF, test, GO ou droit technique modifié.
