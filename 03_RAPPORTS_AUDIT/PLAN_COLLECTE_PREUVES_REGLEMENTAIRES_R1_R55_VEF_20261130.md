@@ -79,38 +79,49 @@ Les critères ci-dessous sont des critères de dossier probant, non des conclusi
 | R54 | Base légale de la trace nominative minimale des services, information, finalité et durée | INPDP ; CNOPT ; juriste | Avis écrit sur champs, finalité, accès, rétention et qualification de donnée de santé | Services ; P1 |
 | R55 | Contrats et responsabilités On-Prem : sauvegardes, matériel, réseau, mises à jour, perte de données, support | Juriste ; pharmacie ; APEX ; INPDP selon hébergement | Contrat signé, matrice RACI, procédure de sauvegarde/restauration et responsabilités explicites | On-Prem ; P0 |
 
-## 3. Dossier CNAM prioritaire — rectification et chaîne d'avenants
+## 3. Dossier CNAM prioritaire — convention 2019, avenants publiés et avenant signé de 2026
 
-La convention de base du 14/02/2019 prévoit à son article 92 une échéance au 31/01/2020 et une reconduction par avenant. La recherche du 30/11/2026 a retrouvé des références d'avenants postérieurs :
+La convention de base du 14/02/2019 prévoit à l'article 92 une échéance au 31/01/2020 et une reconduction par avenant. La recherche complémentaire a identifié une pièce déterminante : **l'avenant n°7 signé le 15/01/2026 par la CNAM et le SPOT**, publié sur le site professionnel du SPOT.
 
-| Avenant | Date et acte d'approbation repérés | Publication repérée | État de la preuve / action |
+### 3.1 Chaîne des actes repérés
+
+| Avenant | Date / acte repéré | Publication / source | Portée et réserve |
 |---|---|---|---|
-| n°1 | conclu 06/04/2020 ; arrêté 22/05/2020 | JORT n°48 du 28/05/2020 | récupérer PDF officiel arabe, arrêté et annexe intégrale ; vérifier effet et clauses |
-| n°2 | conclu 24/12/2020 ; arrêté 12/02/2021 | JORT n°17 du 16/02/2021 | PDF repéré via miroir ; récupérer version portail JORT et texte arabe |
-| n°3 | signé 27/12/2021 ; arrêté 17/01/2022 | JORT n°9 du 21/01/2022 | notice retrouvée ; archiver JORT officiel et annexe arabe |
-| n°4 | arrêté 12/09/2023 | JORT n°107 du 19/09/2023 | notice retrouvée ; archiver JORT officiel et annexe arabe |
+| n°1 | conclu 06/04/2020 ; arrêté d'approbation 22/05/2020 | JORT n°48 du 28/05/2020 ; [notice lois.tn](https://www.lois.tn/doc/72953) | arrêté repéré ; obtenir JORT arabe et annexe complète |
+| n°2 | conclu 24/12/2020 ; arrêté 12/02/2021 | JORT n°17 du 16/02/2021 ; [notice lois.tn](https://www.lois.tn/doc/48778) | copie JORT via miroir ; récupérer portail officiel et texte arabe |
+| n°3 | signé 27/12/2021 ; arrêté 17/01/2022 | JORT n°9 du 21/01/2022 ; [notice lois.tn](https://www.lois.tn/doc/72974) | texte/annexe arabe à archiver et vérifier |
+| n°4 | arrêté 12/09/2023 | JORT n°107 du 19/09/2023 ; [notice lois.tn](https://www.lois.tn/doc/62524) | texte/annexe arabe à archiver et vérifier |
+| n°5 et n°6 | non retrouvés dans les pièces examinées | aucune preuve primaire identifiée | ne pas supposer leur inexistence ; demander les actes et annexes |
+| **n°7** | **signé le 15/01/2026** par la CNAM et le SPOT | [PDF signé hébergé par le SPOT](https://spot.tn/media/articles/Avenant%20N7-15-01-2026.pdf) ; [page SPOT du 16/01/2026](https://spot.tn/?id=1288&mayor=articles) | copie signée des deux parties ; aucune publication JORT/approbation ministérielle identifiée dans les sources consultées |
 
-**Sources de repérage consultées (les notices privées ne remplacent pas le JORT officiel) :**
-- Convention de base 2019 : [PDF JORT n°34 du 26/04/2019](https://lake.jort.tn/journal-officiel/fr/2019/034.pdf) — source JORT ; le PDF français est une traduction pour information.
-- Avenant n°1 : [notice JORT n°48 / arrêté du 22/05/2020](https://9anoun.tn/fr/kb/jorts/jort-2020-048-c99f2/arrete-du-ministre-des-affaires-sociales-du-22-mai-2020-portant-approbation-de-lavenant-ndeg-1-a-la-convention-sectorielle-des-pharmaciens-d-officine-de-detail-conclue-entre-la-cai-3a2eaddb8a4af295be2415f579f09586) — notice/texte retranscrit ; PDF arabe officiel et annexe à récupérer.
-- Avenant n°2 : [notice JORT n°17 / arrêté du 12/02/2021](https://www.lois.tn/doc/48778) ; [copie PDF JORT n°17 via JurisiteTunisie](https://www.jurisitetunisie.com/download_jort.php?f=A2021_9990-F2021_017.pdf) — miroir documentaire, pas archive officielle directe.
-- Avenant n°3 : [notice de l'avenant n°3 et JORT n°9 du 21/01/2022](https://www.lois.tn/doc/72974) — notice de repérage ; PDF JORT arabe et annexe à archiver.
-- Avenant n°4 : [notice Diwan de l'arrêté du 12/09/2023](https://www.diwan.tn/fr/document/card/73095a13-b25e-41dc-9ad5-afdc576d6b32) et [notice de l'avenant n°4 / JORT n°107 du 19/09/2023](https://www.lois.tn/doc/62524) — notices de repérage ; PDF JORT arabe et annexe à archiver.
-- Contexte opérationnel : [TAP, décision syndicale de ne pas renouveler pour 2026 (25/10/2025)](https://www.tap.info.tn/fr/Portail-Titres-de-l-actualit%C3%A9/19381228-le-syndicat-des) ; [TAP, suspension annoncée au 01/11/2026](https://www.tap.info.tn/fr/Portail-Titres-de-l-actualit%C3%A9/20749684-le-syndicat-des). Ces articles rapportent des positions syndicales, pas des actes CNAM.
+### 3.2 Portée vérifiée de l'avenant n°7
 
-Aucun PDF officiel direct des avenants 1, 3 et 4 n'a encore été archivé dans cette branche ; pour l'avenant 2, la copie disponible provient d'un miroir. La recherche effectuée n'a pas établi l'existence ou l'absence d'un avenant postérieur à 2023 : la vérification doit se faire auprès du JORT/CNAM/Ministère, pas par extrapolation depuis les résultats web.
+La copie signée consultée contient trois dispositions :
+- **Article 1 — règlement des honoraires :** principe « premier déposé – premier payé », sous réserve d'une dérogation exceptionnelle accordée par le représentant des pharmaciens signataire.
+- **Article 2 — harmonisation des traitements :** engagement CNAM d'harmoniser les délais de traitement et d'instruction des factures relatives aux demandes d'accord préalable, APCI et maladies ordinaires ; exclusion expresse de toute distinction de délai ou de traitement entre ces régimes.
+- **Article 3 — prorogation :** la convention sectorielle du 14/02/2019 est prorogée pour une durée d'une année à compter du **15/01/2026**.
 
-**Demandes CNAM/ministère (à préparer, pas envoyer sans instruction) :**
-1. transmettre la chaîne complète des avenants 1–4 et tout avenant/accord postérieur, avec dates de signature, approbation et entrée en vigueur ;
-2. confirmer le texte consolidé actuellement applicable, les catégories de pharmacies conventionnées, les éventuelles renonciations individuelles et la situation au 30/11/2026 ;
-3. fournir la notification/acte officiel encadrant la suspension opérationnelle annoncée au 01/11/2026, son champ et les dossiers en cours ;
-4. fournir la procédure de remboursement assuré applicable depuis le 01/11/2026 (formulaire, pièces, délais, canal, preuve de dépôt et recours) ;
-5. fournir l'avenant et le cahier des charges prévus par les articles 33–34 de la convention de base, ainsi que les spécifications d'échange et habilitations actuellement valides ;
-6. fournir les référentiels officiels de prise en charge, VEIC, taux, plafonds, prix de référence et historique.
+La pièce porte les signatures/cachets des deux parties sur la page 2. C'est une preuve contractuelle professionnelle importante, plus forte qu'une simple annonce de presse. Elle n'est toutefois pas un JORT ni une confirmation administrative de la chaîne complète. La date de fin qui résulte littéralement de l'article 3 est à confirmer par les parties ; ne pas extrapoler une continuité sans examiner les périodes antérieures, les avenants n°5 et n°6 et les conditions d'effet.
 
-**Réserve d'interprétation :** l'existence des avenants 1–4 ne prouve pas automatiquement une reconduction de durée au sens de l'article 92 ; seuls les textes intégraux et leurs clauses peuvent le démontrer.
+### 3.3 Situation opérationnelle rapportée au 30/11/2026 — distincte de la durée contractuelle
 
-**Garde-fou :** la découverte d'avenants ne vaut ni validation de leur portée consolidée, ni preuve de conventionnement individuel, ni autorisation de réactiver le tiers payant. Option B inchangée ; R23–R33 ouverts.
+- Le SPOT a annoncé le 30/10/2026 la suspension du tiers payant à compter du 01/11/2026 ([TAP, 30/10/2026](https://www.tap.info.tn/fr/Portail-Titres-de-l-actualit%C3%A9/20749684-le-syndicat-des)).
+- Le 05/11/2026, plusieurs médias ont rapporté une déclaration du ministre des Affaires sociales devant une commission parlementaire, selon laquelle le versement des sommes dues aux pharmacies serait suspendu jusqu'à la reprise du tiers payant ([Webdo, 05/11/2026](https://www.webdo.tn/fr/actualite/national/tiers-payant-le-gouvernement-bloque-a-son-tour-les-paiements-aux-pharmacies-privees/406688/)). Le CNOPT a demandé confirmation de ces propos selon les comptes rendus disponibles ; aucun acte écrit CNAM/Ministère n'est archivé ici.
+- Le SPOT a rappelé le 06/11/2026 que les relations contractuelles reposent sur la convention 2019 et ses avenants ([communiqué rapporté par Mosaïque FM](https://www.mosaiquefm.net/fr/national-tunisie/1535971/spot-la-cnam-tenue-de-payer-les-pharmaciens-sous-14-jours)).
+
+**Conclusion de preuve révisée :** un avenant signé le 15/01/2026 proroge la convention pour un an à compter de cette date, sous réserve de vérification de son effet juridique et de la chaîne complète. La suspension opérationnelle annoncée par le SPOT au 01/11/2026 et le gel des paiements rapporté le 05/11/2026 sont des événements distincts de l'expiration ou de la résiliation formelle de la convention. Au 30/11/2026, l'état opérationnel et contractuel détaillé reste à confirmer par écrit auprès de la CNAM, du ministère et du SPOT.
+
+**Demandes CNAM/ministère/SPOT (à préparer, pas envoyer sans instruction) :**
+1. fournir les avenants n°5 et n°6, les originaux signés et tous les actes d'approbation/publication ;
+2. confirmer l'authenticité, la date d'effet et la portée de l'avenant n°7 du 15/01/2026, ainsi que la date d'échéance calculée ;
+3. confirmer le statut contractuel et le statut d'adhésion de chaque pharmacie au 30/11/2026 ;
+4. transmettre l'acte écrit relatif à la suspension du tiers payant du 01/11/2026, son champ, ses exceptions et la procédure de reprise ;
+5. transmettre l'acte écrit relatif à la suspension des paiements rapportée le 05/11/2026, son auteur, son fondement, sa portée et ses voies de recours ;
+6. fournir la procédure de remboursement assuré actuellement applicable (formulaire, pièces, délais, canal, accusé de dépôt et recours) ;
+7. fournir le manuel de procédure tiers payant actualisé, le cahier des charges des échanges électroniques et les habilitations techniques actuellement valides ;
+8. fournir les référentiels officiels de prise en charge, VEIC, taux, plafonds, prix de référence et historique.
+
+**Garde-fou :** l'avenant n°7 ne réactive pas automatiquement le tiers payant après l'annonce de suspension du 01/11/2026. Option B inchangée ; CNAM/mutuelles hors V1 ; aucun flux activé ; R23–R33 restent ouverts.
 
 ## 4. Demandes institutionnelles à préparer
 
@@ -130,25 +141,27 @@ Aucun PDF officiel direct des avenants 1, 3 et 4 n'a encore été archivé dans 
 
 ## 5. VEF-01 à VEF-13 — registre de preuves externes
 
-Le statut documentaire courant connu est **13/13 non obtenues**. Les descriptions détaillées des VEF doivent être reprises mot pour mot depuis leur registre maître avant d'affecter un intitulé métier ; le présent plan n'invente donc pas leur objet individuel.
+Le registre de conception v1.2.13 fournit des rattachements thématiques partiels pour dix identifiants. Les définitions canoniques intégrales restent dans des fichiers `docs/ENREGISTREMENT_ARBITRAGES_...` absents du dépôt actuel. La matrice de provenance détaillée est publiée dans [MATRICE_PROVENANCE_VEF_01_13_20261130.md](MATRICE_PROVENANCE_VEF_01_13_20261130.md).
 
-| ID | État connu | Action | Critère de réception / clôture |
+| ID | Rattachement thématique vérifiable dans le registre v1.2.13 | Rattachement R / suivi | État |
 |---|---|---|---|
-| VEF-01 | Non obtenue | Retrouver définition canonique dans le registre maître, lier à son point R/ARB/A-PRO et désigner autorité/partie émettrice | Définition source citée + pièce exacte + émetteur + date + empreinte + analyse de portée |
-| VEF-02 | Non obtenue | Idem, sans inférer son objet depuis les numéros voisins | Idem |
-| VEF-03 | Non obtenue | Idem | Idem |
-| VEF-04 | Non obtenue | Idem | Idem |
-| VEF-05 | Non obtenue | Idem | Idem |
-| VEF-06 | Non obtenue | Idem | Idem |
-| VEF-07 | Non obtenue | Idem | Idem |
-| VEF-08 | Non obtenue | Idem | Idem |
-| VEF-09 | Non obtenue | Idem | Idem |
-| VEF-10 | Non obtenue | Idem | Idem |
-| VEF-11 | Non obtenue | Idem | Idem |
-| VEF-12 | Non obtenue | Idem | Idem |
-| VEF-13 | Non obtenue | Idem | Idem |
+| VEF-01 | Traitement fiscal des modes de règlement, avances et corrections | R44 ; HAR-48 | Non obtenue ; définition canonique absente |
+| VEF-02 | Portée comptable des exports et mention « Comptabilité à titre indicatif » | R46 ; D80 | Non obtenue ; définition canonique absente |
+| VEF-03 | Objet individuel non retrouvé | À récupérer | Non obtenue |
+| VEF-04 | Durée/règles de conservation des justificatifs, notamment rejets | R41 ; DSP-16.4/19/20/24 | Non obtenue |
+| VEF-05 | Chèque/crédit, identification client et sorties de rejet (rattachement HAR-41) | HAR-41 ; R40 indirect | Non obtenue ; intitulé exact à récupérer |
+| VEF-06 | Remboursement/annulation des paiements par carte | R40 | Non obtenue |
+| VEF-07 | Clôture de la journée comptable et articulation corrections/annulations | R49 ; HAR-39 | Non obtenue |
+| VEF-08 | Responsabilité du pharmacien ADMIN en cas de délégation financière | R37/R48 ; HAR-40 | Non obtenue |
+| VEF-09 | Objet individuel non retrouvé | À récupérer | Non obtenue |
+| VEF-10 | Écarts de caisse et droit du travail | R50 | Non obtenue |
+| VEF-11 | Objet individuel non retrouvé | À récupérer | Non obtenue |
+| VEF-12 | Jour comptable, dates et règles de clôture (distinct de VEF-07 à préciser) | R49 ; D75 ; MT1 ; AN9–AN13 | Non obtenue |
+| VEF-13 | Traitement fiscal/comptable des avances/corrections et conservation des pièces associées | R41/R44 ; HAR-48 | Non obtenue |
 
-**Action préalable obligatoire :** localiser la définition des VEF dans le document maître d'origine et enregistrer les treize descriptions exactes dans la prochaine version du registre. Ne pas traiter VEF-01 à VEF-13 comme un lot homogène si leurs objets/autorités diffèrent.
+**Limites :** ces libellés sont des paraphrases de renvois explicites du registre, pas les titres canoniques des validations. VEF-03/09/11 sont laissées volontairement sans objet supposé. VEF-01/13 et VEF-07/12 se recoupent mais ne sont pas fusionnées. Aucun statut VEF n'est changé.
+
+**Action préalable :** récupérer les enregistrements sources exacts listés dans la matrice de provenance, puis remplacer les paraphrases par les descriptions canoniques sans interprétation.
 
 ## 6. Modèle de fiche de réception pour chaque preuve
 
@@ -174,19 +187,19 @@ Le statut documentaire courant connu est **13/13 non obtenues**. Les description
 
 ## 7. Ordre d'exécution recommandé
 
-1. **Lot CNAM** : archiver les avenants 1–4 et obtenir confirmation 2026 (SRC-01 corrigée) ; ne pas activer le tiers payant.
+1. **Lot CNAM** : archiver les avenants 1–4, contrôler l'avenant n°7 signé le 15/01/2026, récupérer les avenants n°5/6 et obtenir confirmation écrite du statut opérationnel 2026 ; ne pas activer le tiers payant.
 2. **Lot INPDP/SaaS** : produire cartographie des données/flux et contrats, puis demander avis/formalités.
 3. **Lot prescription et substances** : corpus JORT arabe, tableau par catégorie, retours et registres.
 4. **Lot référentiels/fiscalité** : DPM/ANMPS/PCT et DGI/OECT, avec versions, empreintes et dates d'effet.
 5. **Lot contrats et On-Prem** : banques, hébergeur, sous-traitants, pharmacies pilotes.
-6. **Lot VEF** : récupérer les définitions canoniques avant toute relance ou clôture.
+6. **Lot VEF** : exploiter les dix rattachements thématiques identifiés, mais récupérer les définitions canoniques et les objets de VEF-03/09/11 avant toute relance ou clôture.
 
 ## 8. Suivi d'avancement
 
 - Plan de collecte : créé sur branche candidate.
 - R1–R55 : 55 lignes de collecte proposées ; aucun statut de registre modifié.
-- VEF-01–VEF-13 : 13/13 non obtenues ; définitions canoniques à récupérer avant qualification individuelle.
+- VEF-01–VEF-13 : 13/13 non obtenues ; 10 rattachements thématiques partiels identifiés, 3 objets (VEF-03/09/11) non retrouvés ; définitions canoniques intégrales à récupérer.
 - Courriers : aucun courrier envoyé ; aucune demande institutionnelle transmise.
 - Autorisations/dépôts : aucun dépôt INPDP effectué ou présumé.
-- CNAM : avenants 1–4 repérés ; textes primaires complets et situation 2026 à confirmer.
+- CNAM : avenants 1–4 repérés et avenant n°7 signé le 15/01/2026 retrouvé ; avenants 5/6 et preuve administrative de la portée/état opérationnel 2026 à obtenir.
 - Produit : aucun flux CNAM/mutuelle activé ; option B préservée.
