@@ -16,12 +16,12 @@ Cette clôture porte uniquement sur le **cycle documentaire**. Elle ne signifie 
 | Contrôle | Résultat vérifié |
 |---|---|
 | Dépôt canonique | `ichrakbannour/pharmos-lab`, branche `main` |
-| Fichiers Markdown dans `03_RAPPORTS_AUDIT/` | 124 au total, dont README |
-| Rapports Markdown hors README | 123 |
-| Rapports référencés dans le README | 123 / 123 |
-| Liens locaux du README | 128 ; 0 cible manquante |
-| Liens locaux du tableau de pilotage | 30 ; 0 cible manquante |
-| Liens locaux contrôlés | 158 ; 0 cible manquante |
+| Fichiers Markdown dans `03_RAPPORTS_AUDIT/` | 125 au total, dont README |
+| Rapports Markdown hors README | 124 |
+| Rapports référencés dans le README | 124 / 124 |
+| Liens locaux du README | 129 ; 0 cible manquante |
+| Liens locaux du tableau de pilotage | 31 ; 0 cible manquante |
+| Liens locaux contrôlés | 160 ; 0 cible manquante |
 | Chemins accentués / URL-encodés | Vérifiés après décodage URI |
 | Mise en forme du README et du tableau | Retours à la ligne normalisés ; anciennes entrées redondantes nettoyées |
 
