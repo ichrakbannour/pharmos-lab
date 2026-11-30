@@ -92,6 +92,8 @@ La matrice v1.3.5 confirme dans son en-tête : 20 décisions arbitrées, 61 prop
 
 **Non effectué :** aucune modification de `main`, aucun remplacement du registre maître, aucune fusion de PR.
 
-**Blocage de localisation du registre :** les emplacements usuels testés (`04_DECISIONS_PO/`, `03_RAPPORTS_AUDIT/`, `01_CONCEPTION/`, `06_PROMPTS_GENSPARK/`, `07_SOURCES_ORIGINALES/` avec les noms v1.3.2 attendus) renvoient 404. La recherche de code GitHub n'a pas fourni de résultat exploitable. Le registre maître n'est donc pas encore localisé avec certitude ; aucun fichier n'est créé sous un nom supposé.
+**Registre localisé et candidate préparée :** le chemin exact publié est `03_RAPPORTS_AUDIT/REGISTRE_ACTIONS_PHARMOS_v1.3.2.md`. La candidate `REGISTRE_ACTIONS_PHARMOS_v1.3.3.md` est créée sur la branche de travail. A-PRO-12 est clôturée uniquement pour l'arbitrage du périmètre INC-06 / option B du 27/11 ; les preuves réglementaires R23–R33 restent ouvertes. A-PRO-18 reste ouverte ; le suivi courant porte sur 64 décisions actives (61 proposées + 3 à réexaminer), par lot, avec D61/D66 exclues car caduques.
 
-**Prochaine action :** poursuivre l'identification du chemin du registre à partir de l'arborescence Git et des références des rapports, puis préparer sa candidate v1.3.3. La matrice candidate reste non fusionnée.
+**Contrôle de cohérence :** le référentiel commun RÉF-1 à RÉF-10 est conservé sans modification dans la candidate du registre. La matrice candidate v1.3.6 corrige uniquement le contrôle §9.1, sans modifier les statuts D1–D86 ni les compteurs. Les deux candidates sont indexées dans leurs README respectifs sur la branche.
+
+**Prochaine action :** contrôle comparatif complet des candidates, des blocs communs, des identifiants, des liens et des diffs ; compléter ensuite la PR brouillon. Aucune fusion n'est automatique.
