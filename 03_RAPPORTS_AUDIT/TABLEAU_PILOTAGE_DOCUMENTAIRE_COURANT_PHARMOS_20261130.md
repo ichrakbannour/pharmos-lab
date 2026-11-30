@@ -332,3 +332,10 @@ Ces opérations sont éditoriales uniquement. Aucun rôle, permission, conventio
 - Contrôle de l'arbre Git complet : **124 fichiers Markdown au total**, dont le README ; **123 rapports** hors README, **123 référencés**, aucun rapport non indexé.
 - Contrôle des liens après les derniers ajouts : README 128 occurrences, tableau 30 occurrences, **158 liens vérifiés, 0 cible manquante**.
 - Rapport de vérification mis à jour : [intégrité des liens et couverture de l'index](VERIFICATION_INTEGRITE_LIENS_INDEX_PILOTAGE_20261130.md).
+
+
+## Clôture du premier cycle d'audit documentaire — 30/11/2026
+
+- Bilan final : [clôture du premier cycle d'audit documentaire PHARM'OS](BILAN_CLOTURE_PREMIER_CYCLE_AUDIT_DOCUMENTAIRE_PHARMOS_20261130.md).
+- Périmètre clos : premier cycle de consolidation documentaire sur le dépôt canonique `ichrakbannour/pharmos-lab`, branche `main` ; 123 rapports Markdown indexés, 158 liens contrôlés, 0 cible manquante ; dépendances P0/architecture/lots et reliquats A-PRO-12/A-PRO-18/ARB-03 documentés.
+- Les sujets métier, juridiques et techniques listés dans ce bilan restent ouverts selon leurs statuts. **Cette clôture ne vaut ni GO P0, ni GO STOCK, ni validation d'architecture, ni Lot 0.** Aucun test, prototype, build, migration, déploiement ou service système n'a été exécuté.
