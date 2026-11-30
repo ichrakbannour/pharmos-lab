@@ -400,7 +400,7 @@ audit **ne ferme aucun point**.
 résolues alors qu'elles dépendent d'un point encore ouvert. **Recommandation** : ne pas les rouvrir par déduction, mais les
 signaler comme « résolution conditionnelle » dans une révision ultérieure (ED-11).
 
-### 6.2 Contradictions bloquantes non résolues
+### 6.2 Contradictions bloquantes constatées dans l'état audité v1.3.2 (historique — INC-06 / ARB-03 supersédés par l'arbitrage PO du 27/11/2026 ; voir addendum v1.3.3)
 
 #### INC-06 — Périmètre du tiers payant en v1
 
@@ -409,10 +409,10 @@ signaler comme « résolution conditionnelle » dans une révision ultérieure (
 | Documents et sections | Dossier v1.1 §11.2 (D6) ; EXT03 v1.1 (D37) ; EXT04 (D44) ; matrice D6, D37, D44 ; registre ARB-03 et §3.1 ; dossier v1.2.1 §16.2 (Lots 5, 7b) |
 | Formulations contradictoires | D6 « CNAM plus tard » · D37 « reporté, compatibilité préservée » · D44 « modèle complet livré, aucune convention active par défaut » |
 | Risque réel | Lot 5 (caisse) : colonnes de parts organisme présentes ou non dès l'origine ; migration de rattrapage sur **chaque base de pharmacie** (D3) si le choix change ; activation de règles sans source officielle (R23, R31) |
-| Décisions ou preuves manquantes | ARB-03 (O1 / O2 / O3) ; statut officiel de la convention CNAM (R23, INC-35) ; sources des taux et listes (R31) |
+| Décisions ou preuves manquantes à la date de l'audit v1.3.2 | ARB-03 (O1 / O2 / O3) était alors en attente ; le statut officiel de la convention CNAM (R23, INC-35) et les sources des taux et listes (R31) restent à établir. ARB-03 a depuis été supersédé ; R23–R33 restent ouverts (addendum v1.3.3). |
 | Options | O1 reporté (D6 / D37) · O2 modèle complet, conventions inactives (D44) · O3 intermédiaire (registre §3.1) |
 | Autorité | **Propriétaire** pour le périmètre ; **CNAM, SPOT, CNOPT, juriste** pour R23 et R31 [JURIDIQUE] |
-| Critère de clôture | ARB-03 arbitré et enregistré ; D6, D37, D44 mises en cohérence dans la matrice ; Lot 5 dimensionné en conséquence. L'activation de toute convention reste conditionnée à R23 et R31 |
+| Critère de clôture à la date de l'audit v1.3.2 | ARB-03 arbitré et enregistré ; D6, D37, D44 mises en cohérence dans la matrice ; Lot 5 dimensionné en conséquence. Depuis, l'arbitrage PO option B a été rendu ; l'activation de toute convention reste conditionnée aux preuves R23–R33 et à une validation PO distincte (addendum v1.3.3). |
 | Effet sur P0 | **Aucun** |
 
 #### INC-13 — Accès du Super Admin aux données des pharmacies
@@ -1266,7 +1266,7 @@ modifié, renommé, supprimé ni écrasé ; les cinq fichiers v1.3.2 sont les se
 
 ---
 
-*Fin du rapport d'audit final de cohérence v1.3.2 — l'orientation GO P0 CONDITIONNEL ne vaut pas autorisation (RÉF-1).*
+*Fin du contenu source du rapport d'audit final de cohérence v1.3.2 — conservé comme historique ; l'addendum v1.3.3 ci-dessous fait foi pour INC-06 / ARB-03, A-PRO-12 et A-PRO-18. L'orientation GO P0 CONDITIONNEL ne vaut pas autorisation (RÉF-1).*
 
 ---
 
