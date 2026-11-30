@@ -9,11 +9,11 @@
 
 | Fichier contrôlé | Liens Markdown locaux | Liens manquants |
 |---|---:|---:|
-| README d'audit | 126 | 0 |
-| Tableau de pilotage | 27 | 0 |
-| **Total des occurrences** | **153** | **0** |
+| README d'audit | 128 | 0 |
+| Tableau de pilotage | 29 | 0 |
+| **Total des occurrences** | **157** | **0** |
 
-Le contrôle a pris en compte les chemins relatifs et les segments URL-encodés (notamment les noms commençant par « TRAÇABILITÉ »). Les quatre chemins accentués qui apparaissaient absents lors d'une première comparaison non décodée ont été vérifiés après décodage URI : les quatre fichiers existent bien.
+Le contrôle a pris en compte les chemins relatifs et les segments URL-encodés (notamment les noms commençant par « TRAÇABILITÉ »). Les quatre chemins accentués qui apparaissaient absents lors d'une première comparaison non décodée ont été vérifiés après décodage URI : les quatre fichiers existent bien. Un second passage après ajout des nouveaux rapports porte le total vérifié à 157 liens, toujours sans cible manquante.
 
 ## 2. Contrôle de présentation associé
 
