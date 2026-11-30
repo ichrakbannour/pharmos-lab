@@ -578,7 +578,11 @@ valider une annulation, effectuer un retour, valider la réintégration, rembour
 respectivement à `sale.read`, `sale.void.request`, `sale.void.execute`, `sale.void.approve`, `sale.return.execute`,
 `stock.return.decide`, `refund.execute` et `correction.history.read`.
 
-### 5.2 Matrice par rôle (valeurs par défaut, configurables par pharmacie et par collaborateur)
+### 5.2 Matrice indicative proposée — non arbitrée et non activée
+
+> **Réserve de lecture :** ce tableau est une proposition de conception héritée. Ses coches ne créent, n'activent ni n'attribuent aucune permission et ne constituent pas une approbation PO des permissions D59–D71. Les permissions et plafonds ne peuvent être mis en œuvre qu'après arbitrage explicite, intégration à la matrice PO et validation du modèle d'habilitation. Les règles déjà arbitrées D74/D75 restent applicables ; en particulier, `stock.return.decide` exige toujours un octroi individuel explicite et ne s'hérite jamais d'un rôle.
+
+### 5.2.1 Tableau historique de proposition par rôle (non normatif)
 
 | Permission | Titulaire | Adjoint | Préparateur | Caissier | Achats/stock | Comptable | Auditeur |
 |---|---|---|---|---|---|---|---|
