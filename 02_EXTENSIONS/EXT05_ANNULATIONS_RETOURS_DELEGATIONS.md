@@ -582,8 +582,6 @@ respectivement à `sale.read`, `sale.void.request`, `sale.void.execute`, `sale.v
 
 > **Réserve de lecture :** ce tableau est une proposition de conception héritée. Ses coches ne créent, n'activent ni n'attribuent aucune permission et ne constituent pas une approbation PO des permissions D59–D71. Les permissions et plafonds ne peuvent être mis en œuvre qu'après arbitrage explicite, intégration à la matrice PO et validation du modèle d'habilitation. Les règles déjà arbitrées D74/D75 restent applicables ; en particulier, `stock.return.decide` exige toujours un octroi individuel explicite et ne s'hérite jamais d'un rôle.
 
-### 5.2 Matrice indicative proposée — non arbitrée et non activée
-
 | Permission | Titulaire | Adjoint | Préparateur | Caissier | Achats/stock | Comptable | Auditeur |
 |---|---|---|---|---|---|---|---|
 | `sale.read` | tout | tout | sa session + ses ventes | sa session | — | tout | tout |
