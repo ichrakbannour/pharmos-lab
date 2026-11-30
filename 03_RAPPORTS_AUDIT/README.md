@@ -273,3 +273,5 @@ Les dossiers R50 et R52–R55 ont été complétés après vérification des for
 - **[Contrôle transversal — résidus A-PRO-12, A-PRO-18 et ARB-03](CONTROLE_TRANSVERSAL_RESIDUS_APRO12_APRO18_ARB03_20261130.md)** — 30/11/2026 ; relève les formulations historiques encore présentes dans le plan directeur, le rapport de cohérence et la synthèse GO P0 v1.3.2 ; prépare leur réconciliation sans modifier les maîtres ni les statuts PO.
 
 - **[Synthèse croisée ARB/A-PRO et dépendances réglementaires R1–R55 — candidate v1.0](SYNTHESE_CROISEE_ACTIONS_ARB_APRO_ET_DEPENDANCES_REGLEMENTAIRES_R1_R55_20261130.md)** — 30/11/2026 ; précise la couverture partielle des ARB-04 à ARB-14, les reliquats A-PRO-03/04/07/09/10/11/15/16/21/22/24 et le traitement des 55 points R ; aucun point R/ARB clos, aucun GO.
+
+- **[Audit qualité des preuves et sources réglementaires R1–R55 — candidate v1.0](AUDIT_QUALITE_PREUVES_SOURCES_REGLEMENTAIRES_R1_R55_20261130.md)** — 30/11/2026 ; classe les sources primaires, institutionnelles et secondaires, précise les lacunes VEF/PD-06 et relève l'échéance au 31/01/2020 de la convention CNAM 2019, dont la reconduction 2020–2026 n'est pas établie.
