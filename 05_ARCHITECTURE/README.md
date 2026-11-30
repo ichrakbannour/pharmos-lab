@@ -18,13 +18,13 @@ Ce dossier rassemble les analyses et recommandations d'architecture. Il ne const
 5. **A-JUR-01 reste à instruire.** Les questions d'hébergement, localisation, données de santé et accès de l'éditeur nécessitent un avis juridique ; aucune conclusion juridique n'est présumée.
 6. Les résultats P61 cités dans les documents du 23/11 (tests V-7, 6 officines entrelacées, mesures de sauvegarde/restauration sur une officine de 11 Mo) sont des constats historiques de ces rapports ; ils ne valent pas validation actuelle de PR-0, PT-13, ni preuve multi-officines en production.
 
-## Pièces source retrouvées mais non publiées individuellement
+## Pièces source retrouvées dans l'archive et rapprochement publié
 
 L'archive source contient également :
 - `ETUDE_ARCHITECTURE_ARB01_PHARMOS_v1.0.md` — étude comparative ARB-01, 23/11/2026 ; ARB-01 reste officiellement ouvert ; PT-13 et A-JUR-01 non réalisés/obtenus selon cette étude.
 - `A-JUR-01_QUESTIONS_JURIDIQUES_PHARMOS_v1.0.md` — dossier préparatoire de questions pour juriste ; ce n'est pas un avis juridique.
 
-Ces deux pièces ne sont pas déclarées publiées dans GitHub à ce stade. Leur publication et leur contrôle de provenance restent à effectuer.
+Les deux originaux n'ont pas encore été copiés individuellement dans GitHub. Leur provenance, leur contenu et leur portée ont toutefois été contrôlés et synthétisés dans le [rapprochement ARB-01 / A-JUR-01 / PT-13 avec les décisions PO courantes](RAPPROCHEMENT_ARB01_AJUR01_PT13_ET_DECISIONS_PO_20261130.md). Les tailles et SHA-256 des originaux y sont consignées. La synthèse ne remplace pas les originaux.
 
 ---
 Aucune recommandation technique, étude ou synthèse d'architecture ne vaut décision PO, validation réglementaire ou autorisation de développement.
