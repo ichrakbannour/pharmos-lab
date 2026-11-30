@@ -123,3 +123,36 @@ La recherche complémentaire invalide le constat antérieur d'absence d'avenants
 Ces quatre références ne permettent pas, à elles seules, de déclarer la convention consolidée en vigueur au 30/11/2026. Il faut reconstituer les dispositions modifiées, les dates d'effet, les clauses de durée/reconduction, les éventuelles suspensions/renonciations individuelles et la situation opérationnelle communiquée par la CNAM. L'annonce syndicale de suspension au 01/11/2026 demeure distincte d'un acte CNAM ou d'une modification conventionnelle formelle.
 
 **Règle produit inchangée :** option B ; CNAM/mutuelles hors V1 ; aucun flux tiers payant activé. R23–R33 restent ouverts.
+
+
+## 9. Avenant n°7 signé le 15/01/2026 — prorogation et actualisation de la situation 2026
+
+Une pièce contractuelle supplémentaire, déterminante, a été retrouvée sur le site officiel du SPOT : [Avenant n°7 — PDF signé du 15/01/2026](https://spot.tn/media/articles/Avenant%20N7-15-01-2026.pdf), présenté sur [la page SPOT publiée le 16/01/2026](https://spot.tn/?id=1288&mayor=articles).
+
+Le PDF de deux pages porte le titre « Convention sectorielle des pharmaciens d'officine — Avenant n°7 ». La page 1 identifie les deux parties (CNAM et SPOT). La page 2 comporte les signatures/cachets des deux parties et trois dispositions :
+- **Article 1 :** principe de règlement des factures « premier déposé – premier payé », avec dérogation exceptionnelle accordée par le représentant des pharmaciens signataire.
+- **Article 2 :** engagement de la CNAM d'harmoniser les délais de traitement et d'instruction des factures des demandes d'accord préalable, APCI et maladies ordinaires, sans distinction de délai ou de traitement.
+- **Article 3 :** prorogation de la convention sectorielle du 14/02/2019 pour une durée d'une année à compter du 15/01/2026.
+
+**Niveau de preuve :** copie contractuelle signée publiée par l'organisation professionnelle signataire ; pièce beaucoup plus probante qu'une annonce médiatique. Aucune publication JORT ni arrêté ministériel d'approbation de cet avenant n'a été identifiée dans les sources consultées. L'authenticité du fichier et le pouvoir des signataires doivent être confirmés directement par CNAM/SPOT. Les avenants n°5 et n°6 ne sont pas retrouvés dans les pièces examinées ; leur absence du dépôt ne prouve pas leur inexistence.
+
+**Conséquence juridique à ne pas surinterpréter :** l'article 3 est une prorogation explicite d'un an à compter du 15/01/2026. La date d'échéance exacte, la continuité sur la période du 01 au 14/01/2026, l'articulation avec les avenants n°5 et n°6, les éventuels actes d'approbation et le statut individuel des pharmacies restent à confirmer. Ne pas traiter la seule copie SPOT comme une consolidation juridique complète.
+
+### Événements opérationnels postérieurs
+
+- La TAP rapporte l'annonce du SPOT du 30/10/2026 de suspendre le tiers payant à compter du 01/11/2026 : [TAP, 30/10/2026](https://www.tap.info.tn/fr/Portail-Titres-de-l-actualit%C3%A9/20749684-le-syndicat-des).
+- Webdo rapporte le 05/11/2026 une déclaration du ministre des Affaires sociales devant une commission parlementaire, annonçant la suspension des versements aux pharmacies jusqu'à la reprise du tiers payant : [Webdo, 05/11/2026](https://www.webdo.tn/fr/actualite/national/tiers-payant-le-gouvernement-bloque-a-son-tour-les-paiements-aux-pharmacies-privees/406688/).
+- Le 06/11/2026, le SPOT a rappelé ses prétentions contractuelles et le délai de paiement de 14 jours, tandis que le CNOPT a demandé confirmation des propos ministériels rapportés : [Mosaïque FM](https://www.mosaiquefm.net/fr/national-tunisie/1535971/spot-la-cnam-tenue-de-payer-les-pharmaciens-sous-14-jours) ; [Business News](https://businessnews.com.tn/2026/11/05/pharmaciens-la-menace-dun-gel-des-paiements-par-la-cnam-accentue-les-tensions/1427431/).
+
+Ces informations de presse décrivent un conflit opérationnel et des déclarations attribuées ; elles ne remplacent pas la notification officielle CNAM/Ministère. Il faut distinguer : (a) durée contractuelle prorogée par avenant n°7 ; (b) suspension du tiers payant annoncée par le SPOT ; (c) gel des paiements rapporté comme instruction ministérielle. Aucun de ces éléments ne suffit seul à qualifier la résiliation de la convention ou les modalités de remboursement des assurés.
+
+### Demandes de pièces complémentaires
+
+1. Avenants n°5 et n°6, originaux signés, arrêtés d'approbation et publications JORT éventuelles.
+2. Confirmation écrite CNAM/SPOT de l'authenticité et de la date d'effet de l'avenant n°7, qualité des signataires, approbation requise et date d'échéance.
+3. Version consolidée de la convention 2019 avec avenants 1 à 7 et éventuels actes intermédiaires/postérieurs.
+4. Décision/notification écrite de suspension du tiers payant au 01/11/2026 et conditions de reprise.
+5. Décision écrite de suspension des versements annoncée le 05/11/2026, auteur, base juridique, champ, recours et traitement des créances antérieures.
+6. Procédure officielle de remboursement assuré actuellement applicable, avec formulaires, pièces, délais, canal, accusé de dépôt et recours.
+
+**Statut et garde-fou produit :** R23–R33 restent ouverts. Option B inchangée : CNAM/mutuelles hors V1 ; aucun flux tiers payant activé. Cet avenant ne constitue ni une autorisation d'intégration ni un GO technique.
