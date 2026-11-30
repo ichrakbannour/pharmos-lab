@@ -207,3 +207,12 @@ Ces opérations sont éditoriales uniquement. Aucun rôle, permission, conventio
 
 
 **Contrôle des liens internes :** huit fichiers affectés par les corrections DOC-XR ont été vérifiés ; aucun lien interne cassé confirmé dans ce périmètre. Ce contrôle ciblé ne constitue pas un audit de tous les liens du dépôt.
+
+
+## Réconciliation conception v1.2.16 — 30/11/2026
+
+- Livrable : [réconciliation du dossier maître v1.2.16](RECONCILIATION_CONCEPTION_V1_2_16_ARCHIVE_DEPOT_20261130.md).
+- Source v1.2.16 authentifiée dans l'archive du 27/11 (SHA-256 `0649386a…d1cdb2d9`, 1 800 lignes) ; copie GitHub courante v1.2.1 (blob `ebed00ed…c52c78f9`).
+- La correction v1.2.16 par rapport à v1.2.15 est seulement documentaire (titre/pied de page). En revanche, la v1.2.15 contient les harmonisations PO v1.2.5–v1.2.15 : §6.10 autorisations, §9.3 ventes hors stock/réservations avec avance, §8.3/§9.5/§9.6 finance, QPF-11 à QPF-24 et arbitrage D40.
+- Anomalie interne §18 : compteurs historiques 16/63 subsistent à côté de la mise à jour 17/62 ; 69 décisions non arbitrées selon la note v1.2.13. La matrice PO v1.3.5 et les décisions postérieures priment.
+- **Décision d'audit :** aucune copie maître écrasée ; v1.2.16 non promue car antérieure aux décisions PO des 20–30/11 (gouvernance titulaire, TVA, option B tiers payant, stock P83–P91). Réconciliation ciblée requise. Aucun statut D/R/ARB/PT/QPF/HAR/VEF, test ou GO technique modifié.
