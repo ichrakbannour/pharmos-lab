@@ -249,3 +249,12 @@ Ces opérations sont éditoriales uniquement. Aucun rôle, permission, conventio
 - A-PRO-20 reste à compléter par une attribution nominative des rôles P0 ; la qualification de Genspark comme exécutant documentaire ne lui confère aucune autorité d'approbation ou d'exécution technique.
 - La décision PO du 20/11 prévaut pour le titulaire, le remplaçant et les permissions de correction/annulation ; les noms et découpages techniques restent ouverts. Le plan v1.3.2 du 04/11 est une baseline historique, le tableau du 30/11 reste le suivi courant.
 - **GO P0 non autorisé** : aucune C-01 ni attribution A-PRO-20 n'est réputée satisfaite. Aucun statut D/R/ARB/PT/QPF/HAR/VEF, test, GO ou droit technique modifié.
+
+
+## Dépendances des actions P0 / architecture — 30/11/2026
+
+- Livrable : [croisement des dépendances P0, PT-13, ARB-01 et Lot 0](CROISEMENT_DEPENDANCES_ACTIONS_P0_ARCHITECTURE_LOTS_20261130.md).
+- Chaîne vérifiée : A-PRO-01 / A-PRO-02 / A-PRO-20 → A-TEC-02 → prototypes et PT-13 → A-JUR-01 + rapport PT-13 → A-PRO-15 (ARB-01) → A-PRO-21 (architecture) → Lot 0.
+- Point à clarifier avant clôture d'A-PRO-20 : répartition nominative et séparation des fonctions rédaction, approbation, relecture et contrôle qualité dans A-TEC-02 / C-04.
+- A-PRO-24 (P2) n'est pas un prérequis d'ouverture P0 ; A-JUR-01 ne bloque pas P0 ni la clôture documentaire de PT-13, mais reste obligatoire avant ARB-01 ; PT-07 reste requis avant Lot 0, sans bloquer la clôture documentaire de PT-13.
+- Aucune action n'est réputée exécutée ; GO P0 non autorisé ; aucun statut D/R/ARB/PT/QPF/HAR/VEF modifié.
