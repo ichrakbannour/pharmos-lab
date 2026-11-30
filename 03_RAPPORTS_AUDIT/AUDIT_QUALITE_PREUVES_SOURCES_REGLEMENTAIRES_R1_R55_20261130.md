@@ -245,3 +245,13 @@ La traduction indique : (i) art. 92, durée initiale jusqu'au 31/01/2020 et reco
 
 **Conséquence probatoire :** le statut de la relation CNAM–SPOT, la suspension collective annoncée en 2026 et la situation d'adhésion de chaque pharmacie sont trois niveaux distincts. Pour les créances historiques, obtenir les accusés de réception des renonciations individuelles, leurs dates d'effet, les états de factures antérieures et les actes ou avenants postérieurs susceptibles de modifier les articles cités. Cette lecture ne clôt aucun R et ne prouve pas le règlement effectif des créances.
 
+
+
+
+## 13. Délai de paiement CNAM : conflit documentaire 14/60 jours à instruire
+
+La traduction française informative du JORT n°34/2019 indique à l'article 40 un paiement CNAM sous 14 jours ouvrables à compter de la réception du décompte, avec une prolongation transitoire maximale à 80 jours uniquement jusqu'au 31/12/2019. L'article 53 impose au pharmacien de transmettre son décompte sous 60 jours après la dernière dispensation ; ce délai de dépôt ne doit pas être confondu avec le délai de paiement de la caisse.
+
+Des articles de décembre 2024 rapportent que le SPOT attribuait à l'avenant n°5/2024 une prolongation du délai maximum de paiement à 60 jours. En novembre 2026, le SPOT a publiquement réaffirmé un délai de 14 jours. L'avenant n°7 lu dans cette passe ne fixe pas de délai numérique de paiement : ses articles 1–2 portent sur l'ordre de règlement et l'harmonisation des délais de traitement.
+
+La contradiction ne peut être résolue sans les originaux intégraux des avenants n°5 et n°6, leurs éventuelles approbations et une confirmation écrite CNAM. Ne pas encoder 14 ou 60 jours comme règle actuelle dans PHARM'OS. Le texte arabe du JORT et les versions arabes des avenants doivent être contrôlés avant qualification juridique.
