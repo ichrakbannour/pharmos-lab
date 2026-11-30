@@ -205,3 +205,8 @@ Les dossiers R50 et R52–R55 ont été complétés après vérification des for
 ### Inventaire de baseline — sources maîtresses archive vs dépôt (30/11/2026)
 
 - [Inventaire de baseline des sources maîtresses](ADDENDUM_BASELINE_SOURCES_MAITRES_ARCHIVE_VS_DEPOT_20261130.md) — comparaison des versions, tailles, lignes et empreintes de l'archive complète avec les copies GitHub. Écarts confirmés : conception v1.2.16 et registre d'actions v1.3.11 absents du dépôt ; matrice PO v1.3.5 du dépôt postérieure à la v1.3.3 d'archive ; EXT02/EXT03/EXT05/EXT06 à réconcilier section par section ; EXT04 du dépôt enrichie par l'option B ; R1–R55 même version annoncée mais copie normalisée. Aucune source n'est substituée automatiquement.
+
+
+### Réconciliation détaillée EXT03 / EXT06 avec la baseline et la matrice PO (30/11/2026)
+
+- [Réconciliation détaillée EXT03–EXT06](RECONCILIATION_DETAILLEE_EXT03_EXT06_BASELINE_VS_DEPOT_20261130.md) — cartographie des grands blocs, des arbitrages D27–D86 et des écarts de métadonnées ; distingue les éléments présents, les décisions PO qui prévalent, les scénarios non testés et les comparaisons intégrales restant à reproduire. Aucun statut D ni point R modifié.
