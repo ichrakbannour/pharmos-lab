@@ -112,3 +112,13 @@ Cette cartographie ne modifie aucun statut D ou R, ne crée aucune décision PO,
 - Le manifeste des rapports d'exécution consigne les tailles, dates et SHA-256 de P66, P69–P88 (liste non continue), P81-DOC et du dossier support P78.
 - Le triage automatisé a identifié des éléments nécessitant une revue manuelle : chemins locaux, IP, références aux mots de passe/accès, variables d'environnement et jetons. P76 comporte une description d'empreintes courtes d'un jeton et d'une lecture de variable d'environnement ; P77/P78 portent sur l'identité Genspark et les accès. Aucun rapport n'est déclaré publiable sans revue manuelle ; les originaux restent dans l'archive, sans publication brute.
 - Le rapport P76 n'est pas qualifié de fuite avérée : il est placé en quarantaine de revue renforcée avant toute copie publique.
+
+## 9. Cartographie des traitements de données de santé — ajout du 30/11/2026
+
+Deux livrables documentaires complètent désormais le domaine INPDP :
+- [Cartographie documentaire des traitements de données de santé PHARM’OS](CARTOGRAPHIE_DOCUMENTAIRE_TRAITEMENTS_DONNEES_SANTE_PHARMOS_20261130.md) : catégories de données, modules M07/M17/M18, finalités, destinataires, stockage projeté, conservation, accès support, IA et lacunes de preuve. Le stockage R2 des scans, les régions SaaS, les sauvegardes et les accès distants restent non vérifiés.
+- [Addendum correctif de la décision INPDP n°4/2018](ADDENDUM_DECISION_INPDP_N4_2018_DONNEES_SANTE_HEBERGEMENT_20261130.md) : texte arabe du recueil, pages imprimées 52–60 ; champ officinal explicite, autorisation préalable, sécurité dès la conception, étude d'impact, audit de sécurité, chargé de protection des données, hébergement tunisien qualifié/agréé, contrat approuvé, consentement, communications et transferts.
+
+Le complément hébergement inclut également le contrôle de la page officielle Ressources de l'INPDP : aucun cahier des charges conjoint ni registre d'hébergeurs qualifiés n'y est listé comme ressource distincte. Cette observation ne prouve pas l'inexistence des pièces ou des agréments.
+
+Aucun audit technique, formulaire, contact externe, choix d'architecture ou validation de conformité n'a été réalisé. La cartographie décrit uniquement la conception documentaire.
