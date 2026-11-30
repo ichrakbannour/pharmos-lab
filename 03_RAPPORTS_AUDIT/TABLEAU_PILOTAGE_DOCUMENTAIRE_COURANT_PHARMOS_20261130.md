@@ -180,3 +180,16 @@ Voir l'[inventaire de baseline](ADDENDUM_BASELINE_SOURCES_MAITRES_ARCHIVE_VS_DEP
 - D74 : `stock.return.decide` reste hors attribution par rôle et exige un octroi individuel explicite.
 - Réserve documentaire : EXT05 §5.2 affiche une matrice par rôle pour des permissions de vente/retour encore proposées. Cette matrice ne doit pas être interprétée comme active ni importée dans `role_permissions`. Clarification éditoriale recommandée, sans modifier les droits.
 - `finance.operations.correct`, `cash.accounting_day.close` et les codes finaux de correction/annulation restent non créés ou non arbitrés selon leurs dossiers. Aucun statut D/R/ARB/QPF/HAR/VEF modifié.
+
+
+## 8. Contrôle des renvois conception / extensions (30/11/2026)
+
+Le [contrôle des renvois conception / EXT02–EXT06](CONTROLE_RENVOIS_CONCEPTION_EXT02_EXT06_20261130.md) confirme que la lecture métier courante est cohérente lorsque les décisions PO, la matrice v1.3.5 et les addenda sont appliqués ensemble, mais relève des renvois et copies historiques susceptibles d'induire en erreur :
+
+- EXT04 et EXT05 renvoient encore dans leurs en-têtes au dossier v1.1, alors que le README de conception identifie v1.2.1 comme dossier consolidé courant.
+- EXT03 est publiée sous version 1.0, tandis que sa source v1.1 et son addendum de réconciliation doivent être consultés pour les évolutions documentaires.
+- EXT06 conserve deux copies de générations différentes ; la copie `(1)` et l'addendum source v1.1.6/matrice PO v1.3.5 forment la lecture courante, l'ancienne v1.1 restant historique.
+- Le §9.3 de v1.2.1 et les tableaux/workflows EXT04 contiennent des formulations historiques de tiers payant neutralisées par les addenda option B ; CNAM/mutuelles restent hors V1.
+- La réserve sur EXT05 §5.2 (matrice indicative non arbitrée/non activée) demeure à neutraliser éditorialement ; aucune permission ne doit être créée sur cette base.
+
+**Suivi documentaire DOC-XR-01 à DOC-XR-05 :** actions éditoriales identifiées, sans arbitrage PO nouveau. Aucun statut R/PD/ARB/PT/HAR/QPF/VEF modifié ; aucune validation technique ou autorisation de développement créée.
