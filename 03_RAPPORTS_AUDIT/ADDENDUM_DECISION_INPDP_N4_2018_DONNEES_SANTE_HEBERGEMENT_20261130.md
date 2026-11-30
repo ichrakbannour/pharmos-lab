@@ -234,3 +234,50 @@ Le document :
 La copie autonome a aussi permis de contrôler les articles 28–35 : articles 28–32 dédiés à la recherche scientifique ; articles 33–35 aux dispositifs électroniques connectés. Ces derniers ne doivent pas être classés comme « recherche » et ne deviennent directement applicables à PHARM’OS que si des données de dispositifs connectés sont effectivement traitées.
 
 **Source primaire institutionnelle complémentaire :** https://mjs.tn/images/pdf/archive/9.pdf.
+
+
+## 11. Contrôle approfondi des articles 8, 13, 14 et 15 sur la copie ministérielle — 30/11/2026
+
+L'ouverture complète de la copie autonome du Ministère de la Justice (PDF de 19 pages, décision arabe aux pages PDF 1–18, pagination imprimée 1–13) permet de préciser plusieurs obligations opérationnelles qui doivent être conservées sans extrapolation.
+
+### Article 8 — demande d'autorisation
+- Chaque traitement de données personnelles de santé est soumis à autorisation préalable INPDP.
+- Le texte indique que la demande peut être présentée par le responsable du traitement, son représentant légal **ou le sous-traitant**, au moyen du formulaire dédié et accompagnée des justificatifs.
+- L'INPDP prévoit un guide de procédure établi en coordination avec les services et structures du ministère de la Santé.
+- La décision doit être motivée ; le délai d'un mois est interrompu si des précisions ou pièces supplémentaires sont demandées.
+
+**Conséquence PHARM’OS :** ne pas supposer que seul l'éditeur ou seul le pharmacien doit déposer. Identifier le responsable pour chaque traitement et confirmer avec l'INPDP la répartition des dossiers entre chaque pharmacie, l'éditeur et les éventuels sous-traitants. La possibilité pour un sous-traitant de déposer ne transfère pas automatiquement la responsabilité juridique du responsable.
+
+### Article 13 — sécurité, traçabilité et modifications du système
+Le texte arabe énumère notamment :
+- protection contre l'accès, la copie, la modification, le transfert ou la destruction par des personnes non autorisées ;
+- interdiction d'introduire une modification au système de traitement sans obtenir l'autorisation de l'INPDP ;
+- contrôle de l'utilisation du système par les seules personnes autorisées ;
+- protection des données lors des transmissions et transferts ;
+- dispositif permettant de vérifier a posteriori l'identité des personnes ayant accédé au système, les données introduites et la date des opérations ;
+- sauvegardes sécurisées ;
+- vérification des mises à jour, suppressions et communications et mesures spécifiques de contrôle des données et bases.
+
+**Point bloquant à clarifier avant toute évolution de PHARM’OS :** la formulation relative à toute modification du système de traitement est large. Il faut demander à l'INPDP si elle vise les changements substantiels du traitement (finalités, catégories, destinataires, architecture, sous-traitants, lieux, mesures) ou également les correctifs, mises à jour de sécurité, maintenance, évolutions fonctionnelles et changements de version. Aucun périmètre d'exemption n'est présumé. En attendant une réponse écrite, le rapport ne traduit pas cette clause en interdiction opérationnelle universelle de toute maintenance ; il la marque comme condition préalable de qualification et de gouvernance des changements.
+
+### Article 14 — audit et cahier des charges conjoint
+- Le système de traitement doit faire l'objet d'un audit de sécurité informatique dans les cas visés par l'article 13 ; une copie du rapport d'audit est jointe à la demande d'autorisation.
+- Les règles de protection sont fixées par un cahier des charges adopté par décision conjointe de l'INPDP, de l'Agence nationale de la sécurité informatique et de l'Instance nationale d'accréditation dans le domaine de la santé.
+- Le texte prévoit une révision périodique des règles et un système d'audit interne permettant de tracer tous les accès aux bases et leurs mises à jour, avec identification des personnes ayant réalisé ces opérations.
+
+Le cahier des charges n'a pas été localisé dans les sources publiques institutionnelles consultées. Il demeure nécessaire d'obtenir sa référence, sa version, sa date d'entrée en vigueur, ses éventuelles révisions et son champ exact.
+
+### Article 15 — chargé de protection des données
+Chaque structure responsable du traitement doit désigner un chargé de protection des données, notifier sa nomination à l'INPDP et la publier. Le texte lui confie notamment le registre des opérations, la réception des demandes d'accès, l'organisation des activités internes, un programme d'amélioration, un rapport annuel transmis électroniquement à l'INPDP et publié sur le site de la structure. Des moyens humains et matériels doivent lui être fournis.
+
+**Conséquence PHARM’OS :** le rôle de titulaire de pharmacie, le rôle de Super Admin APEX et le rôle de DPO/chargé de protection sont trois fonctions distinctes. Ne pas les assimiler. Il faut identifier chaque structure juridiquement responsable et vérifier la désignation attendue pour chacune, sans désigner un responsable par hypothèse.
+
+### Questions complémentaires à faire confirmer par écrit
+1. Quelle est la portée exacte de l'autorisation de modification du système de traitement prévue à l'article 13, notamment pour patchs de sécurité, maintenance, mises à jour et évolutions logicielles ?
+2. Un dossier d'autorisation unique peut-il couvrir le logiciel commun PHARM’OS et les traitements de plusieurs pharmacies, ou faut-il des demandes distinctes par responsable/pharmacie et par périmètre ?
+3. Quelles pièces techniques doivent être produites par l'éditeur/sous-traitant et par chaque responsable de traitement ?
+4. Quelle est la référence et la version du cahier des charges conjoint de l'article 14 ? Existe-t-il une procédure ou une liste publique des hébergeurs qualifiés/agréés ?
+5. L'audit informatique de l'article 14 doit-il être réalisé pour chaque pharmacie, chaque instance SaaS, chaque version majeure, chaque hébergeur ou selon une autre unité ?
+6. Les obligations de désignation et publication du chargé de protection de l'article 15 s'appliquent-elles séparément à chaque pharmacie responsable, à l'éditeur ou aux deux selon leurs traitements propres ?
+
+**État :** ces questions ne sont pas envoyées. Aucun audit technique, changement de système, correctif, mise à jour, demande INPDP ou contact externe n'a été exécuté dans le cadre de ce travail documentaire.
