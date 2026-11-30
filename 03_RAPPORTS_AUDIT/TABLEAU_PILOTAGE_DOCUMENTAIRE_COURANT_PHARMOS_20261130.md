@@ -171,3 +171,12 @@ Voir l'[inventaire de baseline](ADDENDUM_BASELINE_SOURCES_MAITRES_ARCHIVE_VS_DEP
 - EXT05 : 11 sections principales présentes ; §4.9.1–§4.9.5 intègre les compléments PO. D61/D66 caduques ; D74/D75 et décision PO du 20/11 prévalent. `finance.operations.correct` reste proposée, non créée.
 - Compteurs actuels des copies : EXT02 872 lignes ; EXT05 864 lignes. Les compteurs 805/826 dans les rapports du 29/11 décrivent un état antérieur et restent historiques.
 - La concordance structurelle et métier des écarts déjà identifiés est documentée ; aucune comparaison caractère par caractère n’est revendiquée. Aucun statut D/R/ARB/PT/QPF/HAR/VEF, aucun test ni GO technique modifié.
+
+
+## Contrôle transversal des permissions EXT02 / EXT05 / EXT06 — 30/11/2026
+
+- Livrable : [contrôle transversal des permissions](CONTROLE_TRANSVERSAL_PERMISSIONS_EXT02_EXT05_EXT06_20261130.md).
+- Cohérence générale confirmée entre EXT02 §1.2, EXT05 §5.3 et EXT06 §4.1/GV2–GV13 : rôle, octroi individuel, délégation, conditions cumulatives, contrôle serveur et administrateur unique.
+- D74 : `stock.return.decide` reste hors attribution par rôle et exige un octroi individuel explicite.
+- Réserve documentaire : EXT05 §5.2 affiche une matrice par rôle pour des permissions de vente/retour encore proposées. Cette matrice ne doit pas être interprétée comme active ni importée dans `role_permissions`. Clarification éditoriale recommandée, sans modifier les droits.
+- `finance.operations.correct`, `cash.accounting_day.close` et les codes finaux de correction/annulation restent non créés ou non arbitrés selon leurs dossiers. Aucun statut D/R/ARB/QPF/HAR/VEF modifié.
