@@ -210,3 +210,8 @@ Les dossiers R50 et R52–R55 ont été complétés après vérification des for
 ### Réconciliation détaillée EXT03 / EXT06 avec la baseline et la matrice PO (30/11/2026)
 
 - [Réconciliation détaillée EXT03–EXT06](RECONCILIATION_DETAILLEE_EXT03_EXT06_BASELINE_VS_DEPOT_20261130.md) — cartographie des grands blocs, des arbitrages D27–D86 et des écarts de métadonnées ; distingue les éléments présents, les décisions PO qui prévalent, les scénarios non testés et les comparaisons intégrales restant à reproduire. Aucun statut D ni point R modifié.
+
+
+### Vérification de concordance EXT02 / EXT05 après intégrations PO (30/11/2026)
+
+- [Vérification de concordance EXT02–EXT05](VERIFICATION_CONCORDANCE_EXT02_EXT05_ARCHIVE_DEPOT_20261130.md) — contrôle de la couverture des 13 sections EXT02 et des 11 sections EXT05, intégration des décisions QPF/alertes et des compléments PO §4.9, correction des compteurs courants (872/864 lignes) et maintien des réserves QPF/HAR/R/VEF. Aucun statut ni GO technique modifié.
