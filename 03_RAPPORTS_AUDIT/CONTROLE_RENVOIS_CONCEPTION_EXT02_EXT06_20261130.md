@@ -109,3 +109,15 @@ Les DOC-XR-01, DOC-XR-02, DOC-XR-03 et DOC-XR-05 sont réalisés. DOC-XR-04 est 
 Huit fichiers touchés par les corrections (README conception, README extensions, EXT04, EXT05, EXT06 courante, rapport de contrôle, README audits et tableau de pilotage) ont fait l'objet d'un contrôle des liens Markdown relatifs. Les chemins ont été normalisés et les sous-répertoires d'archives vérifiés séparément.
 
 **Résultat : aucun lien interne cassé confirmé dans le périmètre contrôlé.** Un lien vers la matrice archivée v1.2.1, initialement signalé par le contrôle automatique, a été vérifié dans le sous-répertoire réel et existe. Les références EXT06 contenant des parenthèses dans le nom du fichier sont des liens Markdown équilibrés ; les marqueurs `${dossier}` figurant dans le tableau de pilotage sont des modèles littéraux, pas des destinations de navigation. Ce contrôle ciblé ne vaut pas audit exhaustif de tous les liens des 155+ fichiers du dépôt.
+
+
+## 8. Clarifications éditoriales complémentaires — matrices EXT03 / EXT04 (30/11/2026)
+
+Le contrôle direct des copies de consultation a révélé deux risques de lecture qui n'étaient pas neutralisés par les addenda existants :
+
+- **EXT03 §5.2** portait encore le titre « Matrice par rôle (valeurs par défaut) » alors que le bloc D27–D43 de la matrice PO v1.3.6 ne compte que D37 et D40 arbitrées ; les autres décisions restent proposées ou à réexaminer. Le titre a été remplacé par « Matrice indicative proposée — non arbitrée et non activée » et une réserve précise a été ajoutée : les coches ne sont ni des droits effectifs, ni une configuration par défaut, ni une approbation PO.
+- **EXT04 §5.2** comportait deux titres identiques successifs pour la même matrice indicative. Le doublon a été supprimé ; la réserve existante (matrice non arbitrée/non activée, D45–D58 proposées, CNAM/mutuelles exclues de V1) est conservée.
+
+Le README EXTENSIONS indexe ces deux clarifications. Les changements sont éditoriaux : aucun code de permission, rôle, droit, décision D, point R, convention ou flux n'a été créé, activé ou modifié.
+
+**Contrôle de limite :** les matrices EXT03/EXT04 demeurent des propositions de conception. Les statuts D37/D40 ne sont pas étendus aux autres lignes du bloc. Aucun test d'autorisation n'a été exécuté et aucune implémentation n'est affirmée.
