@@ -91,12 +91,12 @@ Le contrôle direct du JORT n°34 du 26 avril 2019 apporte une précision déter
 - **L'article 93** prévoit des concertations en vue d'élaborer un avenant permettant sa reconduction avant le 31/12/2019.
 - L'article 98 indique que cette convention abroge et remplace celle du 26 avril 2007 et ses avenants 1 et 2.
 
-**Conséquence de preuve :** le JORT 2019 établit le contenu de la convention initiale et son échéance contractuelle écrite. Dans les pièces examinées pour le présent audit, aucun avenant de reconduction couvrant la période postérieure au 31/01/2020 n'a été retrouvé. Il serait donc inexact de présenter la convention 2019 comme preuve suffisante d'un conventionnement encore en vigueur au 30/11/2026.
+**Rectification importante du 30/11/2026 :** la recherche complémentaire a retrouvé les références d'approbation des avenants n°1 à n°4 postérieurs à 2019. La phrase « aucun avenant de reconduction couvrant la période postérieure au 31/01/2020 n'a été retrouvé » est annulée. Les avenants repérés sont : n°1 (arrêté 22/05/2020, JORT n°48), n°2 (arrêté 12/02/2021, JORT n°17), n°3 (arrêté 17/01/2022, JORT n°9), n°4 (arrêté 12/09/2023, JORT n°107). Les références de publication sont identifiées, mais l'intégralité des textes arabes officiels, annexes signées, dates d'effet et éventuelles clauses de durée n'est pas encore vérifiée/archivée.
 
-**Formulation de suivi corrigée :** « Convention sectorielle initiale approuvée et publiée en 2019, avec échéance au 31/01/2020 selon son article 92 ; reconduction ultérieure et situation contractuelle au 30/11/2026 non établies dans le dossier documentaire consulté. »
+**Formulation de suivi corrigée :** « Convention sectorielle de base approuvée en 2019 ; avenants 1 à 4 repérés pour 2020–2023 ; consolidation des dispositions applicables et statut contractuel/opérationnel au 30/11/2026 non établis. »
 
 Cette constatation ne permet pas, à elle seule, de conclure à l'absence de tout accord ultérieur, à la nullité d'un avenant non retrouvé, ni à la situation individuelle de chaque officine. Il faut obtenir de la CNAM et/ou du ministère chargé de la sécurité sociale :
-1. le ou les avenants de reconduction, de prorogation ou de remplacement postérieurs à 2019, avec dates d'effet ;
+1. les textes arabes JORT intégraux et annexes signées des avenants 1 à 4, leurs dates d'effet, puis tout avenant ultérieur ou acte de remplacement ;
 2. la confirmation écrite de la convention sectorielle applicable au 30/11/2026 ;
 3. les actes ou notifications qui encadrent la suspension opérationnelle annoncée au 01/11/2026 ;
 4. la procédure officielle de remboursement assuré éventuellement applicable depuis cette date.
@@ -104,3 +104,19 @@ Cette constatation ne permet pas, à elle seule, de conclure à l'absence de tou
 **Statut :** R23 reste **OUVERT**. R24, R25, R27, R29, R30, R31 et R32 restent **OUVERTS**. Option B reste inchangée : aucun tiers payant CNAM/mutuelles activé ou autorisé pour V1. La présente correction documentaire n'est pas un avis juridique.
 
 **Source primaire contrôlée :** JORT n°34 du 26 avril 2019, arrêté d'approbation et convention sectorielle des pharmaciens d'officine, notamment articles 92, 93 et 98, pages 1281–1298. Le PDF français porte la mention « traduction française pour information » ; le texte arabe officiel demeure à contrôler pour toute interprétation juridique définitive.
+
+
+## 8. Rectification documentaire — avenants 1 à 4 retrouvés (30/11/2026)
+
+La recherche complémentaire invalide le constat antérieur d'absence d'avenants postérieurs à 2019. Les références suivantes sont maintenant repérées :
+
+| Avenant | Signature / arrêté d'approbation | Publication JORT repérée | Niveau de vérification actuel | Action restante |
+|---|---|---|---|---|
+| n°1 | conclu le 06/04/2020 ; arrêté du 22/05/2020 | n°48 du 28/05/2020 | arrêté repéré via transcription/notice du JORT ; texte intégral arabe à archiver | obtenir PDF officiel arabe, avenant annexé, date d'effet et clauses modifiées |
+| n°2 | conclu le 24/12/2020 ; arrêté du 12/02/2021 | n°17 du 16/02/2021 | copie PDF JORT retrouvée via miroir documentaire, pas encore archivée depuis portail officiel | récupérer PDF JORT officiel, contrôler texte arabe et annexe |
+| n°3 | avenant signé le 27/12/2021 ; arrêté du 17/01/2022 | n°9 du 21/01/2022 | notice de publication retrouvée ; texte arabe primaire à archiver | récupérer JORT n°9, arrêté et avenant complet |
+| n°4 | arrêté du 12/09/2023 | n°107 du 19/09/2023 | notice informative retrouvée ; texte arabe primaire à archiver | récupérer JORT n°107, arrêté et avenant complet |
+
+Ces quatre références ne permettent pas, à elles seules, de déclarer la convention consolidée en vigueur au 30/11/2026. Il faut reconstituer les dispositions modifiées, les dates d'effet, les clauses de durée/reconduction, les éventuelles suspensions/renonciations individuelles et la situation opérationnelle communiquée par la CNAM. L'annonce syndicale de suspension au 01/11/2026 demeure distincte d'un acte CNAM ou d'une modification conventionnelle formelle.
+
+**Règle produit inchangée :** option B ; CNAM/mutuelles hors V1 ; aucun flux tiers payant activé. R23–R33 restent ouverts.
