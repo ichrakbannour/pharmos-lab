@@ -291,3 +291,37 @@ Les pages d'archives SPOT qui listent les avenants n°5 et n°6 ont également �
 5. Les demandes de pièces originales à CNAM/SPOT/ministère restent à préparer ; aucun courrier n'est envoyé et aucun contact externe n'est engagé.
 
 **Statut inchangé :** R23–R33 restent ouverts ; Option B inchangée ; aucun flux CNAM/mutuelle activé ou autorisé V1 ; aucun GO, changement de statut, développement ou opération technique n'est déclenché par cette recherche.
+
+
+## 14. Recherche complémentaire du 30/11/2026 — contrôle des indexations publiques et absence persistante des pièces jointes
+
+Une nouvelle passe de recherche web ciblée a confirmé les pages SPOT d'archives et la page d'actualités principale, sans permettre de récupérer les pièces jointes.
+
+### 14.1 Entrées SPOT confirmées
+
+- La page d'archive SPOT `page=6` affiche « Avenant N 5-2024 » daté du 28/12/2023 et une entrée distincte « communique CNAM -28-12-2023 -Avenant N 5 ». La page d'archive est accessible comme résultat public indexé : https://spot.tn/index.php?cat=14&mayor=articles&page=6.
+- La page d'archive SPOT `page=4` affiche « Avenant N 6-2025 » daté du 03/01/2025 : https://spot.tn/index.php?cat=14&mayor=articles&page=4.
+- La page d'actualités SPOT affiche trois publications datées du 02/11/2026 : « Affiche suspension CNAM FR », « Affiche suspension CNAM AR » et « Manuel de procédure pour le tiers payant et Ap » : https://spot.tn/index.php?cat=14&mayor=articles.
+- La page d'accueil SPOT affiche également ces trois titres parmi les publications mises en avant : https://spot.tn/.
+
+### 14.2 Vérifications négatives et limites
+
+Les recherches ciblées sur le domaine SPOT et les titres exacts n'ont pas fait remonter les fichiers joints sous forme d'URL PDF exploitable. L'ouverture directe des pages d'archives a échoué avec une erreur de cache. Le dépôt GitHub ne contient pas de copie des pièces sous les titres recherchés. Aucune URL de fichier n'est donc inférée et aucun document joint n'est déclaré lu.
+
+| Pièce | Métadonnées vérifiées | Fichier joint | Contenu / clauses / portée |
+|---|---|---|---|
+| Avenant n°5 | Entrée SPOT 28/12/2023 et communiqué associé | Non récupéré | Non vérifié |
+| Avenant n°6 | Entrée SPOT 03/01/2025 | Non récupéré | Non vérifié |
+| Affiche suspension FR | Titre et date SPOT 02/11/2026 | Non récupérée | Non vérifié |
+| Affiche suspension AR | Titre et date SPOT 02/11/2026 | Non récupérée | Non vérifié |
+| Manuel tiers payant/AP | Titre et date SPOT 02/11/2026 | Non récupéré | Non vérifié |
+
+### 14.3 Conséquences de gouvernance
+
+1. Les entrées SPOT prouvent que ces publications ont été référencées publiquement par l'organisation professionnelle ; elles ne prouvent pas à elles seules la signature, l'approbation administrative, la force obligatoire ou le contenu des pièces.
+2. Le conflit 14 jours ouvrables / 60 jours reste non résolu. L'allégation de 60 jours attribuée à l'avenant n°5 ne peut pas être traitée comme clause vérifiée.
+3. Le manuel du 02/11/2026 ne peut pas devenir une spécification PHARM'OS tant que son texte, sa version, ses auteurs, son périmètre et son statut ne sont pas contrôlés.
+4. Les affiches FR/AR ne prouvent pas une notification individuelle de la CNAM ou une décision réglementaire de suspension.
+5. Il faut obtenir les fichiers directement auprès du SPOT/CNAM ou de leurs détenteurs autorisés, puis contrôler PDF, métadonnées, signatures, langue, annexes, empreinte SHA-256 et éventuels arrêtés/JORT. Aucune demande n'a été envoyée dans cette mission.
+
+**Statut inchangé :** R23–R33 ouverts ; Option B inchangée ; aucun flux CNAM/mutuelle activé ou autorisé V1 ; aucun délai de paiement encodé ; aucun courrier, contact ou GO.
