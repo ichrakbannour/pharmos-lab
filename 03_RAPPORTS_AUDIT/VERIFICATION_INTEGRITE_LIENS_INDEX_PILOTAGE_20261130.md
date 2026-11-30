@@ -10,8 +10,8 @@
 | Fichier contrôlé | Liens Markdown locaux | Liens manquants |
 |---|---:|---:|
 | README d'audit | 128 | 0 |
-| Tableau de pilotage | 29 | 0 |
-| **Total des occurrences** | **157** | **0** |
+| Tableau de pilotage | 30 | 0 |
+| **Total des occurrences** | **158** | **0** |
 
 Le contrôle a pris en compte les chemins relatifs et les segments URL-encodés (notamment les noms commençant par « TRAÇABILITÉ »). Les quatre chemins accentués qui apparaissaient absents lors d'une première comparaison non décodée ont été vérifiés après décodage URI : les quatre fichiers existent bien. Un second passage après ajout des nouveaux rapports porte le total vérifié à 157 liens, toujours sans cible manquante.
 
@@ -33,4 +33,4 @@ Aucun statut D, R, ARB, PT, QPF, HAR ou VEF n'est modifié. Aucun document maît
 
 ## 4. Couverture de l'index des rapports
 
-Un contrôle complémentaire de l'arbre Git complet de la branche `main` a recensé **124 fichiers Markdown** dans `03_RAPPORTS_AUDIT/` (README exclu). Les 124 sont référencés dans le README : **0 rapport non indexé**. Le contrôle final des liens reste à 128 occurrences dans le README et 29 dans le tableau de pilotage, sans cible manquante.
+Un contrôle complémentaire de l'arbre Git complet de la branche `main` a recensé **124 fichiers Markdown au total** dans `03_RAPPORTS_AUDIT/`, dont le README. Les **123 rapports** (README exclu) sont tous référencés dans le README : **0 rapport non indexé**. Le contrôle final des liens compte 128 occurrences dans le README et 30 dans le tableau de pilotage, soit 158, sans cible manquante.
