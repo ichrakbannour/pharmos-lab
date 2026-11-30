@@ -239,3 +239,8 @@ Les dossiers R50 et R52–R55 ont été complétés après vérification des for
 ### Réconciliation du registre d'actions v1.3.11 — 30/11/2026
 
 - [Réconciliation du registre d'actions v1.3.11 — archive vs dépôt](RECONCILIATION_REGISTRE_ACTIONS_V1_3_11_ARCHIVE_DEPOT_20261130.md) — identifie les annotations A2, DSP/QPF et gouvernance ajoutées à la source du 11/11 ; elles déclarent ne modifier aucun statut ni créer d'action. La v1.3.11 est historique et antérieure aux décisions PO des 20–28/11 ; le tableau de pilotage du 30/11 reste la vue courante.
+
+
+### Vérification du référentiel commun GO P0 (30/11/2026)
+
+- [Identité du référentiel commun RÉF-1 à RÉF-10 dans les quatre livrables v1.3.2](VERIFICATION_IDENTITE_REFERENTIEL_COMMUN_GO_P0_4_LIVRABLES_20261130.md) — blocs comparés caractère par caractère : 20 445 caractères, strictement identiques dans le rapport d'audit, le plan directeur, le registre publié et la synthèse GO P0. Contrôle documentaire uniquement ; aucun GO ni statut modifié.
