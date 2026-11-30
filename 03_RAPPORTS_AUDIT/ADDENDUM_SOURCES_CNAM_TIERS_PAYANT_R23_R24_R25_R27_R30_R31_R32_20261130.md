@@ -325,3 +325,23 @@ Les recherches ciblées sur le domaine SPOT et les titres exacts n'ont pas fait 
 5. Il faut obtenir les fichiers directement auprès du SPOT/CNAM ou de leurs détenteurs autorisés, puis contrôler PDF, métadonnées, signatures, langue, annexes, empreinte SHA-256 et éventuels arrêtés/JORT. Aucune demande n'a été envoyée dans cette mission.
 
 **Statut inchangé :** R23–R33 ouverts ; Option B inchangée ; aucun flux CNAM/mutuelle activé ou autorisé V1 ; aucun délai de paiement encodé ; aucun courrier, contact ou GO.
+
+
+## 15. Source institutionnelle complémentaire — confirmation ministérielle de l'avenant n°4 et durée annoncée (30/11/2026)
+
+Une page du **Ministère tunisien des Affaires sociales**, intitulée « Renouvellement de la convention sectorielle entre la caisse nationale d'assurance maladie et les pharmacies privées », a été retrouvée :
+https://www.social.gov.tn/fr/renouvellement-de-la-convention-sectorielle-entre-la-caisse-nationale-dassurance-maladie-et-les
+
+Le texte indexé indique que la CNAM a annoncé le renouvellement de la convention sectorielle par la signature de l'avenant n°4, « pour une durée d'une année à compter du 31 décembre courant ». Il rappelle également un accord signé le 28 décembre 2021 prolongeant la convention d'une année à compter du 31 décembre 2021, jusqu'au 31 décembre 2022.
+
+**Portée probatoire :**
+- Cette source institutionnelle corrobore l'existence de l'avenant n°4 et l'annonce officielle d'une prorogation annuelle dans le contexte de sa publication.
+- Le texte indexé ne livre pas à lui seul l'intégralité de l'avenant n°4, ses clauses, sa version arabe, ni l'historique complet des renouvellements ultérieurs.
+- La page n'a pas pu être ouverte lors de cette passe (erreur serveur 502) ; le constat repose sur son contenu indexé, à archiver en copie officielle dès que l'accès est rétabli.
+- Elle ne permet pas de déduire le statut de la convention en 2026 ni de résoudre les avenants n°5/n°6 ou la portée de l'avenant n°7.
+
+**Nouvelle action de preuve :** récupérer la copie officielle de cette page et l'arrêté/JORT n°107/2023 relatif à l'avenant n°4, puis les rapprocher du texte arabe signé. Ne pas traiter la durée « une année à compter du 31 décembre courant » comme preuve d'une prorogation au-delà de la période expressément annoncée.
+
+### Distinction additionnelle — publication SPOT n°7
+
+La page SPOT individualisée « Avenant N 7-15-01-2026 » est maintenant retrouvée sous l'URL https://spot.tn/?id=1288&mayor=articles. Elle expose le titre et la date de modification du 16/01/2026 ; le lecteur intégré est référencé comme iframe, mais l'ouverture de la page HTML ne livre pas le contenu du document. La lecture visuelle du PDF direct consignée en §11 demeure la base de l'analyse de son contenu ; la page HTML seule n'ajoute aucune preuve sur l'approbation administrative ou la consolidation de la convention.
