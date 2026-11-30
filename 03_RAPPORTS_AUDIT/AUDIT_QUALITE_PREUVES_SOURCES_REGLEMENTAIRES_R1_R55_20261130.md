@@ -223,3 +223,14 @@ La matrice source-backed v1.1 est publiée sous `MATRICE_PROVENANCE_VEF_01_13_20
 - VEF-13 : avances, crédit, réservation avec avance, traitement comptable/fiscal/juridique et corrections.
 
 **Rectification du constat précédent :** 13/13 définitions canoniques sont maintenant récupérées ; il est inexact de dire que les définitions intégrales restent introuvables. En revanche, les enregistrements sources déclarent explicitement les 13 validations **NON OBTENUES**. La récupération des définitions ne vaut ni avis externe ni conformité. Aucun statut R n'est fermé, aucun interlocuteur n'est désigné par les sources, aucun GO n'est donné.
+
+
+## 11. Contrôle visuel du PDF SPOT de l'avenant n°7 et chronologie contractuelle (30/11/2026)
+
+Le PDF de l'avenant n°7 a été ouvert et ses deux pages inspectées visuellement : [PDF SPOT](https://spot.tn/media/articles/Avenant%20N7-15-01-2026.pdf), [article SPOT daté du 16/01/2026](https://spot.tn/?id=1288&mayor=articles). Le document identifie la CNAM et le SPOT comme parties ; la page 2 porte les signatures/cachets des deux parties et la date du 15/01/2026. Les articles 1 à 3 ont été lus : principe « premier déposé – premier payé » avec dérogation exceptionnelle ; harmonisation des délais de traitement des accords préalables, APCI et maladies ordinaires ; prorogation de la convention du 14/02/2019 pour un an à compter du 15/01/2026.
+
+La Presse du 16/01/2026 rapporte la signature de cet avenant et une reprise annoncée du tiers payant après une réunion à Carthage : https://www.lapresse.tn/2026/01/16/signature-de-lavenant-n7-a-la-convention-entre-les-pharmacies-privees-et-la-cnam/. La TAP rapporte la décision syndicale du 25/10/2025 de ne pas renouveler pour 2026 la convention dans sa forme d'alors : https://www.tap.info.tn/fr/Portail-Titres-de-l-actualit%C3%A9/19381228-le-syndicat-des.
+
+**Qualification A/B/C/D :** copie contractuelle publiée par l'organisation professionnelle signataire et portant signatures/cachets visibles (preuve documentaire contractuelle substantielle) ; corroboration médiatique de la signature. Cela ne démontre pas à lui seul l'approbation administrative/JORT éventuellement requise, l'authenticité indépendante des signatures, le pouvoir des signataires, la consolidation avec les avenants 5 et 6, ni la situation individuelle de chaque officine. La mention « un an à compter du 15/01/2026 » ne doit pas être convertie en date d'échéance exacte sans confirmation de l'autorité compétente.
+
+**Correction de conclusion :** le dossier dispose désormais d'une pièce contractuelle n°7 lue et signée en apparence, avec une clause explicite de prorogation ; il ne doit plus indiquer que le PDF n'a pas été extrait ou que son contenu reste inconnu. En revanche, la chaîne contractuelle complète et son opposabilité consolidée restent à confirmer. R23–R33 demeurent ouverts ; option B inchangée.
