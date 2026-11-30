@@ -432,7 +432,9 @@ La normalisation retire les titres (« Dr », « Pr », « د. »), les accents,
 | `rx.export.prescriber` / `rx.export.patient.request` / `rx.export.patient.approve` | Exports (W6) |
 | `audit.sensitive.read` | Consulter le journal des accès sensibles |
 
-### 5.2 Matrice par rôle (valeurs par défaut)
+### 5.2 Matrice indicative proposée — non arbitrée et non activée
+
+> **Réserve de lecture :** cette matrice provient de la conception EXT03 v1.0/v1.1. Ses coches et libellés de rôle sont indicatifs ; ils ne constituent ni des droits effectifs, ni une configuration par défaut, ni une approbation PO. Dans la matrice D1–D86 v1.3.6, seuls D37 et D40 sont arbitrés dans le bloc D27–D43 ; les autres décisions de ce bloc restent proposées ou à réexaminer. Toute permission nominative ou par rôle doit respecter le moteur EXT02 et les décisions PO courantes. Aucun accès nominatif, export ou consultation hors contexte ne doit être activé sur la seule base de ce tableau.
 
 | Permission | Titulaire | Adjoint | Préparateur | Caissier | Achats/stock | Comptable | Auditeur |
 |---|---|---|---|---|---|---|---|
