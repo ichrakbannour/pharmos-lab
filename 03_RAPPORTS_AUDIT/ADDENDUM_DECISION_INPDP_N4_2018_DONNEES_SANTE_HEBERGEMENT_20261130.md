@@ -15,20 +15,23 @@ Le site de l’INPDP héberge un recueil multilingue intitulé « Recueil de la 
 Source institutionnelle : https://www.inpdp.tn/Receuil_INPDP.pdf  
 Page institutionnelle de présentation des textes : https://www.inpdp.tn/Texte.html
 
-Le recueil est publié sur le domaine officiel de l’INPDP et contient le texte arabe ainsi qu’une version française. Il s’agit d’une publication institutionnelle de compilation ; ce contrôle n’a pas récupéré séparément le procès-verbal original de la décision, une éventuelle publication JORT autonome ni une confirmation de son état juridique actuel au 30/11/2026.
+Le recueil est publié sur le domaine officiel de l’INPDP et contient le texte arabe ainsi qu’une version française. Une seconde copie autonome de la décision complète a ensuite été retrouvée sur le site du Ministère de la Justice tunisien : https://mjs.tn/images/pdf/archive/9.pdf. Cette copie est une source institutionnelle gouvernementale distincte du recueil. Elle reproduit le titre, la date du 5 septembre 2018, les visas, les articles 1 à 35 et les pages numérotées 1 à 13. Le PDF ne présente toutefois pas, dans les éléments textuels consultés, un procès-verbal séparé ou une signature manuscrite vérifiable. Une publication JORT autonome et une confirmation de l'état juridique actuel au 30/11/2026 restent à établir.
 
 ## 2. Dispositions de la décision n° 4 repérées
 
-La décision n° 4 est datée du 5 septembre 2018 et son titre vise expressément les données personnelles relatives à la santé. Dans le recueil, les dispositions pertinentes sont présentées dans les pages imprimées 60 à 62 (pagination du recueil) :
+La décision n° 4 est datée du 5 septembre 2018 et son titre vise expressément les données personnelles relatives à la santé. Dans le recueil, la décision occupe les pages imprimées 52 à 60 ; dans la copie autonome du Ministère de la Justice, elle est paginée de 1 à 13. Les principales dispositions sont :
 
-- **Autorisation préalable :** le traitement des données personnelles relatives à la santé est soumis à l’autorisation préalable de l’INPDP, qui peut différer l’examen jusqu’à consultation de structures spécialisées.
-- **Précautions et conservation :** l’INPDP peut fixer des précautions et procédures de protection ; elle fixe par décision une durée maximale de conservation par domaine, et le maintien au-delà de la durée de traitement n’est possible qu’après anonymisation.
-- **Communication et transfert :** les opérations de communication ou de transfert de données de santé sont interdites sauf autorisation préalable de l’INPDP.
-- **Cas de traitement :** le texte énumère des cas dans lesquels le traitement est possible, notamment par une structure de santé ou du personnel de santé dans le cadre de ses missions, pour des finalités prévues par la loi, ou dans certaines finalités de développement/protection de la santé.
-- **Personnes autorisées :** le traitement est réservé aux médecins, au personnel paramédical exerçant sous leur responsabilité, ou aux personnes soumises au secret professionnel en raison de leur fonction dans le domaine médical.
-- **Hébergement :** le texte français du recueil énonce l’interdiction d’héberger les données personnelles relatives à la santé hors du territoire tunisien. Il prévoit que, si l’hébergement a lieu en Tunisie, l’hébergeur doit être agréé par les structures concernées et respecter les conditions de sécurité des systèmes et réseaux ; l’INPDP fixe par décision le référentiel applicable à cet hébergement.
+- **Articles 1–2 — objet et champ :** la décision vise les traitements de données personnelles de santé par les acteurs publics/privés du secteur sanitaire ; elle nomme expressément les pharmaciens et les pharmacies. L'exception personnelle/familiale est limitée à l'usage sans communication à des tiers.
+- **Articles 3–5 — définitions et protection :** le texte définit notamment responsable, sous-traitant, hébergeur (stockage sans traitement), communication (donner accès ou stocker) et transfert (communication hors Tunisie), ainsi que l'anonymisation et la pseudonymisation. Les données de santé sont sensibles.
+- **Articles 6–9 — finalités, conditions, autorisation et consentement :** finalités admissibles incluant prescription, traitement, vente de médicaments et couverture santé ; sécurité dès la conception, proportionnalité, étude d'impact et démonstration ; autorisation préalable INPDP pour chaque traitement santé. L'article 9 encadre les cas où le traitement peut avoir lieu sans consentement, sous autorisation INPDP ; sinon le consentement libre, exprès, éclairé et traçable est requis. Les finalités publicitaires, marketing et politiques sont interdites.
+- **Articles 10–12 — conservation et anonymisation :** durée raisonnable définie par le responsable selon nature/finalité, information des personnes et notification à l'INPDP ; conservation sans limite possible si anonymisation définitive ; pseudonymisation distincte et réversible, encadrée.
+- **Articles 13–15 — sécurité, audit et gouvernance :** mesures de sécurité et sauvegardes sécurisées, audit informatique et rapport à joindre à la demande d'autorisation, cahier des charges conjoint INPDP/ANSI/INEAS, chargé de protection des données désigné, annoncé à l'INPDP et publié, registre, demandes d'accès, programme d'amélioration et rapport annuel.
+- **Article 16 — hébergement :** hébergement des données de santé hors Tunisie interdit ; en Tunisie, hébergeur qualifié/agréé par décision conjointe, consentement, contrat approuvé par l'INPDP, accès limité, usage limité à l'hébergement, restitution sans copie en cas de cessation et désignation d'un médecin inscrit à l'Ordre chargé de la confidentialité et des décisions d'accès.
+- **Articles 17–22 — communication, transfert et interconnexion :** communication à un tiers soumise en principe au consentement exprès traçable, avec exceptions légales, garanties et limitation de finalité ; droit d'opposition ; transfert à l'étranger soumis en plus à autorisation préalable, destination sur liste adéquate et nécessité du transfert ; interconnexion soumise à des mesures de protection, information et consentement.
+- **Articles 23–27 — droits :** information préalable complète, consentement éclairé, accès, mise à jour/suppression/opposition et portabilité.
+- **Articles 28–32 :** dispositions particulières à la recherche scientifique. **Articles 33–35 :** données recueillies par dispositifs électroniques connectés et garanties propres.
 
-Ces éléments sont relevés à partir de la version française du recueil institutionnel et doivent être contrôlés sur le texte arabe et les éventuels actes postérieurs avant toute qualification juridique définitive.
+Ces éléments ont été contrôlés sur le texte arabe dans le recueil INPDP et dans la copie autonome hébergée par le Ministère de la Justice. Ils ne constituent pas un avis juridique sur leur application détaillée à chaque flux PHARM’OS.
 
 ## 3. Incidence potentielle majeure pour PHARM’OS
 
@@ -37,7 +40,7 @@ Cette décision soulève un point bloquant à instruire pour toute architecture 
 1. **SaaS et localisation :** l’hébergement hors Tunisie des données personnelles relatives à la santé paraît directement concerné par l’interdiction reproduite dans la décision n° 4. La localisation d’un serveur, d’une sauvegarde, d’un réplica, d’un stockage objet, d’un journal ou d’un service sous-traitant doit être documentée ; le seul emplacement du serveur applicatif ne suffit pas.
 2. **On-Prem :** un déploiement chez la pharmacie en Tunisie ne démontre pas à lui seul la conformité de l’hébergeur, des sous-traitants, des sauvegardes, des accès de support ou des transferts éventuels.
 3. **Sous-traitance et accès :** les accès distants, l’assistance, l’infogérance, la télémétrie, les outils d’analyse et les transferts à des tiers nécessitent une qualification distincte.
-4. **Rétention :** les durées de conservation des données de santé ne doivent pas être fixées uniquement par commodité technique ou par une politique générique ; le texte renvoie à des durées maximales déterminées par domaine.
+4. **Rétention :** l'article 10 ne fixe pas une durée maximale uniforme par domaine ; le responsable détermine une durée raisonnable selon la nature et la finalité, informe les personnes et notifie l'INPDP. L'article 11 autorise la conservation sans limite uniquement en cas d'anonymisation définitive.
 5. **Rôles métier :** la condition liée aux médecins, personnels paramédicaux et personnes astreintes au secret professionnel impose une analyse des rôles et des fonctions, sans conclure que tout utilisateur PHARM’OS peut accéder aux données de santé.
 
 **Aucune conclusion n’est tirée selon laquelle PHARM’OS serait conforme ou non conforme.** La portée de la décision, ses éventuelles évolutions, les référentiels d’hébergement ultérieurs et l’articulation avec les textes législatifs et conventionnels doivent être confirmés par un conseil compétent et/ou l’INPDP.
@@ -58,7 +61,7 @@ Ces régimes doivent être lus ensemble par un juriste compétent ; aucun transf
 
 | Réf. | Action | État |
 |---|---|---|
-| INPDP-SANTE-01 | Obtenir la décision n° 4/2018 en version arabe originale et identifier toute publication officielle autonome | Non obtenu séparément |
+| INPDP-SANTE-01 | Conserver la copie autonome arabe de la décision n° 4/2018 publiée sur le domaine du Ministère de la Justice ; rechercher une publication JORT autonome ou confirmation d'authenticité | Copie institutionnelle autonome obtenue ; JORT et authentification/signature séparées non établis |
 | INPDP-SANTE-02 | Vérifier les décisions et référentiels ultérieurs relatifs à l’hébergement des données de santé en Tunisie | À faire |
 | INPDP-SANTE-03 | Vérifier les agréments des hébergeurs tunisiens et les autorités compétentes | À faire |
 | INPDP-SANTE-04 | Cartographier les emplacements SaaS/On-Prem : production, sauvegardes, réplication, journaux, support et sous-traitants | Non effectué |
@@ -213,3 +216,21 @@ L'article 6 cite parmi les finalités possibles la prévention, le diagnostic, l
 **Sources de lecture :** recueil INPDP, décision n°4/2018, pages imprimées 52–60, articles 1–35 ; en particulier pages 52–58 pour champ, traitement, hébergement, communications et transferts. https://www.inpdp.tn/Receuil_INPDP.pdf
 
 Cette section 9 corrige et prévaut sur toute formulation antérieure du présent addendum qui indiquait une pagination différente, réduisait le champ général à la recherche ou attribuait à la décision n°4 les règles de conservation issues du projet de loi reproduit séparément.
+
+
+## 10. Copie autonome de la décision — Ministère de la Justice tunisien (30/11/2026)
+
+Une copie autonome complète de la décision n°4 du 5 septembre 2018 a été retrouvée sur le domaine gouvernemental du Ministère de la Justice : https://mjs.tn/images/pdf/archive/9.pdf.
+
+Le document :
+- identifie l'INPDP et le titre arabe exact de la décision ;
+- porte la date du 5 septembre 2018 ;
+- reproduit les visas, dont la loi organique 2004-63, la législation pharmaceutique, la loi de sécurité informatique et le décret 2007-3004 ;
+- contient les articles 1 à 35, avec pagination propre 1 à 13 ;
+- confirme directement l'inclusion expresse des pharmaciens et pharmacies (art.2), les définitions de l'article 3, l'autorisation préalable de l'article 8, les obligations de sécurité/audit/DPO (art.13–15), l'interdiction d'hébergement hors Tunisie et les conditions d'hébergement local (art.16), les communications/transferts (art.17–22) et les droits des personnes (art.23–27).
+
+**Portée probatoire :** cette découverte corrige l'état de la recherche : la décision n'est plus seulement disponible au sein du recueil INPDP ; une copie autonome est publiée sur un domaine gouvernemental. En revanche, la page consultée ne permet pas de confirmer une signature manuscrite/électronique, un procès-verbal autonome, une publication JORT ni une éventuelle décision ultérieure modifiant le texte. Le statut juridique consolidé doit rester à confirmer.
+
+La copie autonome a aussi permis de contrôler les articles 28–35 : articles 28–32 dédiés à la recherche scientifique ; articles 33–35 aux dispositifs électroniques connectés. Ces derniers ne doivent pas être classés comme « recherche » et ne deviennent directement applicables à PHARM’OS que si des données de dispositifs connectés sont effectivement traitées.
+
+**Source primaire institutionnelle complémentaire :** https://mjs.tn/images/pdf/archive/9.pdf.
