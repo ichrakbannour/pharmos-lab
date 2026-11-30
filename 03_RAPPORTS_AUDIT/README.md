@@ -215,3 +215,8 @@ Les dossiers R50 et R52–R55 ont été complétés après vérification des for
 ### Vérification de concordance EXT02 / EXT05 après intégrations PO (30/11/2026)
 
 - [Vérification de concordance EXT02–EXT05](VERIFICATION_CONCORDANCE_EXT02_EXT05_ARCHIVE_DEPOT_20261130.md) — contrôle de la couverture des 13 sections EXT02 et des 11 sections EXT05, intégration des décisions QPF/alertes et des compléments PO §4.9, correction des compteurs courants (872/864 lignes) et maintien des réserves QPF/HAR/R/VEF. Aucun statut ni GO technique modifié.
+
+
+### Contrôle transversal des permissions EXT02 / EXT05 / EXT06 (30/11/2026)
+
+- [Contrôle transversal des permissions](CONTROLE_TRANSVERSAL_PERMISSIONS_EXT02_EXT05_EXT06_20261130.md) — cohérence du moteur de droits, overrides, délégations, D72–D75/D77 et permissions proposées. Réserve ciblée : la matrice par rôle d’EXT05 §5.2 peut être lue à tort comme une attribution active ; recommandation de clarification éditoriale, sans changement de droits ni arbitrage PO nouveau.
