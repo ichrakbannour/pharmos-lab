@@ -98,6 +98,8 @@ La convention de base du 14/02/2019 prévoit à son article 92 une échéance au
 5. fournir l'avenant et le cahier des charges prévus par les articles 33–34 de la convention de base, ainsi que les spécifications d'échange et habilitations actuellement valides ;
 6. fournir les référentiels officiels de prise en charge, VEIC, taux, plafonds, prix de référence et historique.
 
+**Réserve d'interprétation :** l'existence des avenants 1–4 ne prouve pas automatiquement une reconduction de durée au sens de l'article 92 ; seuls les textes intégraux et leurs clauses peuvent le démontrer.
+
 **Garde-fou :** la découverte d'avenants ne vaut ni validation de leur portée consolidée, ni preuve de conventionnement individuel, ni autorisation de réactiver le tiers payant. Option B inchangée ; R23–R33 ouverts.
 
 ## 4. Demandes institutionnelles à préparer
