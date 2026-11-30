@@ -42,3 +42,14 @@ Dans une future version contrôlée du registre :
 Le registre v1.3.2 n'a pas été modifié. Aucun statut D1–D86 n'a été changé. Le présent contrôle ne décide aucune des 61 propositions ni des trois décisions à réexaminer ; il ne crée pas de numéro D, n'ouvre aucun lot et n'accorde aucun GO.
 
 **Conclusion :** A-PRO-18 contient un compteur historique dépassé. La correction est documentaire ; le principe de traitement des décisions par lot reste valable.
+
+
+## 5. Précision de provenance : annotation de la source d'archive v1.3.11
+
+Le contrôle complémentaire de l'archive source complète nuance l'historique du compteur :
+- le registre publié dans le dépôt est v1.3.2 ; sa ligne A-PRO-18 indique encore 70 ;
+- la source d'archive v1.3.11 (11/11/2026, 99 152 octets, 627 lignes, SHA-256 `3496fe348c205c6ccc652002e7236f6e71c9d9ad2049e65a41c8dfbc8ca10fbc`) conserve le texte de la ligne à 70, mais ajoute dans son tableau de réexamen une annotation explicite : **69 depuis l'arbitrage de D40** ; l'action demeure ouverte ;
+- la matrice v1.3.5 du 27/11 actualise ensuite les statuts à 20 arbitrées, 61 proposées, 3 à réexaminer, 2 caduques. Cela donne 66 non arbitrées au sens large, mais seulement 64 actives à examiner (proposées + à réexaminer), les deux autres étant caduques.
+
+La progression du compteur est donc : **70 (texte historique v1.3.2) → 69 (annotation de réexamen v1.3.11 après D40) → 66 non arbitrées au sens large / 64 actives à examiner (matrice v1.3.5 après D6, D37, D44)**. La v1.3.11 reste une source d'archive non publiée dans le dépôt ; elle n'a pas remplacé v1.3.2. A-PRO-18 reste ouverte, car les décisions encore actives doivent être examinées par lot avant leur démarrage.
+
