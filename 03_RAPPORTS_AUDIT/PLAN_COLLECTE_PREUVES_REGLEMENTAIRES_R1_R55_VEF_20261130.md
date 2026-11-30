@@ -203,3 +203,37 @@ Le registre de conception v1.2.13 fournit des rattachements thématiques partiel
 - Autorisations/dépôts : aucun dépôt INPDP effectué ou présumé.
 - CNAM : avenants 1–4 repérés et avenant n°7 signé le 15/01/2026 retrouvé ; avenants 5/6 et preuve administrative de la portée/état opérationnel 2026 à obtenir.
 - Produit : aucun flux CNAM/mutuelle activé ; option B préservée.
+
+
+## 9. Rectification de provenance VEF — archive source complète récupérée
+
+La recherche initiale dans le seul dépôt GitHub était incomplète. L'archive source complète `PHARMOS_SOURCE_EXPORT_20261127(1).zip` a été retrouvée dans la bibliothèque de fichiers et inspectée en lecture. Elle contient les trois enregistrements originaux FINANCE du 10/11/2026 qui définissent les VEF.
+
+- Archive SHA-256 : `9efbd14b4449d11a08b8ddd87efb170496c3275800763a96b6959b6cdea4c3ef`.
+- Enregistrement VEF-01 à VEF-12 : `ENREGISTREMENT_ARBITRAGES_FINANCE_QPF_2026-11-10.md`.
+- Ajout VEF-13 : `ENREGISTREMENT_ARBITRAGES_FINANCE_QPF_11_17_2026-11-10.md`.
+- Rattachements ultérieurs : `ENREGISTREMENT_ARBITRAGES_FINANCE_QPF_18_24_2026-11-10.md`.
+
+**Rectification :** les VEF-03, VEF-09 et VEF-11 ne sont plus des objets inconnus. Leurs définitions canoniques sont maintenant récupérées et transcrites dans [MATRICE_PROVENANCE_VEF_01_13_20261130.md](MATRICE_PROVENANCE_VEF_01_13_20261130.md), candidate v1.1.
+
+| VEF | Définition retrouvée | Statut |
+|---|---|---|
+| VEF-01 | Comptabilité tunisienne : règlements carte/chèque, frais bancaires, transfert caisse → banque, TVA | NON OBTENUE |
+| VEF-02 | Conditions de présentation des états comme comptabilité réglementaire et mentions | NON OBTENUE |
+| VEF-03 | Données de carte, titulaire (INPDP) | NON OBTENUE |
+| VEF-04 | Conservation des justificatifs financiers | NON OBTENUE |
+| VEF-05 | Chèques : rejet, représentation, recouvrement | NON OBTENUE |
+| VEF-06 | Remboursement par carte | NON OBTENUE |
+| VEF-07 | Clôture journalière, rattachement des opérations | NON OBTENUE |
+| VEF-08 | Responsabilité du pharmacien ADMIN dans les délégations ; accès d'un comptable | NON OBTENUE |
+| VEF-09 | Limites éventuelles sur espèces, retraits, dépôts (aucune règle connue ni affirmée dans la source) | NON OBTENUE |
+| VEF-10 | Écarts de caisse et droit du travail | NON OBTENUE |
+| VEF-11 | Obligations bancaires et justificatifs pour dépôts, virements, retraits, frais, statut « déclaré » et import de relevés | NON OBTENUE |
+| VEF-12 | Clôture de caisse et journée comptable au regard de la comptabilité tunisienne ; conservation/protection des données financières | NON OBTENUE |
+| VEF-13 | Avances, crédit, réservation avec avance, traitement comptable/fiscal/juridique, annulation/non-retrait, mentions client et corrections d'opérations clôturées | NON OBTENUE |
+
+**État corrigé :** 13/13 définitions canoniques récupérées ; 0/13 validations externes obtenues. Les treize objets sont des validations externes de travail et aucune personne ou institution n'est désignée dans les enregistrements sources ; la désignation du responsable de saisine relève du PO. Aucun statut R n'est fermé. Les anciennes phrases des sections 5 et 8 qui décrivaient VEF-03/09/11 comme inconnues ou les définitions comme non récupérées sont des constats historiques de la première passe ; la présente section et la matrice v1.1 font foi pour la provenance documentaire courante.
+
+### 9.1 Conséquence pour la collecte
+
+La collecte n'est plus une demande de « retrouver ce que signifient les VEF ». Elle devient une préparation de treize dossiers de validation externe, avec les autorités candidates et preuves minimales décrites dans la matrice v1.1. Les pistes d'interlocuteurs restent à confirmer par le PO ; aucune saisine ni envoi n'est réalisé par cette mise à jour.
