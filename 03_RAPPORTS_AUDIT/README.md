@@ -1,5 +1,7 @@
 - **[Rectification CNAM — avenants n°5 à n°7 et chronologie 2025–2026](CONTROLE_ANTI_CONFUSION_AVENANTS_CNAM_PHARMACIENS_20261130.md)** — 30/11/2026 ; avenant n°7 : PDF SPOT de deux pages ouvert et lu, articles 1–3 et signatures/cachets visuellement contrôlés, prorogation écrite d'un an à compter du 15/01/2026 ; approbation administrative/JORT et effet consolidé restent à confirmer. Avenants n°5/6 : seules les entrées SPOT sont confirmées. Suspensions de novembre 2026 rapportées, actes CNAM écrits non obtenus. R23–R33 et option B inchangés.
 
+- [Manifeste rapports d'exécution et revue de confidentialité](../06_PROMPTS_GENSPARK/MANIFESTE_RAPPORTS_EXECUTION_ARCHIVE_ET_REVUE_CONFIDENTIALITE_20261130.md) — inventaire SHA-256 P66–P88, classification des risques d'exposition et politique de publication prudente.
+
 - [Rapprochement ARB-01 / A-JUR-01 / PT-13 avec les décisions PO courantes](../05_ARCHITECTURE/RAPPROCHEMENT_ARB01_AJUR01_PT13_ET_DECISIONS_PO_20261130.md) — contrôle des sources d'archive, distinction clôture documentaire/exécution de PT-13, dépendances A-PRO-05/15/21/22 et mise en quarantaine de P76 avant publication.
 
 - [Cartographie de couverture documentaire GitHub PHARM'OS — 30/11/2026](CARTOGRAPHIE_COUVERTURE_DOCUMENTAIRE_GITHUB_PHARMOS_20261130.md) — état des sept domaines, sources maîtresses retrouvées mais non publiées, rapports d'exécution P66–P88 et plan de fermeture des écarts.
