@@ -231,3 +231,37 @@ Pour chaque catégorie (base, documents, sauvegardes, réplica, logs, exports, c
 - Aucun code, test, build, prototype, migration, déploiement, service ou environnement DEMO n'a été touché.
 
 **Conclusion :** la conception PHARM’OS identifie déjà plusieurs catégories de données sensibles et propose des garde-fous significatifs (cloisonnement patient, chiffrement, journaux d'accès, exports contrôlés, agrégats IA). Mais les éléments déterminants pour une conclusion réglementaire et opérationnelle — localisation des bases et fichiers, agréments, contrats, sous-traitants, accès distants, durées et autorisations — ne sont pas prouvés. Le point de vigilance prioritaire est le stockage des scans d'ordonnances et des sauvegardes dans le modèle SaaS, car le simple libellé R2 ne fournit aucune preuve de localisation tunisienne ni d'agrément.
+
+## 12. Complément décisif — lecture directe de la décision INPDP n°4/2018 (30/11/2026)
+
+La relecture du texte arabe de la décision n°4/2018 dans le recueil institutionnel corrige et précise la cartographie précédente. La décision commence page imprimée 52 et se termine page 60. Son article 2 vise explicitement les pharmaciens et les pharmacies parmi les acteurs traitant des données de santé. Le régime général de la décision s'applique donc au périmètre officinal ; seules les dispositions des articles 28–32 sont spécifiquement consacrées à la recherche en santé.
+
+### 12.1 Exigences directement pertinentes pour PHARM’OS
+
+| Article | Exigence de la décision n°4/2018 | Incidence documentaire PHARM’OS |
+|---|---|---|
+| 2 et 6 | Champ incluant pharmaciens et pharmacies ; finalités incluant vente de médicaments, services de santé et couverture santé/sociale | M07/M17 et traitements officinaux explicitement concernés ; chaque finalité doit être identifiée |
+| 7 | Transparence, licéité, finalités déterminées, proportionnalité, exactitude, sécurité dès la conception, respect des droits, étude d'impact et capacité à démontrer les mesures | Les contrôles EXT03 (cloisonnement, journalisation, chiffrement, minimisation) sont des propositions à vérifier, pas des preuves d'exécution |
+| 8 | Autorisation préalable INPDP pour tout traitement de données personnelles de santé | Formalité à vérifier pour chaque responsable/traitement ; aucun dossier PHARM’OS ou pharmacie n'a été retrouvé |
+| 10 | Durée raisonnable fixée par le responsable selon nature/finalité, information des personnes et notification à l'INPDP ; approbation possible dans le dossier d'autorisation | Les durées EXT03 « à valider » ne sont pas encore renseignées ; ne pas inventer de durée légale |
+| 13 | Sécurité, sauvegardes sécurisées, traçabilité et contrôle des accès et modifications | Les sauvegardes, journaux et mesures d'accès sont des exigences de conception, aucun système n'a été audité |
+| 14 | Audit de sécurité informatique et rapport à joindre à la demande ; cahier des charges de protection fixé par décision conjointe INPDP/ANSI/Instance nationale d'accréditation en santé | Le cahier des charges conjoint et les preuves d'audit applicables restent à obtenir ; aucun audit technique effectué |
+| 15 | Désignation d'un chargé de protection des données, information INPDP et publication ; registre, demandes d'accès, programme et rapport annuel | Le rôle organisationnel n'est pas attribué dans les spécifications consultées ; désignation et application à chaque pharmacie/éditeur à confirmer |
+| 16 | Hébergement de données de santé uniquement en Tunisie ; hébergeur qualifié et agréé par décision conjointe ; consentement ; contrat approuvé par INPDP ; accès restreint ; usage limité à l'hébergement ; restitution sans copie en fin d'activité ; médecin inscrit à l'Ordre responsable de confidentialité et des accès | Point bloquant documentaire pour SaaS : localisation R2, bases, sauvegardes, réplications, accès support, agrément, contrat approuvé et rôle du médecin hébergeur non établis |
+| 17–20 | Communication à un tiers soumise en principe au consentement traçable, sous exceptions/autorisation ; finalité limitée, garanties, information, opposition et retrait | Les flux de pièces de remboursement et conventions privées doivent être cartographiés ; Option B n'autorise aucun flux CNAM/mutuelle |
+| 21 | Transfert à l'étranger : consentement + autorisation préalable INPDP ; destination sur la liste des pays adéquats et nécessité du transfert | Aucun transfert ou accès distant hors Tunisie ne doit être présumé autorisé |
+| 23–27 | Information sur responsable, finalités/base, durée, destinataires, droits et technologies ; consentement éclairé ; droits d'accès, mise à jour, effacement, opposition et portabilité | Information patient et parcours de droits doivent être vérifiés dans la conception et, ultérieurement, dans le produit |
+
+### 12.2 Distinction juridique importante sur la conservation
+
+La formulation « durée maximale fixée par l'INPDP pour chaque domaine » provient du projet de loi organique reproduit dans une autre partie du recueil (à partir de la page imprimée 109), et non de l'article 10 de la décision n°4/2018. La règle de la décision n°4 est celle décrite dans le tableau ci-dessus. La distinction est explicitée pour éviter qu'un projet de loi soit utilisé comme droit positif.
+
+### 12.3 Portée des accès distants
+
+La décision définit la communication comme la possibilité donnée à un tiers d'accéder aux données ou de les stocker, et le transfert comme une communication de données hors Tunisie. Un accès distant depuis l'étranger soulève donc directement une question de communication/transfert au regard de la décision. Le guide de recherche santé explicite en outre l'accès distant comme transfert dans son contexte. La qualification d'un accès support ou sous-traitant étranger en gestion officinale doit être confirmée auprès de l'INPDP ; aucun accès distant de ce type n'est réputé autorisé.
+
+### 12.4 Source et réserve
+
+Source : recueil institutionnel INPDP, décision n°4/2018, texte arabe, pages imprimées 52–60 (en particulier 52–58). https://www.inpdp.tn/Receuil_INPDP.pdf
+
+Le texte arabe est présent dans le recueil institutionnel. L'original signé autonome, une éventuelle publication JORT autonome, le cahier des charges conjoint prévu à l'article 14 et les décisions d'agrément des hébergeurs restent à obtenir. Aucune conclusion de conformité PHARM’OS n'est formulée.
