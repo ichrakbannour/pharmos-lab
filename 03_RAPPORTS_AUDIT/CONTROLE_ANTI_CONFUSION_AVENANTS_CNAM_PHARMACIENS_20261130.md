@@ -81,3 +81,30 @@ Une vérification complémentaire impose une distinction supplémentaire :
 - Une fiche Juridoc confirme l'intitulé de l'avenant n°2 CNAM–SPOT des pharmaciens, mais le contrôle de son acte d'approbation et de sa date doit rester rattaché à la convention postérieure à 2019 ; le numéro 2 du JORT 2015 ne convient pas à cette identification.
 
 **Conséquence :** la séquence de référence postérieure à la convention 2019 est établie ici par les avenants n°1 (2020), n°3 (2022), n°4 (2023) et n°7 (document SPOT 2026), avec l'avenant n°2 de la nouvelle convention signalé par une fiche documentaire à contrôler sur son JORT officiel. Les avenants n°5 et n°6 de cette convention demeurent non établis par les pièces consultées. Il ne faut pas conclure qu'ils n'existent pas.
+
+
+## 7. Rectification après recherche directe du catalogue SPOT — avenants n°5 et n°6 retrouvés
+
+**Rectification formelle des sections 1, 3 et 6 ci-dessus :** la formulation « les avenants n°5 et n°6 demeurent non établis par les pièces consultées » est désormais dépassée pour leur existence documentaire. Une recherche directe dans les pages d'actualités du SPOT a retrouvé les deux entrées suivantes, classées par le SPOT dans « Actualités diverses » :
+
+| Avenant | Entrée SPOT | Ce qui est établi | Ce qui reste à établir |
+|---|---|---|---|
+| n°5-2024 | « Avenant N 5-2024 », daté du 28/12/2023, page SPOT | Le SPOT a publié une entrée sous ce titre et cette date ; une entrée associée « communique CNAM -28-12-2023 -Avenant N 5 » apparaît sur la même page | PDF intégral, signatures, articles modifiés, date d'effet, arrêté d'approbation et JORT |
+| n°6-2025 | « Avenant N 6-2025 », daté du 03/01/2025, page SPOT | Le SPOT a publié une entrée sous ce titre et cette date | PDF intégral, signatures, articles modifiés, date d'effet, arrêté d'approbation et JORT |
+
+Pages SPOT de preuve d'existence :
+- Avenant n°5-2024 : https://spot.tn/index.php?cat=14&mayor=articles&page=6
+- Avenant n°6-2025 : https://spot.tn/index.php?cat=14&mayor=articles&page=4
+
+Les deux titres sont propres à la chaîne CNAM–pharmaciens dans le contexte des articles d'actualités SPOT, et ne doivent pas être confondus avec l'avenant n°6 à la convention des médecins libéraux publié au JORT en janvier 2025, ni avec les avenants de la convention collective de travail des pharmacies.
+
+**Niveau de preuve :** existence d'entrées de publication SPOT = établie ; contenu et authenticité des fichiers sous-jacents = non contrôlés dans ce passage ; approbation réglementaire/JORT = non établie ; date d'effet et état consolidé = non établis. Le fait qu'un titre figure sur le site syndical ne suffit pas à démontrer l'approbation ministérielle ni la force opposable de toutes ses clauses.
+
+### Rectification du tableau de chaîne documentaire
+
+La chaîne CNAM–SPOT 2019 comporte désormais des références documentaires repérées pour les avenants n°1 à n°7 :
+- n°1 (2020), n°2 (référence documentaire signalée, arrêté/JORT à vérifier), n°3 (2022), n°4 (2023) ;
+- n°5-2024 (entrée SPOT du 28/12/2023) et n°6-2025 (entrée SPOT du 03/01/2025) ;
+- n°7 (document SPOT daté/signé du 15/01/2026).
+
+Cette liste est une chaîne de repérage et non une consolidation juridique. Les pièces intégrales, les annexes, les approbations, les dates d'effet, les clauses de durée et l'articulation entre avenants doivent être contrôlées avant toute conclusion sur la continuité conventionnelle. Les points R23–R33 restent ouverts et l'option B reste inchangée.
