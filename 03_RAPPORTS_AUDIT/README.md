@@ -1,3 +1,5 @@
+- **[Plan opérationnel de collecte des preuves réglementaires R1–R55 / VEF-01–VEF-13](PLAN_COLLECTE_PREUVES_REGLEMENTAIRES_R1_R55_VEF_20261130.md)** — 30/11/2026 ; 55 demandes de preuves individualisées, autorités à solliciter, critères de réception/clôture, priorités et dépendances ; 13 VEF maintenues non obtenues, sans inventer leur définition ; aucun courrier envoyé ni statut R modifié.
+
 - **[Contrôle des renvois conception / EXT02–EXT06](CONTROLE_RENVOIS_CONCEPTION_EXT02_EXT06_20261130.md)** — mise à jour 30/11/2026 ; DOC-XR-01/02/03/05 réalisés et DOC-XR-04 partiel ; renvois de base alignés sur v1.2.1, hiérarchie des versions clarifiée, matrices EXT04/EXT05 signalées comme historiques non activées ; aucun droit ou arbitrage créé.
 
 - **[Addendum EXT05 — rectification du registre des substances réglementées R36](ADDENDUM_SOURCES_RECTIFICATION_REGISTRE_REGLEMENTES_R36_20261130.md)** — 30/11/2026 ; loi 69-54 modifiée par 2009-30, loi 73-55 art. 27 (champ limité aux préparations magistrales) et plateforme DPM psychotropes/stupéfiants annoncée en 2024 ; procédure de rectification après erreur non documentée, R36 maintenu ouvert.
