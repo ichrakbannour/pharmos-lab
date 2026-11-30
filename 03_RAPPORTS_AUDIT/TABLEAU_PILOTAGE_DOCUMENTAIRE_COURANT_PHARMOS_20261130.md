@@ -324,11 +324,11 @@ Ces opérations sont éditoriales uniquement. Aucun rôle, permission, conventio
 - A-PRO-12 : arbitrage INC-06 du périmètre déjà rendu, reliquat de registre à réconcilier ; A-PRO-18 : compteur historique à corriger, arbitrages toujours à traiter par lot. Les couvertures partielles ARB-04 à ARB-14 ne sont pas déclarées closes.
 - Aucun arbitrage, statut, GO ou droit technique modifié.
 
-- **Recontrôle après ajout de rapports :** README 128 liens locaux, tableau 29, soit **157 liens vérifiés et 0 manquant** sur l'arbre Git complet de `main`. Les compteurs initiaux 126/27 du rapport ont été actualisés.
+- **Recontrôle après ajout de rapports :** README 128 liens locaux, tableau 30, soit **158 liens vérifiés et 0 manquant** sur l'arbre Git complet de `main`. Les compteurs initiaux 126/27 du rapport ont été actualisés.
 
 
 ## Couverture de l'index des rapports — 30/11/2026
 
-- Contrôle de l'arbre Git complet : **124 fichiers Markdown** dans `03_RAPPORTS_AUDIT/` (README exclu), **124 référencés**, aucun rapport non indexé.
-- Contrôle des liens après les derniers ajouts : README 128 occurrences, tableau 29 occurrences, **157 liens vérifiés, 0 cible manquante**.
+- Contrôle de l'arbre Git complet : **124 fichiers Markdown au total**, dont le README ; **123 rapports** hors README, **123 référencés**, aucun rapport non indexé.
+- Contrôle des liens après les derniers ajouts : README 128 occurrences, tableau 30 occurrences, **158 liens vérifiés, 0 cible manquante**.
 - Rapport de vérification mis à jour : [intégrité des liens et couverture de l'index](VERIFICATION_INTEGRITE_LIENS_INDEX_PILOTAGE_20261130.md).
