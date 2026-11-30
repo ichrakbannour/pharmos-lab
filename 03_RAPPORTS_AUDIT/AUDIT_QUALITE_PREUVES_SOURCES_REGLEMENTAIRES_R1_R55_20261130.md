@@ -40,6 +40,9 @@ Le JORT n°34 du 26 avril 2019 publie la convention sectorielle conclue le 14 f�
 - **Avenant n°3** : arrêté d'approbation du 17 janvier 2022 ; avenant signé le 27 décembre 2021 ; publication annoncée au JORT n°9 du 21 janvier 2022. Notice informative retrouvée ; PDF officiel JORT et texte arabe intégral à archiver.
 - **Avenant n°4** : arrêté du 12 septembre 2023 ; publication référencée au JORT n°107 du 19 septembre 2023. Notice institutionnelle/agrégateur retrouvée ; PDF officiel JORT et texte arabe intégral à archiver.
 
+
+**Réserve d'interprétation :** l'existence d'un acte intitulé « avenant » ou son approbation ministérielle ne démontre pas à elle seule une reconduction de durée au sens de l'article 92. Tant que le texte intégral de chaque avenant et ses clauses d'effet/durée ne sont pas contrôlés, ces références attestent seulement l'existence d'actes modificatifs approuvés ; elles ne suffisent pas à établir la continuité du conventionnement, son échéance ou son statut en 2026.
+
 **Limite importante :** ces références prouvent qu'il existe des actes d'approbation/avenants au-delà de 2019, mais l'audit n'a pas encore reconstitué leur contenu intégral, leurs dates d'effet, leurs clauses de durée/reconduction, ni la chaîne consolidée en vigueur au 30/11/2026. Il serait donc erroné d'affirmer soit « aucun avenant post-2019 », soit « convention en vigueur au 30/11/2026 » sur la seule base de ces références.
 
 La TAP rapporte par ailleurs la décision syndicale de ne pas renouveler la convention pour 2026 (25/10/2025) et une annonce de suspension du tiers payant à compter du 01/11/2026 (30/10/2026). Ces annonces sont des signaux opérationnels ; elles ne remplacent ni les avenants officiels ni une confirmation CNAM/Ministère du statut juridique et des effets individuels.
