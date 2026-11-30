@@ -9,11 +9,11 @@
 
 | Fichier contrôlé | Liens Markdown locaux | Liens manquants |
 |---|---:|---:|
-| README d'audit | 128 | 0 |
-| Tableau de pilotage | 30 | 0 |
-| **Total des occurrences** | **158** | **0** |
+| README d'audit | 129 | 0 |
+| Tableau de pilotage | 31 | 0 |
+| **Total des occurrences** | **160** | **0** |
 
-Le contrôle a pris en compte les chemins relatifs et les segments URL-encodés (notamment les noms commençant par « TRAÇABILITÉ »). Les quatre chemins accentués qui apparaissaient absents lors d'une première comparaison non décodée ont été vérifiés après décodage URI : les quatre fichiers existent bien. Un second passage après ajout des nouveaux rapports porte le total vérifié à 157 liens, toujours sans cible manquante.
+Le contrôle a pris en compte les chemins relatifs et les segments URL-encodés (notamment les noms commençant par « TRAÇABILITÉ »). Les quatre chemins accentués qui apparaissaient absents lors d'une première comparaison non décodée ont été vérifiés après décodage URI : les quatre fichiers existent bien. Un second passage après ajout du bilan de clôture porte le total vérifié à 160 liens, toujours sans cible manquante.
 
 ## 2. Contrôle de présentation associé
 
@@ -28,9 +28,9 @@ Ce contrôle vérifie l'existence des fichiers cibles, pas leur exhaustivité s�
 
 Aucun statut D, R, ARB, PT, QPF, HAR ou VEF n'est modifié. Aucun document maître métier n'est remplacé.
 
-**Conclusion :** l'index et le tableau de pilotage ne comportent aucun lien local cassé parmi les 153 occurrences contrôlées ; leur mise en forme a été assainie sans modification métier.
+**Conclusion :** l'index et le tableau de pilotage ne comportent aucun lien local cassé parmi les 160 occurrences contrôlées ; leur mise en forme a été assainie sans modification métier.
 
 
 ## 4. Couverture de l'index des rapports
 
-Un contrôle complémentaire de l'arbre Git complet de la branche `main` a recensé **124 fichiers Markdown au total** dans `03_RAPPORTS_AUDIT/`, dont le README. Les **123 rapports** (README exclu) sont tous référencés dans le README : **0 rapport non indexé**. Le contrôle final des liens compte 128 occurrences dans le README et 30 dans le tableau de pilotage, soit 158, sans cible manquante.
+Un contrôle complémentaire de l'arbre Git complet de la branche `main` a recensé **125 fichiers Markdown au total** dans `03_RAPPORTS_AUDIT/`, dont le README. Les **124 rapports** (README exclu) sont tous référencés dans le README : **0 rapport non indexé**. Le contrôle final des liens compte 129 occurrences dans le README et 31 dans le tableau de pilotage, soit 160, sans cible manquante.
