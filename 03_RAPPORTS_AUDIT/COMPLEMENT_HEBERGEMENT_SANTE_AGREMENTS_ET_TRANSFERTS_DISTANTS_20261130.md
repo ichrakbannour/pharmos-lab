@@ -261,3 +261,22 @@ Au 30/11/2026, le cahier des charges conjoint INPDP/ANCS/INEAS, la décision con
 Les prochaines preuves nécessaires sont : copie officielle du cahier des charges et de ses versions, référence/date/JORT éventuel de la décision conjointe, liste actuelle des hébergeurs qualifiés/agréés santé, décision individuelle couvrant le prestataire envisagé, et confirmation du périmètre d'accès distant/support. Ces éléments devront être obtenus avant toute conclusion sur une architecture SaaS/On-Prem ou un fournisseur PHARM’OS.
 
 Aucun organisme contacté, aucune demande d'accès à l'information envoyée, aucun courrier, aucun formulaire, aucune dépense et aucun engagement externe. Aucun choix d'hébergeur, aucune architecture et aucun flux n'ont été validés.
+
+
+## 15. Vérification du CIMS et de ses prestations d'hébergement — 30/11/2026
+
+### 15.1 Présentation officielle du CIMS
+
+Le site officiel du Centre Informatique du Ministère de la Santé (CIMS) présente celui-ci comme un établissement public à caractère non administratif relevant du ministère de la Santé, créé en vertu de la loi n°92-19 du 3 février 1992 : https://www.cims.tn/about-us/. Le site décrit des missions d'accompagnement des structures sanitaires publiques, de développement et de déploiement des systèmes d'information hospitaliers.
+
+La page officielle « Réseaux CIMS » décrit le réseau national de santé, l'interconnexion d'environ 280 structures publiques (indicateurs publiés pour 2020), des services d'accès Internet et l'hébergement de sites web de structures sanitaires : https://www.cims.tn/reseaux-cims/. Cela confirme des prestations numériques/hébergement web dans le secteur public, mais **ne démontre pas** que le CIMS est un hébergeur qualifié/agréé de données personnelles de santé au sens de l'article 16 de la décision INPDP n°4/2018, ni que cette offre couvre les pharmacies privées, les éditeurs ou un SaaS tiers.
+
+### 15.2 Marché public 2026 relatif au centre de données
+
+Le portail officiel HAICOP publie l'appel d'offres Tender-101191, « Maintenance du centre de données du CIMS pour 03 ans », publié le 25/03/2026 et mis à jour le 07/08/2026 : https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-101191. Il confirme l'existence d'un centre de données exploité par le CIMS et un marché de maintenance correspondant. La fiche de marché ne constitue ni une certification de sécurité, ni une décision d'agrément santé, ni une approbation INPDP du contrat d'hébergement au titre de l'article 16.
+
+### 15.3 Conclusion sur la piste CIMS
+
+Le CIMS est une piste institutionnelle crédible pour comprendre l'hébergement numérique du secteur public de santé tunisien. Les éléments publics consultés établissent son statut institutionnel, ses services réseau/hébergement web et l'existence d'un centre de données entretenu par marché public. Ils ne suffisent pas à établir les conditions juridiques de l'article 16 pour un traitement officinal PHARM’OS. Restent à obtenir, avant toute conclusion : la décision/qualification santé applicable au CIMS, le périmètre exact des données et clients couverts, le cahier des charges conjoint INPDP/ANCS/INEAS, et le contrat-type ou contrat d'hébergement approuvé par l'INPDP.
+
+Aucune demande au CIMS ou aux autorités n'a été envoyée ; aucun fournisseur n'est retenu ou déclaré conforme.
