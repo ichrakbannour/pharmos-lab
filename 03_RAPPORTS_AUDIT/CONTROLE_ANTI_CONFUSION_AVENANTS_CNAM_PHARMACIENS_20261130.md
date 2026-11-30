@@ -213,3 +213,40 @@ Les formulations antérieures de ce rapport qui pouvaient laisser entendre que l
 - Affiches FR/AR et manuel du 02/11/2026 : titres/dates confirmés ; fichiers et contenu non contrôlés.
 - Aucun acte CNAM authentifié relatif à la suspension ou au gel des paiements obtenu.
 - R23–R33 restent ouverts ; option B inchangée ; aucun flux CNAM/mutuelle activé ou autorisé V1.
+
+
+## 11. Rectification après lecture visuelle du PDF original n°7 (30/11/2026)
+
+La vérification du PDF a maintenant été menée au-delà du simple repérage de l'URL : le navigateur a ouvert le fichier SPOT de deux pages et les deux pages ont été inspectées visuellement.
+
+- Article SPOT : https://spot.tn/?id=1288&mayor=articles (titre « Avenant N 7-15-01-2026 », modification affichée le 16/01/2026 à 10:54:50).
+- PDF original publié par le SPOT : https://spot.tn/media/articles/Avenant%20N7-15-01-2026.pdf (2 pages).
+- Page 1 : intitulé « Convention sectorielle des pharmaciens d'officine — Avenant n°7 » ; les parties sont la CNAM, représentée par son PDG, et le SPOT, représenté par son président.
+- Page 2 : trois articles et signatures/cachets visuellement présents pour les deux parties, avec date portée « 15 JAN. 2026 ».
+
+**Contenu effectivement lu :**
+1. Article 1 : règlement des factures selon le principe « premier déposé – premier payé », sauf dérogation exceptionnelle accordée par le représentant des pharmaciens signataire.
+2. Article 2 : engagement CNAM d'harmoniser les délais de traitement et d'instruction des factures relatives aux demandes d'accord préalable, APCI et maladies ordinaires ; toute distinction de délai ou de traitement est expressément exclue.
+3. Article 3 : la convention sectorielle signée le 14 février 2019 est prorogée pour une durée d'une année à compter du 15 janvier 2026.
+
+Cette lecture visuelle lève la réserve antérieure selon laquelle le PDF n'aurait pas été extrait/lu. **Elle ne remplace toutefois pas** l'authentification indépendante de l'original, la vérification des pouvoirs des signataires, la détermination de l'éventuelle formalité d'approbation/publication requise ni l'obtention d'une version consolidée CNAM. Ne pas convertir la clause « un an à compter du 15/01/2026 » en date d'échéance calculée sans confirmation de l'autorité compétente.
+
+La Presse du 16/01/2026 rapporte la signature de l'avenant n°7 la veille et la reprise du tiers payant annoncée après une réunion à Carthage : https://www.lapresse.tn/2026/01/16/signature-de-lavenant-n7-a-la-convention-entre-les-pharmacies-privees-et-la-cnam/. Cette source de presse corrobore le contexte de signature, mais ne remplace pas l'acte officiel d'approbation.
+
+### Contexte opérationnel antérieur et postérieur
+
+- TAP rapporte que le SPOT avait décidé le 25/10/2025 de ne pas renouveler pour 2026 la convention dans sa forme alors existante : https://www.tap.info.tn/fr/Portail-Titres-de-l-actualit%C3%A9/19381228-le-syndicat-des. Il s'agit d'une décision syndicale rapportée, pas d'un acte CNAM de résiliation.
+- La Presse rapporte le 16/01/2026 la signature de l'avenant n°7 et une reprise annoncée du tiers payant après réunion à Carthage.
+- Les annonces de suspension à compter du 01/11/2026 et les déclarations de gel des paiements rapportées les 05–06/11/2026 sont des événements ultérieurs distincts ; les actes administratifs écrits correspondants restent à obtenir.
+
+### État probatoire actualisé
+
+| Pièce | Établi | Non établi |
+|---|---|---|
+| Avenant n°7 | PDF SPOT 2 pages lu ; parties identifiées ; articles 1–3 lus ; signatures/cachets visibles ; date 15/01/2026 portée | Authentification indépendante, pouvoirs des signataires, approbation/publication officielle éventuelle, consolidation et situation de chaque officine |
+| Avenants n°5 et n°6 | Entrées SPOT et dates affichées identifiées | Textes intégraux, signatures, clauses, approbation/JORT, effets |
+| Suspension/gel 2026 | Annonces et déclarations rapportées par presse | Décisions/notifications écrites authentifiées et procédure de traitement des créances |
+
+**Cette section 11 remplace les affirmations contraires de la section 10** selon lesquelles le PDF n°7 n'aurait pas été lu ou ses signatures et clauses n'auraient pas été contrôlées. La section 10 reste conservée comme trace de l'état antérieur de la recherche.
+
+R23–R33 restent ouverts ; option B inchangée ; aucun flux CNAM/mutuelle activé ou autorisé V1.
