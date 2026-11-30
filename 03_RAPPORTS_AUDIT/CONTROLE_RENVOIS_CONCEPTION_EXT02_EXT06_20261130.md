@@ -102,3 +102,10 @@ Les points réglementaires R1–R55 demeurent ouverts ; les validations externes
 ## 6. Exécution éditoriale du 30/11/2026
 
 Les DOC-XR-01, DOC-XR-02, DOC-XR-03 et DOC-XR-05 sont réalisés. DOC-XR-04 est partiel : le README de conception rappelle la priorité de l'addendum option B et EXT04 §5.2 est neutralisé comme matrice historique non activée ; la ligne source historique du §9.3 de v1.2.1 reste inchangée pour préserver la provenance. Les en-têtes d'EXT04, EXT05 et de la copie courante EXT06 désignent désormais v1.2.1 comme base courante, tout en conservant les références v1.1 comme repères historiques. Les README conception/extensions exposent la hiérarchie des versions. La numérotation §5.2 a été préservée afin de ne pas casser les renvois internes. Aucune permission, convention, décision ou fonctionnalité n'a été activée.
+
+
+## 7. Contrôle ciblé des liens internes (30/11/2026)
+
+Huit fichiers touchés par les corrections (README conception, README extensions, EXT04, EXT05, EXT06 courante, rapport de contrôle, README audits et tableau de pilotage) ont fait l'objet d'un contrôle des liens Markdown relatifs. Les chemins ont été normalisés et les sous-répertoires d'archives vérifiés séparément.
+
+**Résultat : aucun lien interne cassé confirmé dans le périmètre contrôlé.** Un lien vers la matrice archivée v1.2.1, initialement signalé par le contrôle automatique, a été vérifié dans le sous-répertoire réel et existe. Les références EXT06 contenant des parenthèses dans le nom du fichier sont des liens Markdown équilibrés ; les marqueurs `${dossier}` figurant dans le tableau de pilotage sont des modèles littéraux, pas des destinations de navigation. Ce contrôle ciblé ne vaut pas audit exhaustif de tous les liens des 155+ fichiers du dépôt.
