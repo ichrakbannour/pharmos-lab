@@ -193,3 +193,16 @@ L'article 1 prévoit le principe « premier déposé – premier payé », sauf 
 **État opérationnel distinct :** la TAP rapporte que le SPOT a annoncé la suspension du tiers payant à compter du 01/11/2026 ([TAP, 30/10/2026](https://www.tap.info.tn/fr/Portail-Titres-de-l-actualit%C3%A9/20749684-le-syndicat-des)). Des médias rapportent ensuite une déclaration du ministre des Affaires sociales du 05/11/2026 annonçant la suspension des versements aux pharmacies jusqu'à la reprise du tiers payant ([Webdo, 05/11/2026](https://www.webdo.tn/fr/actualite/national/tiers-payant-le-gouvernement-bloque-a-son-tour-les-paiements-aux-pharmacies-privees/406688/)). Il s'agit de comptes rendus de déclarations/positions, pas d'actes écrits officiels archivés. Le CNOPT a demandé confirmation des propos attribués au ministre selon la presse ([Business News, 05/11/2026](https://businessnews.com.tn/2026/11/05/pharmaciens-la-menace-dun-gel-des-paiements-par-la-cnam-accentue-les-tensions/1427431/)).
 
 La formulation correcte est donc : **avenant n°7 signé et publié par le SPOT, prorogation contractuelle écrite d'un an à compter du 15/01/2026 ; chaîne complète et effet juridique à confirmer ; tiers payant suspendu selon l'annonce du SPOT à compter du 01/11/2026 ; gel des versements rapporté le 05/11/2026 mais acte officiel non obtenu.** Aucun statut R23–R33 n'est modifié ; option B reste inchangée.
+
+
+## 9. Rectification de la chaîne CNAM — nouvelles entrées SPOT n°5 et n°6
+
+La recherche directe des pages d'actualités du SPOT retrouve deux publications qui n'étaient pas recensées dans la première passe :
+- « Avenant N 5-2024 », 28/12/2023, page SPOT : https://spot.tn/index.php?cat=14&mayor=articles&page=6 ; un communiqué CNAM associé du 28/12/2023 est également listé.
+- « Avenant N 6-2025 », 03/01/2025, page SPOT : https://spot.tn/index.php?cat=14&mayor=articles&page=4.
+
+Le tableau de qualité des preuves doit donc distinguer : (a) existence d'une entrée de publication syndicale retrouvée ; (b) texte intégral et annexes récupérés ; (c) acte d'approbation et JORT contrôlés ; (d) effet juridique/date d'effet confirmés. À ce stade seul (a) est établi pour les avenants 5 et 6 par les pages consultées. Les points (b) à (d) restent à instruire.
+
+La recherche confirme que le n°6 du SPOT concerne le dossier CNAM–pharmaciens dans son catalogue d'actualités, tandis que le JORT n°9/2025 concerne un avenant n°6 de la convention des médecins libéraux : homonymie de numéro, pas identité de convention. Les avenants de la convention collective de travail des pharmacies relèvent d'un autre champ.
+
+**Correction du constat antérieur :** les avenants 5 et 6 ne sont plus « non retrouvés » ; leurs entrées SPOT sont retrouvées, mais leur preuve réglementaire complète reste incomplète. Aucun statut R n'est fermé.
