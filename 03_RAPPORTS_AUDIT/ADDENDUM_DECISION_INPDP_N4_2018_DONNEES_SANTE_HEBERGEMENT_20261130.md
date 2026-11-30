@@ -355,3 +355,12 @@ Une recherche ciblée complémentaire des domaines institutionnels ANCS et INEAS
 La substitution de l'ANSI par l'ANCS (décret-loi n°2023-17, art.27 et 29–30, en vigueur depuis le 11/09/2023) est déjà intégrée à la lecture actuelle de l'article 14. L'INEAS demeure le troisième organisme désigné. Aucun élément public consulté dans ce lot ne permet de confirmer qu'une décision conjointe révisée a été publiée après cette substitution.
 
 **Conclusion de recherche, sans extrapolation :** les pièces sont non retrouvées dans le corpus public institutionnel consulté ; leur inexistence n'est pas démontrée. Les demandes de preuve restent : cahier des charges et versions, référence de la décision conjointe, liste officielle des hébergeurs santé, décisions individuelles d'agrément, et clarification des accès distants/support. Aucun contact ou demande d'information n'a été envoyé.
+
+
+### 16. Vérification complémentaire du CIMS et de son centre de données (30/11/2026)
+
+Le site officiel du CIMS indique qu'il s'agit d'un établissement public à caractère non administratif relevant du ministère de la Santé, créé par la loi n°92-19 du 3 février 1992 (https://www.cims.tn/about-us/). Sa page « Réseaux CIMS » décrit le réseau national de santé, les services d'hébergement de sites web de structures sanitaires et une infrastructure reliant environ 280 structures publiques selon des indicateurs 2020 (https://www.cims.tn/reseaux-cims/).
+
+Le portail officiel des marchés publics HAICOP recense en 2026 l'appel d'offres Tender-101191, « Maintenance du centre de données du CIMS pour 03 ans », publié le 25/03/2026 et mis à jour le 07/08/2026 (https://www.marchespublics.gov.tn/fr/appels-doffres/Tender-101191). Cette source confirme l'existence d'un centre de données et d'un marché de maintenance, non une qualification/agrément d'hébergeur santé selon l'article 16, ni l'approbation INPDP d'un contrat, ni l'admissibilité de pharmacies privées ou d'un éditeur SaaS.
+
+**Conclusion :** CIMS constitue une piste institutionnelle documentée pour le secteur public de santé ; aucune preuve publique examinée ici n'établit son agrément spécifique au titre de l'article 16 pour les traitements officinaux PHARM’OS. Le statut reste à confirmer par la décision d'agrément/qualification, son champ exact, le cahier des charges conjoint et le contrat approuvé INPDP. Aucun contact ou demande n'a été effectué.
