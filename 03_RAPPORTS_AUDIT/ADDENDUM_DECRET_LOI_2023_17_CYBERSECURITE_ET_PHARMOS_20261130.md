@@ -79,7 +79,7 @@ Il ne faut pas présumer qu'un seul audit, un seul agrément ou un seul label r�
 |---|---|---|
 | CYB-01 | Obtenir la position écrite ANCS sur l'assujettissement éventuel de l'éditeur PHARM’OS à l'art.6(4) | Non sollicité |
 | CYB-02 | Qualifier les fournisseurs d'hébergement/cloud et leurs obligations d'audit | Prestataires réels non inventoriés |
-| CYB-03 | Obtenir les listes officielles d'auditeurs/organismes autorisés et de fournisseurs N-Cloud/G-Cloud | À obtenir |
+| CYB-03 | Obtenir la liste officielle ANCS des fournisseurs cloud labellisés (version 6.1 du 17/09/2026 retrouvée), vérifier le statut à jour des labels, et obtenir la liste des auditeurs/organismes autorisés | Liste cloud v6.1 obtenue ; validité à revérifier ; liste auditeurs à obtenir |
 | CYB-04 | Vérifier le référentiel conjoint INPDP/ANCS/INEAS de l'art.14 décision n°4/2018 | Non retrouvé dans les sources consultées |
 | CYB-05 | Définir la séparation des preuves entre audit cyber et audit santé INPDP | À instruire juridiquement |
 | CYB-06 | Cartographier les systèmes, réseaux, environnements, sous-traitants, régions et flux réellement utilisés par PHARM’OS | Non effectué |
