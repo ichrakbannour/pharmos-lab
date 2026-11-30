@@ -339,3 +339,5 @@ Ces opérations sont éditoriales uniquement. Aucun rôle, permission, conventio
 - Bilan final : [clôture du premier cycle d'audit documentaire PHARM'OS](BILAN_CLOTURE_PREMIER_CYCLE_AUDIT_DOCUMENTAIRE_PHARMOS_20261130.md).
 - Périmètre clos : premier cycle de consolidation documentaire sur le dépôt canonique `ichrakbannour/pharmos-lab`, branche `main` ; 123 rapports Markdown indexés, 158 liens contrôlés, 0 cible manquante ; dépendances P0/architecture/lots et reliquats A-PRO-12/A-PRO-18/ARB-03 documentés.
 - Les sujets métier, juridiques et techniques listés dans ce bilan restent ouverts selon leurs statuts. **Cette clôture ne vaut ni GO P0, ni GO STOCK, ni validation d'architecture, ni Lot 0.** Aucun test, prototype, build, migration, déploiement ou service système n'a été exécuté.
+
+- **Recontrôle final après indexation du bilan de clôture :** 125 fichiers Markdown dans `03_RAPPORTS_AUDIT/`, dont le README ; **124 rapports, 124 indexés** ; README 129 liens et tableau 31 liens, soit **160 liens vérifiés, 0 cible manquante**.
