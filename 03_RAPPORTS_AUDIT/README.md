@@ -262,3 +262,5 @@ Les dossiers R50 et R52–R55 ont été complétés après vérification des for
 - **[Vérification d'intégrité des liens — index et tableau de pilotage](VERIFICATION_INTEGRITE_LIENS_INDEX_PILOTAGE_20261130.md)** — 30/11/2026 ; 128 liens README + 30 liens tableau vérifiés (158, 0 cassé) ; 123/123 rapports Markdown du dossier indexés (124 fichiers avec le README) ; chemins URL-encodés inclus.
 
 - **[Cartographie des actions PO A-PRO-01 à A-PRO-24 — état courant](CARTOGRAPHIE_ACTIONS_PO_APRO01_APRO24_ETAT_COURANT_20261130.md)** — 30/11/2026 ; 23 actions actives cartographiées après retrait d'A-PRO-19 ; sépare les 4 conditions bloquantes d'ouverture P0, les dépendances par prototype/lot, les couvertures partielles et les reliquats A-PRO-12/A-PRO-18.
+
+- **[Bilan de clôture du premier cycle d'audit documentaire PHARM'OS](BILAN_CLOTURE_PREMIER_CYCLE_AUDIT_DOCUMENTAIRE_PHARMOS_20261130.md)** — 30/11/2026 ; clôture du cycle documentaire sur le dépôt canonique : 123/123 rapports indexés, 158 liens vérifiés sans cible manquante, dépendances et écarts résiduels consolidés ; aucun GO technique ni statut métier modifié.
