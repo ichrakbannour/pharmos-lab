@@ -103,3 +103,12 @@ Les numéros manquants dans cette liste ne sont pas supposés absents du projet 
 Le dépôt présente une couverture solide des audits et de la réconciliation des décisions, mais il n'est pas encore une base documentaire totalement exhaustive. Les écarts les plus structurants ne sont pas des problèmes de mise en forme : ce sont la disponibilité individuelle de sources maîtresses, le chaînage des rapports d'exécution et la comparaison systématique des versions d'extensions avec leurs sources originales.
 
 Cette cartographie ne modifie aucun statut D ou R, ne crée aucune décision PO, ne ferme aucun point réglementaire et n'autorise aucune opération technique. Elle sert de plan de travail pour poursuivre la centralisation et la réconciliation documentaire.
+
+
+## 8. Complément de contrôle des sources d'architecture et des rapports d'exécution (30/11/2026)
+
+- Les originaux ARB-01 et A-JUR-01 ont été extraits et relus ; tailles et empreintes exactes vérifiées. Le [rapprochement ARB-01 / A-JUR-01 / PT-13](../05_ARCHITECTURE/RAPPROCHEMENT_ARB01_AJUR01_PT13_ET_DECISIONS_PO_20261130.md) explicite leur portée, leur dépendance aux décisions PO et la distinction entre clôture documentaire de PT-13 et exécution technique.
+- A-PRO-15 ne signifie pas que PT-13 est déjà exécuté ou clos : la clôture selon RÉF-4 reste une condition ; le registre indique qu'aucune mesure PT-13 ni aucun prototype n'existent à la date de référence.
+- Le manifeste des rapports d'exécution consigne les tailles, dates et SHA-256 de P66, P69–P88 (liste non continue), P81-DOC et du dossier support P78.
+- Le triage automatisé a identifié des éléments nécessitant une revue manuelle : chemins locaux, IP, références aux mots de passe/accès, variables d'environnement et jetons. P76 comporte une description d'empreintes courtes d'un jeton et d'une lecture de variable d'environnement ; P77/P78 portent sur l'identité Genspark et les accès. Aucun rapport n'est déclaré publiable sans revue manuelle ; les originaux restent dans l'archive, sans publication brute.
+- Le rapport P76 n'est pas qualifié de fuite avérée : il est placé en quarantaine de revue renforcée avant toute copie publique.
