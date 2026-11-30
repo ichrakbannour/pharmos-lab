@@ -234,3 +234,8 @@ Les dossiers R50 et R52–R55 ont été complétés après vérification des for
 ### Croisement v1.2.16 / décisions PO postérieures (30/11/2026)
 
 - [Croisement des blocs v1.2.16 avec les décisions PO postérieures](CROISEMENT_V1_2_16_DECISIONS_PO_POSTERIEURES_20261130.md) — applique la priorité de la décision gouvernance du 20/11, de la clarification TVA et de la matrice PO v1.3.5 du 27/11 ; qualifie DSP-15.5/HAR-36, les réserves QPF/HAR/VEF et les permissions financières non créées. Aucun statut ni GO technique modifié.
+
+
+### Réconciliation du registre d'actions v1.3.11 — 30/11/2026
+
+- [Réconciliation du registre d'actions v1.3.11 — archive vs dépôt](RECONCILIATION_REGISTRE_ACTIONS_V1_3_11_ARCHIVE_DEPOT_20261130.md) — identifie les annotations A2, DSP/QPF et gouvernance ajoutées à la source du 11/11 ; elles déclarent ne modifier aucun statut ni créer d'action. La v1.3.11 est historique et antérieure aux décisions PO des 20–28/11 ; le tableau de pilotage du 30/11 reste la vue courante.
