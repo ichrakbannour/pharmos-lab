@@ -94,3 +94,37 @@ Il ne faut pas présumer qu'un seul audit, un seul agrément ou un seul label r�
 - Aucun statut D, R, VEF, ARB, A-PRO, GO P0 ou GO STOCK n'est modifié.
 
 **Conclusion :** le décret-loi n°2023-17 ajoute une voie de vérification cyber distincte de l'autorisation et de l'hébergement santé INPDP. La priorité est de qualifier juridiquement l'éditeur SaaS et les fournisseurs d'hébergement, d'obtenir les listes officielles et de clarifier l'articulation des audits.
+
+## 9. Liste officielle ANCS des fournisseurs cloud labellisés — version 6.1
+
+Une liste publique a été retrouvée sur le site officiel de l'ANCS :
+https://www.ancs.tn/sites/default/files/2026-10/liste-label-cloud-ANCS-fr-071026.pdf
+
+Le PDF porte **version 6.1, date 17/09/2026** (historique de versions inclus dans le document). C'est la dernière version publique retrouvée lors du contrôle du 30/11/2026 ; aucune version postérieure n'a été identifiée dans les sources consultées.
+
+### Fournisseurs et périmètres affichés
+
+| Fournisseur | Label | Services mentionnés | Date / durée indiquées | Observation au document |
+|---|---|---|---|---|
+| Tunisie Télécom | N-Cloud | IaaS, espace de colocation | Délivré le 18/07/2025, 1 an ; délai de renouvellement 17/04/2026 | En attente de complétude des exigences de l'article 12 pour renouvellement |
+| Dataxion | N-Cloud | Espace de colocation | Délivré le 12/07/2025, 1 an ; délai de renouvellement 11/04/2026 | En attente de complétude des exigences de l'article 12 pour renouvellement |
+| Réseaux Formation et Conseils (RFC) | N-Cloud | IaaS, PaaS | Délivré le 12/07/2025, 1 an ; délai de renouvellement 11/04/2026 | En attente de complétude des exigences de l'article 12 pour renouvellement |
+| Next Step IT | N-Cloud | IaaS, PaaS, SaaS, colocation | Délivré le 04/04/2026, 1 an ; échéance indiquée 03/01/2027 | Offres SaaS nommées : Zimbra, Veeam, Nakivo et Zabbix |
+| NEOledge | N-Cloud | SaaS | Délivré le 11/09/2026, 1 an ; échéance indiquée 10/06/2027 | ELISE en mode SaaS (GED, GEC, BPM, parapheur électronique, capture) |
+| Focus Technology Solutions | N-Cloud | IaaS | Délivré le 12/04/2026, 1 an ; échéance indiquée 11/04/2027 | Ligne de la page 4 du même document |
+
+**Prudence sur le statut :** les lignes Tunisie Télécom, Dataxion et RFC comportent explicitement une réserve de renouvellement et des échéances de dépôt déjà passées à la date du document. Il ne faut donc pas les présenter comme labels renouvelés ou valides sans confirmation actualisée. Pour Next Step IT, NEOledge et Focus Technology Solutions, les dates de validité indiquées dans le document doivent être revérifiées à la date d'une éventuelle sélection ; la liste est datée du 17/09/2026 et n'est pas une confirmation en temps réel au 30/11/2026.
+
+Le document précise également que l'usage et la mention du label doivent rester limités au périmètre effectivement labellisé et à sa période de validité. À compter du 1er janvier 2027, les dossiers d'octroi ou de renouvellement doivent inclure un PCA et un PRA élaborés, validés et à jour, ainsi que les justificatifs d'engagement dans une certification ISO 22301 ou le certificat correspondant, le cas échéant.
+
+### Limite essentielle pour PHARM’OS
+
+Cette liste établit l'existence d'un dispositif public N-Cloud et identifie des offres labellisées par périmètre. Elle ne constitue **pas** une liste d'hébergeurs de données de santé agréés au titre de l'article 16 de la décision INPDP n°4/2018. Aucun des fournisseurs listés n'est déclaré agréé pour les données de santé sur cette seule base.
+
+Pour toute sélection ultérieure, il faudra vérifier séparément :
+- le label cloud encore valide à la date du choix et couvrant exactement les services utilisés (IaaS, PaaS, SaaS, colocation) ;
+- les lieux physiques et accès d'exploitation ;
+- l'agrément/qualification spécifique santé prévu par la décision INPDP n°4/2018 ;
+- la décision conjointe INPDP/ANCS/INEAS, le contrat d'hébergement approuvé et les obligations propres à chaque responsable de traitement.
+
+**État :** recherche et lecture documentaires seulement ; aucun fournisseur contacté, évalué techniquement, sélectionné ou qualifié pour PHARM’OS.
