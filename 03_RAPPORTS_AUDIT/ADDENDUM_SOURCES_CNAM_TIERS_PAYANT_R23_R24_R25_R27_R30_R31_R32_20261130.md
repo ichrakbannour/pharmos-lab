@@ -381,3 +381,52 @@ Cette notice est un index documentaire, non la publication primaire. Elle confir
 - Avenant n°7 : PDF direct SPOT déjà lu visuellement selon §11 ; approbation administrative et consolidation juridique non établies.
 - Délais de paiement : contradiction 14/60 non résolue.
 - R23–R33 ouverts ; Option B inchangée ; aucun flux CNAM/mutuelle actif ou autorisé V1.
+
+
+
+## 16. Avenant n°5 récupéré et lu intégralement — correction du constat antérieur (30/11/2026)
+
+La page d'archive SPOT relative à l'entrée « Avenant N 5-2024 » (28/12/2023) conduit à une page article individualisée, puis à un PDF directement embarqué. Le fichier est maintenant accessible publiquement et a été ouvert sur ses trois pages, contrôlées visuellement :
+
+- Page article SPOT : https://spot.tn/index.php?id=1133&mayor=articles
+- PDF direct : https://spot.tn/media/articles/Avenant%20N5-2024.pdf
+- Page d'archive : https://spot.tn/index.php?cat=14&mayor=articles&page=6
+
+### 16.1 Contenu vérifié sur le PDF (3 pages)
+
+Le document porte le titre « Convention sectorielle des pharmaciens d'officine — Avenant n°5 ». Il identifie la CNAM et le Syndicat des Pharmaciens d'Officine de Tunisie comme parties. La date manuscrite/portée est « Fait à Tunis, le 27 DEC 2023 » ; les signatures et cachets des deux parties sont visibles sur la page 3.
+
+- **Article 1 — continuité d'activité en cas de décès ou de cession :** organise le maintien temporaire du code conventionnel du pharmacien décédé, dans la limite de 30 jours et sous conditions de désignation/autorisation d'un pharmacien responsable ; en cas de cession, le code reste valable jusqu'à la passation définitive et le pharmacien acquéreur doit déposer sa demande d'adhésion dans un délai maximal de 10 jours après passation.
+- **Article 2 — commissions paritaires régionales :** crée une deuxième commission au Grand Tunis et répartit les compétences territoriales entre Tunis/Ben Arous et Ariana/Manouba.
+- **Article 3 — modification de l'article 40 de la convention :** paiement intégral du pharmacien dans un délai de **14 jours ouvrables** à compter de la réception du décompte. À titre exceptionnel et transitoire, **pour l'année 2024 seulement**, le délai pouvait être prolongé jusqu'à un maximum de **60 jours** à compter de la réception du décompte.
+- **Article 4 :** engagement de la caisse à payer les rejets non conventionnels consécutifs aux changements des codes PCT avant le 31/12/2023.
+- **Article 5 :** engagement de simplification et modernisation des échanges ; les modalités et procédures techniques du système d'échange électronique devaient faire l'objet d'un avenant entre les parties dans un délai maximal d'un mois après la signature.
+- **Article 6 :** reconduction de la convention sectorielle pour une année à compter du **1er janvier 2024**.
+
+### 16.2 Portée probatoire et réserves
+
+Cette pièce est une copie contractuelle publiée par le site de l'organisation professionnelle signataire, comportant les signatures/cachets apparents des deux parties. La lecture visuelle confirme le texte reproduit ci-dessus. Elle n'établit toutefois pas, à elle seule :
+- l'authenticité indépendante des signatures ou le pouvoir des signataires ;
+- l'existence et le contenu d'un arrêté ministériel d'approbation ou d'une publication JORT propre à l'avenant n°5 ;
+- l'application de chacune des clauses à une pharmacie déterminée ;
+- l'état consolidé de la convention après les avenants n°6 et n°7.
+
+Le PDF SPOT est une source contractuelle de première main publiée par l'organisation signataire, mais ne doit pas être qualifié d'original administratif/JORT sans preuve supplémentaire.
+
+### 16.3 Rectifications des constats antérieurs
+
+Les sections 13, 14 et 15 précédentes indiquaient que le PDF n°5 n'avait pas été récupéré et que la clause alléguée de 60 jours ne pouvait pas être contrôlée. Ces formulations sont désormais **historiques et dépassées** pour l'avenant n°5.
+
+La contradiction historique est clarifiée : l'avenant n°5 fixe bien le principe de 14 jours ouvrables et une dérogation exceptionnelle plafonnée à 60 jours, expressément limitée à l'année 2024. Les sources médiatiques de décembre 2024 ne suffisaient pas à le démontrer ; le PDF signé publié sur SPOT apporte maintenant le texte primaire contractuel correspondant.
+
+L'avenant n°6 reste, lui, non lu : sa page article SPOT individualisée indique explicitement que l'utilisateur doit se connecter pour visualiser l'article et invite à contacter le secrétariat pour récupérer des identifiants. Aucun contournement de l'accès adhérent n'a été tenté. La page publique de repérage demeure : https://spot.tn/index.php?id=1207&mayor=articles. Le PDF, ses clauses, ses signatures et son éventuelle approbation restent à obtenir par voie autorisée.
+
+### 16.4 Conséquence pour PHARM'OS
+
+- Le délai de 60 jours de l'avenant n°5 n'est **pas** un délai courant démontré pour 2025 ou 2026 : il était explicitement transitoire pour 2024.
+- L'article 6 proroge la convention à compter du 01/01/2024 pour un an ; il ne suffit pas à lui seul à établir la situation de 2025–2026.
+- L'avenant n°7 signé le 15/01/2026 prévoit une prorogation d'un an à compter de cette date, mais l'articulation juridique complète avec l'avenant n°6 et la période du 01 au 14/01/2026 reste à vérifier.
+- L'avenant n°5 ne suffit donc pas à fixer le délai de paiement applicable en novembre 2026. L'avenant n°6, les actes d'approbation pertinents, le texte arabe officiel et une confirmation écrite de la CNAM restent nécessaires.
+- Aucun délai de paiement n'est encodé dans PHARM'OS ; aucun flux CNAM/mutuelle n'est activé ; option B inchangée ; R23–R33 restent ouverts.
+
+**Contrôle effectué :** lecture visuelle des 3 pages du PDF SPOT n°5. Aucune lettre envoyée, aucun contact externe, aucun accès adhérent tenté, aucune action technique ou activation produit.
