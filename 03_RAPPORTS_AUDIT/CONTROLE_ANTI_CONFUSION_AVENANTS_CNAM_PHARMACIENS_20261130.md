@@ -108,3 +108,35 @@ La chaîne CNAM–SPOT 2019 comporte désormais des références documentaires r
 - n°7 (document SPOT daté/signé du 15/01/2026).
 
 Cette liste est une chaîne de repérage et non une consolidation juridique. Les pièces intégrales, les annexes, les approbations, les dates d'effet, les clauses de durée et l'articulation entre avenants doivent être contrôlées avant toute conclusion sur la continuité conventionnelle. Les points R23–R33 restent ouverts et l'option B reste inchangée.
+
+
+## 8. Vérification complémentaire de la publication SPOT n°7 et de l'état documentaire affiché en 2026
+
+La page article SPOT dédiée à l'avenant n°7 est désormais reliée à un fichier PDF direct :
+- Article SPOT : https://spot.tn/?id=1288&mayor=articles
+- Pièce PDF liée (2 pages selon l'indexation du navigateur) : https://spot.tn/media/articles/Avenant%20N7-15-01-2026.pdf
+- Métadonnée article : titre « Avenant N 7-15-01-2026 », dernière modification affichée le 16/01/2026 à 10:54.
+
+Le lien direct et le nombre de pages sont repérés, mais le contenu du PDF n'a pas pu être extrait/lu dans cette passe. En conséquence, ne pas qualifier le document de « signé » ni résumer ses clauses sur la seule base du nom de fichier ou du nombre de pages. Il faut récupérer le PDF, vérifier les signatures et annexes, lire les deux langues le cas échéant, puis comparer article par article avec les avenants précédents et l'acte d'approbation.
+
+### État SPOT affiché au 30/11/2026
+
+La page d'accueil SPOT indexée récemment met également en avant :
+- « Affiche suspension CNAM FR » et sa version arabe, datées du 02/11/2026 ;
+- « Manuel de procédure pour le tiers payant et Ap », daté du 02/11/2026 ;
+- l'avenant n°7 du 15/01/2026.
+
+Ces titres prouvent l'existence de publications SPOT, pas à eux seuls l'acte officiel de suspension, le statut juridique actuel de la convention ou l'autorisation de réactiver le tiers payant. Ils renforcent cependant la nécessité d'obtenir le manuel complet, les deux affiches, la notification/ décision CNAM correspondante et une confirmation officielle écrite de l'état conventionnel et des modalités de facturation/remboursement à la date de la réponse.
+
+Source de la page d'accueil et des titres : https://spot.tn/ ; page article n°7 et PDF ci-dessus.
+
+### Mise à jour du registre de collecte
+
+| Pièce | Repérage | Contrôle restant |
+|---|---|---|
+| Avenant n°7 | PDF SPOT direct, 2 pages indexées | Récupération du binaire, signatures, annexes, contenu intégral, acte d'approbation/JORT, date d'effet |
+| Affiche suspension FR | Titre SPOT 02/11/2026 | Fichier original, auteur, date d'effet, portée, acte CNAM sous-jacent |
+| Affiche suspension AR | Titre SPOT 02/11/2026 | Texte arabe original, auteur, date d'effet, portée, acte CNAM sous-jacent |
+| Manuel tiers payant et Ap | Titre SPOT 02/11/2026 | Manuel intégral, version, champ d'application, procédure actuelle et articulation contractuelle |
+
+**Conclusion inchangée :** Option B ; aucun tiers payant CNAM/mutuelles activé ou autorisé V1 ; R23–R33 restent ouverts. La présence d'un manuel opérationnel ne constitue pas un GO produit et ne lève pas les exigences de preuve contractuelle/réglementaire.
