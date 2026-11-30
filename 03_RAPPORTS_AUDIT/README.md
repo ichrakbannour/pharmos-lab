@@ -10,7 +10,7 @@
 
 - **[Addendum sources EXT05 — retours médicaments et supervision R34/R35/R37](ADDENDUM_SOURCES_RETours_MEDICAMENTS_SUPERVISION_R34_R35_R37_20261130.md)** — 30/11/2026 ; loi 73-55 art. 13, code déontologie art. 12, loi 92-117 art. 8 et décret 2019-1013 ; distinction entre supervision, rappel administratif et retour patient ; R34/R35/R37 maintenus ouverts.
 
-- **[Addendum sources CNAM / tiers payant R23–R33](ADDENDUM_SOURCES_CNAM_TIERS_PAYANT_R23_R24_R25_R27_R30_R31_R32_20261130.md)** — 30/11/2026 ; convention de base 2019 et avenants 1–4 repérés (2020–2023) ; textes arabes intégraux, consolidation et statut 2026 à confirmer auprès de la CNAM ; annonce de suspension du 01/11/2026 à distinguer d'un acte CNAM ; option B inchangée.
+- **[Addendum sources CNAM / tiers payant R23–R33](ADDENDUM_SOURCES_CNAM_TIERS_PAYANT_R23_R24_R25_R27_R30_R31_R32_20261130.md)** — 30/11/2026 ; convention de base 2019, avenants 1–4 repérés et avenant n°7 signé CNAM/SPOT le 15/01/2026 (prorogation d'un an) ; avenants 5/6 et portée consolidée à confirmer ; suspension du tiers payant annoncée au 01/11/2026 et gel des paiements rapporté le 05/11/2026, actes officiels à obtenir ; option B inchangée.
 
 - **[Dossier de sources — TVA et prix réglementés R44/R51](DOSSIER_SOURCES_FISCALITE_PRIX_R44_R51_20261130.md)** — 30/11/2026 ; loi de finances 2018, art. 43 : relèvement 6 % → 7 % depuis 01/01/2018 ; veille PCT complétée jusqu'aux circulaires 47/48/49 de novembre, distinction prix/retraits/changements de codes et périmètre vétérinaire ; grille consolidée exhaustive toujours manquante, R44/R51 ouverts.
 
