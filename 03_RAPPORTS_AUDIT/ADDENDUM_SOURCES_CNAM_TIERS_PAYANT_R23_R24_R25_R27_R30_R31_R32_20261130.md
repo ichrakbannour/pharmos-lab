@@ -219,3 +219,25 @@ La lecture visuelle établit le contenu apparent du PDF publié et la présence 
 La TAP rapporte que le SPOT avait décidé le 25/10/2025 de ne pas renouveler la convention pour 2026 dans sa forme alors existante. La Presse rapporte la signature de l'avenant n°7 le 15/01/2026 et la reprise annoncée du tiers payant à la suite d'une réunion à Carthage. En octobre/novembre 2026, de nouvelles annonces de suspension et de gel des paiements sont rapportées par les médias. Ces événements sont distincts et ne peuvent être fusionnés en une seule conclusion de résiliation ou de continuité sans actes écrits officiels.
 
 R23–R33 restent ouverts ; option B inchangée ; aucun tiers payant CNAM/mutuelle activé ou autorisé V1.
+
+
+
+## 12. Clauses JORT 2019 sur durée, renonciation individuelle et règlements antérieurs (30/11/2026)
+
+Le PDF français du JORT n°34 du 26/04/2019 a été ouvert et les articles 92 et 95 à 97 localisés dans la convention sectorielle CNAM–pharmaciens (pages 1296–1297). Le document porte la mention « traduction française pour information » ; le texte arabe publié au JORT fait foi et doit être contrôlé avant toute interprétation juridique définitive.
+
+Constats textuels dans la traduction française informative :
+- **Article 92 :** convention applicable à compter de son approbation par le ministre des Affaires sociales ; échéance initiale au 31/01/2020 ; reconduction par avenant entre les deux parties signataires au moins un mois avant expiration.
+- **Article 95 :** un pharmacien peut renoncer à son conventionnement par lettre recommandée avec accusé de réception adressée à la CNAM ; la décision prend effet le 31e jour après réception.
+- **Article 96 :** après cessation de son adhésion, le pharmacien reste responsable de ses manquements antérieurs ; les dispositions conventionnelles de contentieux restent applicables à son activité antérieure ; symétriquement, la CNAM demeure tenue de respecter ses obligations de règlement pour les sommes dues au titre de l'activité conventionnelle antérieure à la cessation effective.
+- **Article 97 :** la réadhésion après renonciation est conditionnée au règlement des litiges et à l'exécution des sanctions éventuelles ; elle ne peut intervenir qu'après au moins un an à compter de la date d'effet de la renonciation, selon les règles de l'adhésion initiale.
+
+Source primaire de publication : [JORT n°34 du 26/04/2019 — PDF français informatif](https://lake.jort.tn/journal-officiel/fr/2019/034.pdf), notamment lignes/pages 2822–2838 du texte extrait ; copie SPOT de la convention : https://spot.tn/media/articles/SPOT-CNAM-Convention-14-Fev-2019-.pdf. Le JORT précise que la version française est une traduction pour information ; vérifier l'arabe officiel.
+
+### Conséquence d'analyse pour le dossier R23–R33
+
+La convention initiale prévoit un mécanisme de renonciation **par pharmacien**, avec forme, date d'effet et conséquences sur les créances antérieures. Il faut donc distinguer strictement : (a) annonce syndicale de suspension collective du tiers payant ; (b) éventuelle décision CNAM/acte administratif ; (c) renonciations individuelles de pharmacies et dates de réception ; (d) maintien des obligations de règlement des créances nées avant cessation effective de l'adhésion ; (e) éventuelles dispositions spéciales ou avenants postérieurs qui modifient ces articles.
+
+Cette lecture ne permet pas de conclure que chaque officine a renoncé à son conventionnement ni que toutes les créances seront effectivement payées sans examen des avenants, des faits et du droit applicable. Elle identifie une pièce et des questions précises à instruire auprès de la CNAM : accusés de réception individuels, date effective de cessation, état des créances antérieures, règles de liquidation et éventuelles dérogations postérieures.
+
+Aucune règle de gestion CNAM n'est créée dans PHARM'OS sur cette seule base. R23–R33 restent ouverts ; option B inchangée ; aucun flux CNAM/mutuelle activé ou autorisé V1.
