@@ -136,7 +136,7 @@ EXT03 prévoit une table `retention_policies` avec des catégories :
 
 Les actions à échéance envisagées sont archivage, anonymisation ou purge. Toutefois, les durées sont explicitement « à valider ». Le profil de conformité tunisien ne fournit pas, dans les documents examinés, des durées légales validées par catégorie.
 
-La décision INPDP n°4/2018, telle que reproduite dans le recueil institutionnel, renvoie à des durées maximales de conservation fixées par domaine et à l'anonymisation au-delà de la durée de traitement. Les décisions déterminant ces durées n'ont pas été retrouvées dans le corpus consulté.
+La décision INPDP n°4/2018, article 10 (texte arabe, pages imprimées 52–60 du recueil), prévoit une durée raisonnable définie par le responsable selon la nature et la finalité du traitement, l'information des personnes et la notification à l'INPDP ; le responsable peut demander l'approbation de cette durée dans le dossier d'autorisation. Le traitement ne doit pas excéder la durée nécessaire, sous réserve des exceptions prévues par le texte. La formulation de durée maximale fixée par domaine apparaît dans le projet de loi reproduit séparément dans le recueil et ne doit pas être attribuée à l'article 10 de la décision. Les durées propres aux obligations pharmaceutiques et les éventuelles décisions complémentaires restent à établir.
 
 Aucune durée ne doit donc être inventée, activée ou présentée comme une règle tunisienne confirmée. Il faut distinguer :
 1. durée légale de conservation de la pièce pharmaceutique ;
@@ -265,3 +265,8 @@ La décision définit la communication comme la possibilité donnée à un tiers
 Source : recueil institutionnel INPDP, décision n°4/2018, texte arabe, pages imprimées 52–60 (en particulier 52–58). https://www.inpdp.tn/Receuil_INPDP.pdf
 
 Le texte arabe est présent dans le recueil institutionnel. L'original signé autonome, une éventuelle publication JORT autonome, le cahier des charges conjoint prévu à l'article 14 et les décisions d'agrément des hébergeurs restent à obtenir. Aucune conclusion de conformité PHARM’OS n'est formulée.
+
+
+## 13. Renvoi à la matrice article par article — 30/11/2026
+
+La correspondance des exigences identifiées de la décision n°4/2018 avec les spécifications PHARM’OS est détaillée dans [la cartographie de conformité documentaire article par article](CARTOGRAPHIE_CONFORMITE_DOCUMENTAIRE_DECISION_INPDP_N4_2018_PHARMOS_20261130.md). Les articles 1, 3–5, 9, 11–12, 22 et 25–27 restent à extraire et contrôler séparément ; aucune exhaustivité article 1–35 n'est revendiquée à ce stade. Cette matrice distingue intentions de conception, pièces absentes et points à confirmer par l'INPDP. Elle ne constitue pas un audit technique ou une validation de conformité.
