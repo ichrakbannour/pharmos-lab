@@ -29,3 +29,8 @@ Ce contrôle vérifie l'existence des fichiers cibles, pas leur exhaustivité s�
 Aucun statut D, R, ARB, PT, QPF, HAR ou VEF n'est modifié. Aucun document maître métier n'est remplacé.
 
 **Conclusion :** l'index et le tableau de pilotage ne comportent aucun lien local cassé parmi les 153 occurrences contrôlées ; leur mise en forme a été assainie sans modification métier.
+
+
+## 4. Couverture de l'index des rapports
+
+Un contrôle complémentaire de l'arbre Git complet de la branche `main` a recensé **124 fichiers Markdown** dans `03_RAPPORTS_AUDIT/` (README exclu). Les 124 sont référencés dans le README : **0 rapport non indexé**. Le contrôle final des liens reste à 128 occurrences dans le README et 29 dans le tableau de pilotage, sans cible manquante.
