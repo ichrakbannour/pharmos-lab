@@ -250,3 +250,5 @@ Les dossiers R50 et R52–R55 ont été complétés après vérification des for
 - **[Croisement des dépendances des actions — P0, PT-13, ARB-01 et Lot 0](CROISEMENT_DEPENDANCES_ACTIONS_P0_ARCHITECTURE_LOTS_20261130.md)** — 30/11/2026 ; chaîne A-PRO-01/02/20 → A-TEC-02 → PT-13 → A-JUR-01/ARB-01 → A-PRO-21/Lot 0 ; identifie l'ambiguïté rédaction/approbation/relecture dans A-PRO-20/A-TEC-02 ; aucun statut ni GO modifié.
 
 - **[Addendum — obsolescence des références ARB-03 / INC-06 dans les livrables v1.3.2](ADDENDUM_OBSOLESCENCE_ARB03_INC06_PLAN_REGISTRE_V1_3_2_20261130.md)** — 30/11/2026 ; confirme que l'arbitrage PO option B du 27/11 clôt INC-06 côté périmètre et supersède ARB-03 ; identifie A-PRO-12 encore « Ouverte » dans le registre v1.3.2 comme reliquat à réconcilier ; R23–R33 restent ouverts.
+
+- **[Addendum — incohérence résiduelle ARB-03 dans le contrôle de la matrice PO v1.3.5](ADDENDUM_INCOHERENCE_ARB03_CONTROLE_MATRICE_PO_V1_3_5_20261130.md)** — 30/11/2026 ; le §8 quaterdecies clôt INC-06 côté périmètre, mais le §9.1 inclut encore ARB-03 dans « ARB-03 à ARB-14 : ouverts » ; correction éditoriale recommandée en prochaine version, R23–R33 restent ouverts.
