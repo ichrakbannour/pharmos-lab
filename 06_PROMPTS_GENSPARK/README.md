@@ -32,3 +32,6 @@ Le dossier GitHub ne contient toujours aucun prompt autonome ni rapport d'exécu
 Ces pièces ne sont pas encore centralisées ici. Leur publication devra être faite par lots, après contrôle de provenance, de cohérence avec les décisions PO ultérieures et de présence éventuelle de données sensibles. Les prompts ne seront publiés que si leur texte source original est retrouvé ; aucun prompt ne sera reconstitué de mémoire. Les rapports historiques ne valent pas autorisation de rejouer une mission ou d'exécuter des opérations techniques.
 
 - [Manifeste des rapports d'exécution de l'archive et revue de confidentialité](MANIFESTE_RAPPORTS_EXECUTION_ARCHIVE_ET_REVUE_CONFIDENTIALITE_20261130.md) — inventaire nominatif et SHA-256 des rapports P66–P88 ; triage de confidentialité ; P76/P77/P78 en revue renforcée ; aucune publication brute sans revue.
+
+
+**Revue manuelle P81–P88 (30/11/2026) :** [rapport de revue confidentialité et résidus](REVUE_MANUELLE_RAPPORTS_P81_P88_CONFIDENTIALITE_ET_RESIDUS_20261130.md). P81–P87 sont synthétisés sans publication brute ; P88 est bloqué au préflight, un test a été interrompu sans résultat et un résidu temporaire contenant un `codes.json` non ouvert est signalé. Aucun accès, nettoyage ou action système n'a été effectué.
