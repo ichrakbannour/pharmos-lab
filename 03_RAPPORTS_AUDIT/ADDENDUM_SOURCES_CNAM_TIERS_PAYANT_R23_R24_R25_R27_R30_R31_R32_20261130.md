@@ -1,7 +1,7 @@
 # PHARM'OS — Addendum de sources CNAM / tiers payant (R23–R33)
 
 **Date de vérification :** 30/11/2026  
-**Dépôt :** `ichrakbannour/pharmos-lab`, branche `main`  
+**Dépôt :** `ichrakbannour/pharmos-lab`, branche candidate `audit/remediation-documentaire-20261130`  
 **Portée :** complément de preuve à la traçabilité EXT04 ; aucune activation CNAM, aucun changement de statut R et aucune modification de l'option B.
 
 ## 1. Sources consultées
