@@ -90,6 +90,16 @@ La convention de base du 14/02/2019 prévoit à son article 92 une échéance au
 | n°3 | signé 27/12/2021 ; arrêté 17/01/2022 | JORT n°9 du 21/01/2022 | notice retrouvée ; archiver JORT officiel et annexe arabe |
 | n°4 | arrêté 12/09/2023 | JORT n°107 du 19/09/2023 | notice retrouvée ; archiver JORT officiel et annexe arabe |
 
+**Sources de repérage consultées (les notices privées ne remplacent pas le JORT officiel) :**
+- Convention de base 2019 : [PDF JORT n°34 du 26/04/2019](https://lake.jort.tn/journal-officiel/fr/2019/034.pdf) — source JORT ; le PDF français est une traduction pour information.
+- Avenant n°1 : [notice JORT n°48 / arrêté du 22/05/2020](https://9anoun.tn/fr/kb/jorts/jort-2020-048-c99f2/arrete-du-ministre-des-affaires-sociales-du-22-mai-2020-portant-approbation-de-lavenant-ndeg-1-a-la-convention-sectorielle-des-pharmaciens-d-officine-de-detail-conclue-entre-la-cai-3a2eaddb8a4af295be2415f579f09586) — notice/texte retranscrit ; PDF arabe officiel et annexe à récupérer.
+- Avenant n°2 : [notice JORT n°17 / arrêté du 12/02/2021](https://www.lois.tn/doc/48778) ; [copie PDF JORT n°17 via JurisiteTunisie](https://www.jurisitetunisie.com/download_jort.php?f=A2021_9990-F2021_017.pdf) — miroir documentaire, pas archive officielle directe.
+- Avenant n°3 : [notice de l'avenant n°3 et JORT n°9 du 21/01/2022](https://www.lois.tn/doc/72974) — notice de repérage ; PDF JORT arabe et annexe à archiver.
+- Avenant n°4 : [notice Diwan de l'arrêté du 12/09/2023](https://www.diwan.tn/fr/document/card/73095a13-b25e-41dc-9ad5-afdc576d6b32) et [référence JORT n°107 via Juridoc](https://www.juridoc.tn/document/loi-n--2004-71-du-2-aout-2004-portant-institution-d-un-regime-d-assurance-maladie/3266) — notices de repérage ; PDF JORT arabe et annexe à archiver.
+- Contexte opérationnel : [TAP, décision syndicale de ne pas renouveler pour 2026 (25/10/2025)](https://www.tap.info.tn/fr/Portail-Titres-de-l-actualit%C3%A9/19381228-le-syndicat-des) ; [TAP, suspension annoncée au 01/11/2026](https://www.tap.info.tn/fr/Portail-Titres-de-l-actualit%C3%A9/20749684-le-syndicat-des). Ces articles rapportent des positions syndicales, pas des actes CNAM.
+
+Aucun PDF officiel direct des avenants 1, 3 et 4 n'a encore été archivé dans cette branche ; pour l'avenant 2, la copie disponible provient d'un miroir. La recherche effectuée n'a pas établi l'existence ou l'absence d'un avenant postérieur à 2023 : la vérification doit se faire auprès du JORT/CNAM/Ministère, pas par extrapolation depuis les résultats web.
+
 **Demandes CNAM/ministère (à préparer, pas envoyer sans instruction) :**
 1. transmettre la chaîne complète des avenants 1–4 et tout avenant/accord postérieur, avec dates de signature, approbation et entrée en vigueur ;
 2. confirmer le texte consolidé actuellement applicable, les catégories de pharmacies conventionnées, les éventuelles renonciations individuelles et la situation au 30/11/2026 ;
