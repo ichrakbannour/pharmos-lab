@@ -172,6 +172,7 @@ Rapports d'audit et de suivi PHARM'OS.
 - [Journal de corrections PHARM'OS v1.3.1](JOURNAL_CORRECTIONS_PHARMOS_v1.3.1.md) et [v1.3.2](JOURNAL_CORRECTIONS_PHARMOS_v1.3.2.md) — historiques.
 - [Audit de cohérence v1.3.1](RAPPORT_AUDIT_FINAL_COHERENCE_PHARMOS_v1.3.1.md) et [v1.3.2](RAPPORT_AUDIT_FINAL_COHERENCE_PHARMOS_v1.3.2.md) — historiques, 04/11/2026.
 - [Plan directeur v1.3.2](PLAN_DIRECTEUR_FINALISATION_PHARMOS_v1.3.2.md), [registre d'actions v1.3.2](REGISTRE_ACTIONS_PHARMOS_v1.3.2.md) et [tableau GO P0 v1.3.2](TABLEAU_SYNTHESE_GO_P0_PHARMOS_v1.3.2.md) — sources historiques associées.
+- **[Registre d'actions PHARM'OS v1.3.3 — candidate de réconciliation](REGISTRE_ACTIONS_PHARMOS_v1.3.3.md)** — branche de travail uniquement ; A-PRO-12 clôturée pour le seul arbitrage INC-06 / option B, R23–R33 maintenus ouverts ; A-PRO-18 reste ouverte avec 64 décisions actives à examiner par lot. Le référentiel commun RÉF-1 à RÉF-10 est conservé sans modification.
 
 Ce dossier centralise les rapports de missions, audits, tests, anomalies, corrections et validations.
 
