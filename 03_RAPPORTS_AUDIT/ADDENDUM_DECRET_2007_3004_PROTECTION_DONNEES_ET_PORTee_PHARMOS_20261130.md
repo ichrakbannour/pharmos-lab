@@ -6,12 +6,14 @@
 
 ## 1. Identification et localisation dans le JORT
 
-Le décret n° 2007-3004 est daté du 27 novembre 2007. L’index du JORT identifie sa publication au **JORT n° 96 du 30 novembre 2007**, pages **4039 à 4041**. La notice de l’édition française indique explicitement « traduction française pour information » et requiert une connexion pour consulter le document intégral. La page d’index JORT est donc une preuve de localisation bibliographique dans le corpus du Journal officiel, mais le PDF primaire intégral n’a pas été téléchargé ni contrôlé dans cette passe.
+Le décret n° 2007-3004 est daté du 27 novembre 2007. L’index du JORT identifie sa publication au **JORT n° 96 du 30 novembre 2007**, pages **4039 à 4041**. La notice de l’édition française indique explicitement « traduction française pour information ». Une source institutionnelle plus directe a depuis été retrouvée : le PDF bilingue est hébergé sur le domaine officiel de l’INPDP, sous le nom `decret_3004.pdf`, et a été ouvert et contrôlé textuellement. Le recueil institutionnel INPDP daté du 10/10/2021 reproduit également le décret à partir de la page imprimée 35. Le PDF JORT demeure la publication officielle d’origine ; l’accès direct à son texte arabe du numéro 96 n’a pas encore été contrôlé dans cette passe.
 
 - Index JORT n° 96/2007 : https://jort.tn/view/journal-officiel/fr/2007/096/
 - Référence du PDF indiquée par l’index : https://lake.jort.tn/journal-officiel/fr/2007/096.pdf
+- PDF bilingue institutionnel INPDP : https://www.inpdp.tn/ressources/decret_3004.pdf
+- Recueil institutionnel INPDP (10/10/2021) : https://www.inpdp.tn/Receuil_INPDP.pdf
 
-Une base documentaire du DCAF reproduit le texte français et arabe, fournit les métadonnées de publication (JORT n° 96, 30/11/2007, pages 4039–4041) et propose des copies DOCX/PDF. Cette reproduction est une source secondaire de consultation, utile pour le contrôle du contenu, mais ne remplace pas l’exemplaire officiel du JORT ni la vérification d’éventuelles modifications ultérieures.
+Le PDF hébergé par l’INPDP contient le texte français et arabe du décret et a été consulté. Le recueil INPDP du 10/10/2021 confirme son inclusion dans le corpus institutionnel. La reproduction DCAF est une source secondaire supplémentaire. Aucun de ces éléments ne dispense de contrôler les modifications postérieures et les textes d’application.
 
 - Reproduction DCAF : https://legislation-securite.tn/latest-laws/decret-n-2007-3004-du-27-novembre-2007-fixant-les-conditions-et-les-procedures-de-declaration-et-dautorisation-pour-le-traitement-des-donnees-a-caractere-personnel/
 
@@ -54,8 +56,10 @@ Le présent addendum ne conclut pas que chaque fonctionnalité PHARM’OS exige 
 
 ## 5. Classement probatoire
 
-- **JORT n° 96/2007 :** source officielle de publication identifiée par son index ; accès au PDF intégral restreint/non réalisé ; version française signalée comme informative.
-- **DCAF / legislation-securite.tn :** reproduction secondaire bilingue consultée ; contenu exploitable pour repérage et analyse documentaire, non substitut au JORT.
+- **JORT n° 96/2007 :** source officielle de publication identifiée par son index ; version française signalée comme informative ; le PDF direct du numéro n’a pas été contrôlé dans cette passe.
+- **INPDP, `decret_3004.pdf` :** PDF bilingue institutionnel hébergé sur le domaine officiel de l’Instance, consulté ; source institutionnelle de première main pour le texte du décret, sans se substituer à la publication JORT d’origine.
+- **Recueil INPDP du 10/10/2021 :** compilation institutionnelle multilingue qui répertorie et reproduit le décret ; ne certifie pas à elle seule l’état consolidé du droit au 30/11/2026.
+- **DCAF / legislation-securite.tn :** reproduction secondaire bilingue consultée ; utile pour recoupement, non substitut au JORT.
 - **Statut juridique courant :** non certifié par ce seul contrôle ; la mention « en vigueur » affichée par la base secondaire n'est pas, à elle seule, une consolidation officielle suffisante au 30/11/2026.
 - **Conformité PHARM’OS :** non évaluée et non déclarée.
 
@@ -63,4 +67,4 @@ Le présent addendum ne conclut pas que chaque fonctionnalité PHARM’OS exige 
 
 Aucune formalité n'a été déposée, aucune autorisation demandée, aucune lettre envoyée, aucun contact INPDP effectué et aucune fonctionnalité technique examinée ou activée. Les points réglementaires concernés restent ouverts selon leur registre de référence. Aucun statut R, VEF, ARB ou A-PRO n'est modifié ; aucun GO P0/GO STOCK n'est donné.
 
-**Contrôle effectué :** index JORT n° 96/2007 et reproduction bilingue DCAF consultés le 30/11/2026. Le PDF officiel primaire et sa version arabe restent à obtenir/contrôler.
+**Contrôle actualisé :** index JORT n° 96/2007, PDF bilingue institutionnel INPDP `decret_3004.pdf`, recueil INPDP du 10/10/2021 et reproduction DCAF consultés le 30/11/2026. Le texte arabe du PDF INPDP a été retrouvé ; le PDF du JORT n° 96 lui-même et la consolidation juridique postérieure restent à contrôler.
