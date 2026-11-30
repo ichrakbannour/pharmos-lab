@@ -262,3 +262,32 @@ Un autre article rapporte qu'un accord de prolongation de la convention a été 
 **Point de contradiction à ne pas masquer :** le 06/11/2026, le SPOT a rappelé publiquement un délai de 14 jours ; les articles de décembre 2024 attribuaient à l'avenant n°5 une extension à 60 jours. L'avenant n°7, lu dans cette passe, ne fixe pas explicitement un nombre de jours de paiement : il institue le principe premier déposé–premier payé et harmonise les délais de traitement. Sans lecture de l'avenant n°5, de l'avenant n°6 et de leurs éventuelles approbations, il est impossible de conclure si le délai contractuel applicable en 2026 est 14 jours ouvrables, 60 jours, ou s'il existe une autre articulation.
 
 **Conséquence produit et preuve :** ne pas encoder 14 ou 60 jours comme règle CNAM courante dans PHARM'OS. Obtenir les originaux n°5 et n°6, l'arrêté/JORT éventuel, la version arabe et une confirmation CNAM écrite du délai applicable aux créances selon date de dépôt, régime (ordinaire/APCI/accord préalable), et catégorie de dossier. R23–R33 restent ouverts ; aucun flux activé ; option B inchangée.
+
+
+## 11. Nouvelle passe de recherche SPOT — publications du 02/11/2026 et limites d'accès (30/11/2026)
+
+Une nouvelle recherche web ciblée confirme, sur les pages publiques indexées du SPOT, les trois publications suivantes, toutes datées du **02/11/2026** :
+
+| Publication SPOT | Page publique de repérage | Ce qui est établi | Ce qui ne l'est pas |
+|---|---|---|---|
+| Affiche suspension CNAM FR | https://spot.tn/index.php?cat=14&mayor=articles | Le titre exact et la date 02/11/2026 apparaissent dans la liste publique indexée | Le fichier joint, son contenu, son auteur, son champ d'application et l'acte CNAM sous-jacent |
+| Affiche suspension CNAM AR | https://spot.tn/index.php?cat=14&mayor=articles | Le titre exact et la date 02/11/2026 apparaissent dans la liste publique indexée | Le fichier arabe original, sa traduction contrôlée, son contenu et l'acte CNAM sous-jacent |
+| Manuel de procédure pour le tiers payant et Ap | https://spot.tn/index.php?cat=14&mayor=articles | Le titre exact et la date 02/11/2026 apparaissent dans la liste publique indexée | Le manuel intégral, sa version, ses auteurs, son périmètre et son statut d'approbation |
+
+La page d'accueil SPOT indexée confirme également ces trois titres parmi les actualités mises en avant : https://spot.tn/
+
+Les pages d'archives SPOT qui listent les avenants n°5 et n°6 ont également été retrouvées dans les résultats indexés :
+- n°5 : https://spot.tn/index.php?cat=14&mayor=articles&page=6 — entrée « Avenant N 5-2024 », datée du 28/12/2023, ainsi qu'une entrée distincte « communique CNAM -28-12-2023 -Avenant N 5 » ;
+- n°6 : https://spot.tn/index.php?cat=14&mayor=articles&page=4 — entrée « Avenant N 6-2025 », datée du 03/01/2025.
+
+**Limite technique de cette passe :** l'ouverture directe des pages d'archives SPOT a échoué avec une erreur de cache du navigateur de recherche. Les recherches ciblées sur le domaine SPOT n'ont pas exposé les URL des fichiers joints. Aucun PDF n°5, n°6, aucune affiche et aucun manuel n'a donc été téléchargé ou lu dans cette passe. Il serait incorrect de fabriquer une URL de fichier ou de présenter les publications comme des textes intégralement contrôlés.
+
+### Conséquence pour le dossier probatoire
+
+1. Les métadonnées publiques des trois publications du 02/11/2026 sont maintenant corroborées par la page d'accueil et la page d'actualités SPOT.
+2. Elles ne constituent pas une décision CNAM, une notification individuelle, une modification conventionnelle ou une preuve de remboursement.
+3. Les avenants n°5 et n°6 demeurent repérés par titre/date, mais leurs clauses, signatures, annexes et éventuelles approbations restent non vérifiées.
+4. Le conflit relatif au délai de paiement (14 jours ouvrables dans l'article 40 de la convention initiale ; allégation médiatique d'un délai de 60 jours attribué à l'avenant n°5 ; position SPOT réaffirmant 14 jours en novembre 2026) demeure non résolu. Aucun délai ne doit être encodé dans PHARM'OS sur cette base.
+5. Les demandes de pièces originales à CNAM/SPOT/ministère restent à préparer ; aucun courrier n'est envoyé et aucun contact externe n'est engagé.
+
+**Statut inchangé :** R23–R33 restent ouverts ; Option B inchangée ; aucun flux CNAM/mutuelle activé ou autorisé V1 ; aucun GO, changement de statut, développement ou opération technique n'est déclenché par cette recherche.
