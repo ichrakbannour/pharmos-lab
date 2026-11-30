@@ -308,3 +308,10 @@ Ces opérations sont éditoriales uniquement. Aucun rôle, permission, conventio
 - README d'audit : retours à la ligne Markdown normalisés ; une ancienne entrée de contrôle des renvois retirée au profit de l'entrée mise à jour ; deux entrées du même addendum EXT05 regroupées en une seule référence couvrant R38–R41.
 - Tableau de pilotage : retours à la ligne littéraux `\\n` convertis en vrais séparateurs Markdown ; les références répétées dans des sections différentes ont été conservées lorsqu'elles servent de renvoi contextuel.
 - Contrôle après mise à jour : aucun `\\n` littéral restant dans les deux fichiers ; les liens des nouveaux rapports restent présents. Aucun statut métier ou technique modifié.
+
+
+## Intégrité des liens — index et tableau — 30/11/2026
+
+- Livrable : [vérification d'intégrité des liens](VERIFICATION_INTEGRITE_LIENS_INDEX_PILOTAGE_20261130.md).
+- Contrôle sur l'arbre Git complet de `main` : README = 126 liens locaux, tableau = 27 ; **0 lien manquant** après décodage des chemins URL-encodés.
+- Mise en forme du README et du tableau normalisée ; aucune modification métier, statut ou GO.
