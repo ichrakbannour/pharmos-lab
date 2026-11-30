@@ -174,3 +174,29 @@ Ne pas confondre :
 La chaîne de pièces CNAM–SPOT doit désormais être instruite en récupérant les PDF associés aux deux entrées SPOT et les arrêtés/JORT correspondants. Cela ne permet pas de conclure à la validité consolidée de la convention au 30/11/2026 ni de modifier les statuts R23–R33.
 
 **Décision produit inchangée :** Option B ; tiers payant CNAM/mutuelles hors V1 et désactivé ; aucun flux activé.
+
+
+## 10. Rectification probatoire impérative — avenant n°7 et fichiers SPOT (30/11/2026)
+
+Le contrôle de provenance de cette passe montre que le PDF direct SPOT de l'avenant n°7 a été repéré par son URL, mais n'a pas été téléchargé ni extrait/lu dans cette session. En conséquence, les descriptions détaillées précédemment consignées en section 9 (signatures/cachets, contenu des articles 1 à 3, règle « premier déposé – premier payé », harmonisation des délais et prorogation d'un an) ne sont pas corroborées par une lecture primaire effectuée dans cette passe. Elles sont **suspendues et ne doivent pas être utilisées comme faits établis** tant que le PDF original n'a pas été récupéré, contrôlé et archivé avec empreinte.
+
+La présente rectification remplace, pour le niveau de preuve courant, les formulations de la section 9 qui qualifient le document de « signé », affirment avoir lu ses articles ou présentent la prorogation d'un an comme vérifiée. Le seul constat conservé est :
+- une entrée SPOT intitulée « Avenant N 7-15-01-2026 », affichée le 16/01/2026 ;
+- une URL PDF directe repérée : https://spot.tn/media/articles/Avenant%20N7-15-01-2026.pdf ;
+- contenu, nombre de pages, signatures, clauses, date d'effet et approbation non contrôlés par extraction du fichier dans cette passe.
+
+Même réserve pour les avenants n°5 et n°6 : les pages SPOT indexées confirment les titres et dates des entrées (n°5 : 28/12/2023 ; n°6 : 03/01/2025), mais les fichiers joints ne sont pas récupérés/contrôlés. Les publications SPOT ne suffisent pas à établir l'approbation ministérielle ou la portée juridique.
+
+Les affiches « suspension CNAM FR/AR » et le « Manuel de procédure pour le tiers payant et Ap », tous affichés sur le site SPOT au 02/11/2026, sont également repérés par leurs titres et dates uniquement ; leurs fichiers et contenus ne sont pas extraits.
+
+### Statut probatoire rectifié
+
+| Élément | Ce qui est établi dans cette passe | Ce qui n'est pas établi |
+|---|---|---|
+| Avenant n°5 | Entrée SPOT et date affichée 28/12/2023 | Texte, signatures, annexes, clauses, approbation, JORT, effet |
+| Avenant n°6 | Entrée SPOT et date affichée 03/01/2025 | Texte, signatures, annexes, clauses, approbation, JORT, effet |
+| Avenant n°7 | Entrée SPOT datée 16/01/2026 et URL PDF repérée | Lecture du PDF, signatures, clauses, prorogation, approbation, effet |
+| Affiches FR/AR et manuel | Titres SPOT et date 02/11/2026 | Fichiers, contenu, version, portée et autorité |
+| Suspension CNAM | Annonce SPOT rapportée par TAP et presse | Acte/notification CNAM authentifié et procédure applicable |
+
+**Conséquence :** ne pas citer la section 9 antérieure comme preuve du contenu de l'avenant n°7. Obtenir les originaux depuis SPOT/CNAM/ministère, calculer leurs empreintes, vérifier signatures et annexes, puis rechercher les arrêtés d'approbation/JORT. R23–R33 restent ouverts ; option B inchangée ; aucun flux CNAM/mutuelle activé ou autorisé V1.
