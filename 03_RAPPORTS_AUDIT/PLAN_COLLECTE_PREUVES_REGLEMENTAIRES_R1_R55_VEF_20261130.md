@@ -3,7 +3,7 @@
 **Date :** 30/11/2026  
 **Dépôt :** `ichrakbannour/pharmos-lab`  
 **Branche :** `audit/remediation-documentaire-20261130`  
-**Version :** candidate v1.0  
+**Version :** candidate v1.1 — intégration avenant CNAM n°7 et matrice de provenance VEF  
 **Objet :** convertir les lacunes documentaires identifiées en demandes de pièces, responsabilités de collecte, critères d'acceptation et dépendances traçables.  
 **Portée :** plan documentaire uniquement. Aucun courrier n'est envoyé, aucune autorisation n'est déposée, aucun statut R/VEF n'est fermé et aucune fonction PHARM'OS n'est activée.
 
