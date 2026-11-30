@@ -315,3 +315,11 @@ Ces opérations sont éditoriales uniquement. Aucun rôle, permission, conventio
 - Livrable : [vérification d'intégrité des liens](VERIFICATION_INTEGRITE_LIENS_INDEX_PILOTAGE_20261130.md).
 - Contrôle sur l'arbre Git complet de `main` : README = 126 liens locaux, tableau = 27 ; **0 lien manquant** après décodage des chemins URL-encodés.
 - Mise en forme du README et du tableau normalisée ; aucune modification métier, statut ou GO.
+
+
+## Cartographie consolidée des actions PO — 30/11/2026
+
+- Livrable : [cartographie A-PRO-01 à A-PRO-24](CARTOGRAPHIE_ACTIONS_PO_APRO01_APRO24_ETAT_COURANT_20261130.md).
+- 23 actions A-PRO actives recensées (A-PRO-19 retirée). Les quatre conditions bloquantes d'ouverture P0 sont A-PRO-01, A-PRO-02, A-PRO-20 et A-TEC-02 ; les autres décisions dépendent des prototypes, de l'architecture ou des lots concernés.
+- A-PRO-12 : arbitrage INC-06 du périmètre déjà rendu, reliquat de registre à réconcilier ; A-PRO-18 : compteur historique à corriger, arbitrages toujours à traiter par lot. Les couvertures partielles ARB-04 à ARB-14 ne sont pas déclarées closes.
+- Aucun arbitrage, statut, GO ou droit technique modifié.
