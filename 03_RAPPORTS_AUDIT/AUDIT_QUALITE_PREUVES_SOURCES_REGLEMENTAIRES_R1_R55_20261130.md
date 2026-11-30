@@ -234,3 +234,14 @@ La Presse du 16/01/2026 rapporte la signature de cet avenant et une reprise anno
 **Qualification A/B/C/D :** copie contractuelle publiée par l'organisation professionnelle signataire et portant signatures/cachets visibles (preuve documentaire contractuelle substantielle) ; corroboration médiatique de la signature. Cela ne démontre pas à lui seul l'approbation administrative/JORT éventuellement requise, l'authenticité indépendante des signatures, le pouvoir des signataires, la consolidation avec les avenants 5 et 6, ni la situation individuelle de chaque officine. La mention « un an à compter du 15/01/2026 » ne doit pas être convertie en date d'échéance exacte sans confirmation de l'autorité compétente.
 
 **Correction de conclusion :** le dossier dispose désormais d'une pièce contractuelle n°7 lue et signée en apparence, avec une clause explicite de prorogation ; il ne doit plus indiquer que le PDF n'a pas été extrait ou que son contenu reste inconnu. En revanche, la chaîne contractuelle complète et son opposabilité consolidée restent à confirmer. R23–R33 demeurent ouverts ; option B inchangée.
+
+
+
+## 12. Lecture ciblée des articles 92 et 95–97 de la convention CNAM 2019 (30/11/2026)
+
+Le JORT n°34 du 26/04/2019 a été ouvert ; les articles 92 et 95–97 de la convention sectorielle CNAM–pharmaciens sont repérés dans la traduction française informative, pages 1296–1297 : [PDF JORT n°34/2019](https://lake.jort.tn/journal-officiel/fr/2019/034.pdf). La page d'archives rappelle que seule la version arabe fait foi ; la traduction française est pour information. Le contrôle de l'arabe officiel demeure requis.
+
+La traduction indique : (i) art. 92, durée initiale jusqu'au 31/01/2020 et reconduction par avenant entre les deux parties ; (ii) art. 95, renonciation individuelle par lettre recommandée avec effet au 31e jour après réception CNAM ; (iii) art. 96, maintien des obligations réciproques relatives à l'activité conventionnelle antérieure, dont le règlement par la CNAM des sommes dues avant cessation effective ; (iv) art. 97, conditions et délai minimal d'un an pour la réadhésion.
+
+**Conséquence probatoire :** le statut de la relation CNAM–SPOT, la suspension collective annoncée en 2026 et la situation d'adhésion de chaque pharmacie sont trois niveaux distincts. Pour les créances historiques, obtenir les accusés de réception des renonciations individuelles, leurs dates d'effet, les états de factures antérieures et les actes ou avenants postérieurs susceptibles de modifier les articles cités. Cette lecture ne clôt aucun R et ne prouve pas le règlement effectif des créances.
+
