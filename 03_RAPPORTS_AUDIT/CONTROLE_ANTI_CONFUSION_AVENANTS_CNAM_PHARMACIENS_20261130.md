@@ -1,0 +1,70 @@
+# PHARM'OS — Contrôle anti-confusion des numérotations d'avenants CNAM / pharmaciens
+
+**Date de contrôle :** 30/11/2026  
+**Branche :** `audit/remediation-documentaire-20261130`  
+**Portée :** vérification documentaire des références publiques trouvées ; aucune conclusion juridique consolidée, aucun changement de statut R et aucune activation produit.
+
+## 1. Résultat déterminant
+
+La numérotation des avenants doit être rattachée à la convention exacte. Plusieurs textes tunisiens voisins portent des numéros identiques mais concernent des relations contractuelles différentes.
+
+- La convention sectorielle CNAM–SPOT des pharmaciens d'officine de détail a été approuvée le 17/04/2019 et publiée au JORT n°34 du 26/04/2019.
+- L'article 98 de cette convention de 2019 indique qu'elle remplace la convention du 26/04/2007 et ses avenants 1 et 2. Ces avenants historiques appartiennent à la convention de 2007 et ne doivent pas être confondus avec les avenants numérotés après la convention de 2019.
+- Le JORT n°9 du 24/01/2025 publie un avenant n°6 à la convention sectorielle des **médecins libéraux**, non à celle des pharmaciens.
+- Le JORT n°46 du 17/04/2025 publie l'agrément de l'avenant n°17 à la **convention collective sectorielle des pharmacies d'officines** (relations de travail/employeurs-salariés), non à la convention CNAM–SPOT.
+- Le SPOT publie sur son site un document intitulé « Avenant n°7 » daté du 15/01/2026 et présenté comme conclu entre la CNAM et le SPOT.
+
+Ces textes voisins ne prouvent donc ni l'existence ni l'absence des avenants n°5 et n°6 à la convention CNAM–SPOT de 2019.
+
+## 2. Sources vérifiées
+
+| Source | Ce qu'elle établit | Ce qu'elle n'établit pas |
+|---|---|---|
+| JORT n°34, 26/04/2019, pages 1279–1298 | Approbation de la convention sectorielle des pharmaciens d'officine CNAM–SPOT du 14/02/2019 ; article 98 relatif au remplacement de la convention 2007 et de ses avenants 1 et 2 | La chaîne exhaustive des avenants postérieurs à 2019 |
+| JORT n°9, 24/01/2025, p. 209 | Approbation de l'avenant n°6 à la convention sectorielle des médecins libéraux | Aucun avenant n°6 à la convention des pharmaciens |
+| JORT n°46, 17/04/2025, p. 917 | Agrément de l'avenant n°17 à la convention collective sectorielle des pharmacies d'officines | Aucun avenant à la convention CNAM–SPOT |
+| Page SPOT, 16/01/2026 | Publication d'un article intitulé « Avenant N 7-15-01-2026 » | À elle seule, elle ne remplace pas l'original signé, l'examen de l'autorité des signataires ni la confirmation de son statut juridique |
+| PDF SPOT « Avenant N7-15-01-2026 » | Document de deux pages présenté comme avenant n°7 CNAM–SPOT, daté/signé le 15/01/2026 | Une publication JORT ou un arrêté d'approbation n'a pas été identifié dans les sources consultées ; la chaîne consolidée n'est pas établie |
+
+### Liens directs
+
+1. JORT n°34/2019 : https://lake.jort.tn/journal-officiel/fr/2019/034.pdf
+2. JORT n°9/2025 : https://lake.jort.tn/journal-officiel/fr/2025/009.pdf
+3. JORT n°46/2025 : https://lake.jort.tn/journal-officiel/fr/2025/046.pdf
+4. Page SPOT listant l'avenant n°7 : https://spot.tn/?mayor=articles&type=art
+5. PDF SPOT de l'avenant n°7 : https://spot.tn/media/articles/Avenant%20N7-15-01-2026.pdf
+
+**Réserve linguistique :** les PDF français du JORT consultés portent la mention « traduction française pour information ». Le texte arabe officiel doit être contrôlé avant toute interprétation juridique définitive.
+
+## 3. Avenants 1 à 4 et avenant 7 : statut documentaire prudent
+
+Les références d'approbation des avenants 1 à 4 à la convention CNAM–SPOT postérieure à 2019 ont été repérées dans les recherches antérieures du dossier :
+- n°1 : arrêté du 22/05/2020, JORT n°48 du 28/05/2020 ;
+- n°2 : arrêté du 12/02/2021, JORT n°17 du 16/02/2021 ;
+- n°3 : arrêté du 17/01/2022, JORT n°9 du 21/01/2022 ;
+- n°4 : arrêté du 12/09/2023, JORT n°107 du 19/09/2023.
+
+Leur présence dans cette liste est un repérage de références, non une vérification intégrale des textes arabes, annexes, dates d'effet et clauses de durée. Les avenants n°5 et n°6 ne sont pas établis par les pièces actuellement contrôlées ; cette lacune de collecte ne constitue pas une preuve d'inexistence.
+
+Le document SPOT n°7 indique à son article 3 une prorogation d'un an à compter du 15/01/2026. La date d'échéance exacte, l'articulation avec les avenants 5 et 6, les formalités d'approbation/publication éventuellement requises et la situation individuelle des officines doivent être confirmées par écrit auprès de la CNAM et du SPOT.
+
+## 4. Demande de pièces ciblée — CNAM / SPOT / ministère
+
+Demander un dossier consolidé comprenant :
+1. les originaux signés et annexes des avenants n°1 à n°7 ;
+2. les arrêtés d'approbation et références JORT correspondants, y compris pour les n°5 et n°6 ;
+3. une version consolidée de la convention du 14/02/2019, avec tableau des articles modifiés, dates d'effet et historique ;
+4. la confirmation écrite de la date d'effet et de l'échéance résultant de l'article 3 de l'avenant n°7 ;
+5. les actes/notifications officiels relatifs à la suspension opérationnelle annoncée au 01/11/2026 et au gel des paiements rapporté le 05/11/2026 ;
+6. la procédure officielle de remboursement assuré éventuellement applicable depuis le 01/11/2026.
+
+Ne pas substituer à ces pièces une convention collective de travail, un avenant à la convention des médecins ou une annonce de presse.
+
+## 5. Conséquence PHARM'OS
+
+- R23–R33 restent **OUVERTS**.
+- Option B demeure inchangée : CNAM/mutuelles hors V1 ; aucun flux tiers payant activé.
+- Aucun formulaire, délai, droit CNAM, statut de conventionnement ou créance organisme ne doit être déduit de ces seules références.
+- Aucune conclusion juridique consolidée ni autorisation d'intégration n'est produite par ce contrôle.
+
+**Conclusion :** la recherche publique confirme l'existence de sources portant des numéros d'avenants voisins mais de périmètres différents. Elle renforce la nécessité d'obtenir la chaîne contractuelle CNAM–SPOT complète plutôt que de compléter les numéros manquants par analogie.
