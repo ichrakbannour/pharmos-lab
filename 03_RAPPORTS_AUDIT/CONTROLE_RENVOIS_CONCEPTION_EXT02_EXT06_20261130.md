@@ -85,11 +85,11 @@ Les points réglementaires R1–R55 demeurent ouverts ; les validations externes
 
 | ID | Action | Autorité requise | État |
 |---|---|---|---|
-| DOC-XR-01 | Corriger les renvois de base des en-têtes EXT04/EXT05 vers v1.2.1, avec note de conservation des références historiques v1.1 | Éditoriale, dans le périmètre de l'audit | À réaliser après vérification des liens internes |
-| DOC-XR-02 | Clarifier dans README EXT06 le statut historique de v1.1 et la copie courante (1) | Éditoriale | À réaliser |
-| DOC-XR-03 | Signaler dans README EXT03 que la copie publiée est v1.0 et que la source v1.1/addendum est la base de réconciliation | Éditoriale | À réaliser |
-| DOC-XR-04 | Renforcer la signalétique locale du §9.3 v1.2.1 et des tableaux/workflows EXT04 exclus de V1 | Éditoriale ; addenda existants font déjà foi | À réaliser si modification des sources autorisée |
-| DOC-XR-05 | Marquer EXT05 §5.2 comme matrice indicative non activée | Éditoriale, sans changement de droits | À réaliser ; réserve déjà identifiée |
+| DOC-XR-01 | Corriger les renvois de base des en-têtes EXT04/EXT05 vers v1.2.1, avec note de conservation des références historiques v1.1 | Éditoriale | **RÉALISÉ** — en-têtes EXT04/EXT05 mis à jour sans réécriture des références internes historiques |
+| DOC-XR-02 | Clarifier dans README EXT06 le statut historique de v1.1 et la copie courante (1) | Éditoriale | **RÉALISÉ** — README EXTENSIONS précise la copie courante et le statut historique de v1.1 |
+| DOC-XR-03 | Signaler dans README EXT03 que la copie publiée est v1.0 et que la source v1.1/addendum est la base de réconciliation | Éditoriale | **RÉALISÉ** — README EXTENSIONS précise v1.0 publiée et source v1.1/addendum |
+| DOC-XR-04 | Renforcer la signalétique locale du §9.3 v1.2.1 et des tableaux/workflows EXT04 exclus de V1 | Éditoriale | **PARTIELLEMENT RÉALISÉ** — README conception rappelle l'addendum option B ; EXT04 §5.2 signale désormais sa matrice comme historique, non arbitrée et non activée. Le §9.3 source reste conservé sans réécriture ; l'addendum demeure le correctif de lecture faisant foi |
+| DOC-XR-05 | Marquer EXT05 §5.2 comme matrice indicative non activée | Éditoriale, sans changement de droits | **RÉALISÉ** — avertissement ajouté ; aucun droit ni rôle créé ou modifié |
 
 ## 5. Limites
 
@@ -97,3 +97,8 @@ Les points réglementaires R1–R55 demeurent ouverts ; les validations externes
 - Aucun fichier métier source n'a été réécrit dans le cadre de ce contrôle.
 - Aucun code, schéma, migration, test, build, déploiement ou environnement DEMO n'a été touché.
 - Aucun point R, PD, ARB, PT, HAR, QPF ou VEF n'est fermé par ce rapport.
+
+
+## 6. Exécution éditoriale du 30/11/2026
+
+Les DOC-XR-01, DOC-XR-02, DOC-XR-03 et DOC-XR-05 sont réalisés. DOC-XR-04 est partiel : le README de conception rappelle la priorité de l'addendum option B et EXT04 §5.2 est neutralisé comme matrice historique non activée ; la ligne source historique du §9.3 de v1.2.1 reste inchangée pour préserver la provenance. Les en-têtes d'EXT04, EXT05 et de la copie courante EXT06 désignent désormais v1.2.1 comme base courante, tout en conservant les références v1.1 comme repères historiques. Les README conception/extensions exposent la hiérarchie des versions. La numérotation §5.2 a été préservée afin de ne pas casser les renvois internes. Aucune permission, convention, décision ou fonctionnalité n'a été activée.
