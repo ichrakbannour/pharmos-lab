@@ -265,3 +265,17 @@ Le PDF français du JORT n°34 du 26/04/2019 (traduction informative) a été co
 **Portée :** ces dispositions imposent de ne pas confondre suspension collective annoncée par le SPOT et renonciation individuelle de chaque officine. Elles identifient aussi un enjeu de créances historiques : les factures correspondant à l'activité antérieure à une cessation effective restent dans le champ des obligations contractuelles, sous réserve des avenants applicables et des faits propres à chaque officine. La version arabe officielle et les modifications ultérieures doivent être contrôlées avant conclusion juridique.
 
 R23–R33 restent ouverts ; aucune règle PHARM'OS n'est créée ni aucun flux autorisé.
+
+
+
+## 13. Distinguer le délai de paiement CNAM du délai de dépôt du décompte
+
+La traduction française informative du JORT n°34/2019 distingue clairement :
+- **Article 40 :** délai de paiement par la CNAM de 14 jours ouvrables à compter de la réception du décompte ; une prolongation exceptionnelle jusqu'à 80 jours était prévue à titre transitoire jusqu'au 31/12/2019.
+- **Article 53 :** délai maximal de 60 jours pour que le pharmacien transmette son décompte après la dernière dispensation (règle particulière pour les dispensations de décembre). Ce délai de dépôt n'est pas un délai de paiement CNAM.
+
+En décembre 2024, La Presse et Mosaïque FM ont rapporté la position du SPOT selon laquelle l'avenant n°5/2024 aurait prolongé le délai maximal de paiement à 60 jours. La publication SPOT n°5-2024 est datée du 28/12/2023 ; l'identité de cette pièce avec l'avenant décrit par la presse, son contenu et sa date d'effet restent à vérifier sur l'original. En novembre 2026, le SPOT a de nouveau invoqué publiquement un délai de 14 jours. Ces déclarations ne suffisent pas à résoudre la contradiction.
+
+L'avenant n°7 lu dans cette passe n'indique pas de durée chiffrée de paiement ; il prévoit le premier déposé–premier payé et l'harmonisation des délais de traitement. **Aucun délai 14/60 jours ne doit être présenté comme la règle consolidée applicable en 2026** avant récupération des avenants n°5 et n°6, contrôle de leurs approbations et confirmation écrite CNAM.
+
+Sources secondaires de repérage : [La Presse, 25/12/2024](https://www.lapresse.tn/2024/12/25/convention-sectorielle-entre-la-cnam-et-le-syndicat-des-pharmaciens-les-pharmaciens-se-rebiffent-contre-la-cnam/) ; [Mosaïque FM, 11/12/2024](https://www.mosaiquefm.net/mobile/fr/national-tunisie/1354393/pharmacies-privees-cnam-negociations-tendues) ; [Mosaïque FM, 06/11/2026](https://www.mosaiquefm.net/mobile/fr/national-tunisie/1535971/spot-la-cnam-tenue-de-payer-les-pharmaciens-sous-14-jours). R23–R33 restent ouverts.
