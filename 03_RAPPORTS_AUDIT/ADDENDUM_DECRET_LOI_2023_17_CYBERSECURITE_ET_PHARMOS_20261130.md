@@ -181,3 +181,49 @@ La page ANCS rappelle les exigences d'indépendance : l'expert ne doit pas audit
 Les textes institutionnels consultés rendent le cadre d'audit cyber plus concret : arrêté d'application du 12/09/2023, référentiel ANCS v3.0, rapport type et procédure d'assistance sont publiquement accessibles. Ils ne permettent toujours pas de déclarer PHARM’OS, ses pharmacies clientes ou un fournisseur particulier assujetti sans qualification factuelle et juridique. Ils ne résolvent pas non plus l'absence de preuve du cahier des charges conjoint santé INPDP/ANCS/INEAS.
 
 Aucun audit technique, test d'intrusion, revue de configuration, commande d'expertise, consultation ou demande de termes de référence n'a été effectué. Aucun organisme contacté, aucune classification déclarée, aucune décision PO, aucun statut D/R/VEF/ARB/A-PRO ou GO modifié.
+
+
+## 11. Listes officielles des experts auditeurs ANCS — contrôle au 30/11/2026
+
+### 11.1 Liste des personnes morales datée du 17/04/2026
+
+Une liste officielle ANCS plus récente que les versions précédemment repérées a été retrouvée et ouverte : « Liste des experts auditeurs autorisés à exercer l’activité d’audit dans le domaine de la cyber sécurité — Personnes morales », datée du 17/04/2026, 7 pages : https://www.ancs.tn/sites/default/files/2026-04/Liste_personnes_morales_certifi%C3%A9es17042026.pdf.
+
+La liste présente notamment les bureaux suivants comme habilités : RESYS-CONSULTANTS (certificat 01), INTELLIGENT SECURITY IT (02), SECURITY SYSTEM CONSULTING (05), SMART SKILLS (06), KEYSTONE GROUP (07), HAT WEB SECURITY (08), CABINET DATN (09), DEFENSYLAB (11), PROTECTED CONSULTING (12), CONSEIL BANCAIRE ET FINANCIER (14) et PWN AND PATCH (15). Il s'agit de la liste de personnes morales publiée par l'ANCS à la date portée sur le document, et non d'une recommandation ni d'une évaluation de leur aptitude à auditer PHARM’OS.
+
+La même liste identifie explicitement des situations particulières de non-conformité ou de régularisation : ATHENA TUNISIE (certificat 03, changement de statut), AMC ERNST & YOUNG (04, en cours de régularisation), SAMA PARTNERS BUSINESS SOLUTIONS (10, en cours de régularisation) et KPMG Entreprises International (13, en cours de régularisation). Ces mentions ne doivent pas être ignorées lors d'une éventuelle consultation ; ces entités ne sont pas présentées dans le document comme ayant une situation ordinaire sans réserve.
+
+### 11.2 Liste des personnes physiques : dernière version publique retrouvée plus ancienne
+
+La page ANCS « Experts auditeurs certifiés » renvoie à des listes distinctes personnes physiques et personnes morales et précise que l'agence publie et met à jour les listes. La liste PDF personnes physiques retrouvée porte la date du 11/09/2023 (2 pages) et identifie trois experts : Saifeddine KHELIFI (certificat 01), Ahmed HARIZE (02) et Bassem LAMOUCHI (03) : https://www.ancs.tn/sites/default/files/2025-10/Listepersonnesphysiquescertifi%C3%A9es11092023new.pdf.
+
+Bien que le fichier ait été placé dans un répertoire web 2025-10, sa date interne est explicitement 11/09/2023. Le chemin de publication ne doit donc pas être confondu avec la date de mise à jour. Aucun PDF personnes physiques daté 2024, 2025 ou 2026 n'a été retrouvé dans la recherche ciblée de ce lot. **Il n'est donc pas possible d'affirmer que cette liste constitue la situation nominative actuelle au 30/11/2026.** La liste personnes morales 17/04/2026 est plus récente, mais ne permet pas de déduire le statut individuel de chaque expert ni sa disponibilité actuelle.
+
+### 11.3 Référentiel et code d'éthique : contrôles de sélection à intégrer
+
+Le code d'éthique ANCS pour les experts personnes physiques, daté du 19/06/2025, a été ouvert : https://www.ancs.tn/sites/default/files/2025-06/Code-ethique-PP-v2025.pdf. Il confirme notamment : confidentialité des informations d'audit ; indépendance et impartialité ; interdiction d'auditer un système auquel l'expert a participé à l'élaboration, la mise en œuvre ou la maintenance durant les deux années précédentes ; maîtrise de l'environnement et des technologies ; responsabilité de l'auditeur ; accord formel préalable de l'audité avant tout outil d'audit basé sur le cloud ; validation préalable du périmètre et de la méthode d'échantillonnage ; plan d'audit détaillé, notamment pour les tests intrusifs.
+
+Ces dispositions doivent être vérifiées également dans le code applicable aux personnes morales et dans les versions en vigueur au jour d'une éventuelle mission. Elles renforcent la nécessité de contrôler l'indépendance vis-à-vis de l'éditeur et des prestataires ayant développé, exploité ou maintenu PHARM’OS.
+
+### 11.4 Référentiel technique ANCS : version la plus récente non établie
+
+La page ANCS d'audit réglementaire continue de mettre à disposition un référentiel d'audit, mais le lien public ne porte pas de date/version explicitement affichée sur la page consultée. Le fichier précédemment récupéré était identifié version 3.0 du 11/09/2023. La recherche ciblée n'a pas permis d'établir l'existence ou l'inexistence d'une version ultérieure. Il faut donc conserver le statut « version 3.0 récupérée ; version courante à confirmer auprès de l'ANCS », plutôt que déclarer définitivement v3.0 comme dernière version.
+
+### 11.5 Contrôle préalable à toute sélection d'auditeur
+
+Avant toute consultation ou contractualisation, le dossier devra demander :
+1. certificat ANCS et vérification de validité directement dans la liste officielle la plus récente ;
+2. confirmation écrite de la situation actuelle de la personne morale et de chaque expert affecté ;
+3. équipe nominative, rôle et CV à jour ;
+4. déclaration d'indépendance couvrant les deux années antérieures et les liens avec PHARM’OS, APEX, les pharmacies et fournisseurs ;
+5. expérience démontrée sur architecture SaaS/On-Prem, cloud, bases multi-tenant, données de santé, sauvegardes, sécurité applicative et infrastructure ;
+6. méthode, périmètre, échantillonnage, outils, tests intrusifs et plan d'intervention soumis à approbation ;
+7. règles de confidentialité, stockage et destruction des preuves ; tout outil d'audit cloud soumis à accord formel préalable ;
+8. assurance/responsabilité, livrables, traitement des constats critiques et suivi des recommandations ;
+9. confirmation distincte de la capacité à contribuer au dossier INPDP, sans présumer que l'habilitation ANCS suffit pour l'article 14 de la décision n°4/2018.
+
+### 11.6 Conclusion
+
+Une liste officielle des personnes morales autorisées, datée du 17/04/2026, est maintenant identifiée. En revanche, la liste des personnes physiques retrouvée porte toujours la date interne du 11/09/2023 et sa mise à jour au 30/11/2026 n'est pas établie. La version actuelle du référentiel technique ANCS reste également à confirmer. Les listes ANCS autorisent l'activité d'audit cyber dans leur périmètre ; elles ne certifient pas automatiquement la compétence santé INPDP, l'indépendance d'un auditeur pour PHARM’OS, ni la réalisation d'un audit INPDP recevable.
+
+Aucun auditeur n'a été sélectionné, contacté ou mandaté ; aucun devis demandé ; aucune donnée PHARM’OS communiquée ; aucun audit ou test technique réalisé. Aucune dépense ni engagement contractuel.
