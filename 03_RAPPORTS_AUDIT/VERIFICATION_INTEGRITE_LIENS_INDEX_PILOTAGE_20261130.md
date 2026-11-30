@@ -1,0 +1,31 @@
+# Vérification d'intégrité des liens — index et tableau de pilotage
+
+**Date : 30/11/2026**  
+**Périmètre :** `03_RAPPORTS_AUDIT/README.md` et `03_RAPPORTS_AUDIT/TABLEAU_PILOTAGE_DOCUMENTAIRE_COURANT_PHARMOS_20261130.md), comparés à l'arbre Git complet de la branche `main`.
+
+## 1. Résultat
+
+**Tous les liens Markdown locaux contrôlés pointent vers un fichier existant dans le dépôt.**
+
+| Fichier contrôlé | Liens Markdown locaux | Liens manquants |
+|---|---:|---:|
+| README d'audit | 126 | 0 |
+| Tableau de pilotage | 27 | 0 |
+| **Total des occurrences** | **153** | **0** |
+
+Le contrôle a pris en compte les chemins relatifs et les segments URL-encodés (notamment les noms commençant par « TRAÇABILITÉ »). Les quatre chemins accentués qui apparaissaient absents lors d'une première comparaison non décodée ont été vérifiés après décodage URI : les quatre fichiers existent bien.
+
+## 2. Contrôle de présentation associé
+
+- Les séquences de caractères `\n` qui remplaçaient accidentellement des séparateurs de lignes dans le README et le tableau ont été normalisées en vrais retours à la ligne Markdown.
+- Une ancienne entrée redondante du contrôle des renvois a été retirée du README.
+- Deux entrées d'index pointant vers le même addendum EXT05 ont été regroupées sous une seule référence couvrant R38–R41.
+- Les renvois contextuels répétés dans le tableau de pilotage ont été conservés lorsqu'ils servent à documenter plusieurs sections distinctes.
+
+## 3. Limites
+
+Ce contrôle vérifie l'existence des fichiers cibles, pas leur exhaustivité sémantique, leur validité réglementaire, ni la satisfaction des exigences qu'ils décrivent. Il n'exécute aucun test logiciel et ne valide aucun GO.
+
+Aucun statut D, R, ARB, PT, QPF, HAR ou VEF n'est modifié. Aucun document maître métier n'est remplacé.
+
+**Conclusion :** l'index et le tableau de pilotage ne comportent aucun lien local cassé parmi les 153 occurrences contrôlées ; leur mise en forme a été assainie sans modification métier.
