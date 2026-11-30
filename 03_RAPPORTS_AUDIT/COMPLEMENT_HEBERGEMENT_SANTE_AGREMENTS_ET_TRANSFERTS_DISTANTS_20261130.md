@@ -120,3 +120,19 @@ Avant toute décision d’architecture ou de commercialisation SaaS, il faut doc
 - Les documents français HDS sont exclus du corpus des sources normatives tunisiennes.
 
 **Conclusion :** le corpus établit un régime documentaire exigeant pour les données de santé, mais la preuve du référentiel tunisien d’hébergement, de la décision conjointe, de la liste des prestataires et des autorisations propres à PHARM’OS demeure manquante. Le point reste bloquant pour conclure sur l’admissibilité d’une architecture SaaS, mais ne constitue pas à lui seul une décision de conformité ou de non-conformité.
+
+## 10. Vérification du catalogue officiel INPDP — 30/11/2026
+
+La page institutionnelle « Ressources » de l'INPDP a été consultée : https://www.inpdp.tn/Ressources.html
+
+Elle répertorie notamment :
+- le recueil des textes ;
+- le recueil des avis INPDP 2009–2021 ;
+- le manuel de procédures ;
+- les formulaires de déclaration et d'autorisation ;
+- la boîte à outils santé ;
+- le livre blanc et les rapports d'activité.
+
+Le catalogue public consulté ne présente pas d'entrée distincte intitulée référentiel d'hébergement des données de santé, cahier des charges conjoint de qualification, registre/liste des hébergeurs qualifiés ou décisions individuelles d'agrément. Cette observation renforce le constat « non retrouvé dans les ressources publiques consultées », sans permettre de conclure à l'inexistence des documents ou à l'absence d'hébergeurs agréés.
+
+Le site officiel fournit également les coordonnées de l'INPDP, mais aucune demande n'a été envoyée et aucun contact n'a été pris. La prochaine preuve utile est une copie officielle du cahier des charges conjoint et une confirmation écrite de l'existence et de la procédure d'accès au registre des hébergeurs qualifiés.
