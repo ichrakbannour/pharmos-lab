@@ -301,3 +301,10 @@ Ces opérations sont éditoriales uniquement. Aucun rôle, permission, conventio
 - Correction à intégrer dans une future version contrôlée du registre ; aucun statut D ni décision PO modifié.
 
 - **Précision de provenance A-PRO-18 :** la source d'archive v1.3.11 annotait déjà 69 (après D40), tout en conservant la ligne d'action à 70 et le statut ouvert ; la matrice v1.3.5 après D6/D37/D44 ramène à 66 non arbitrées au sens large, dont 64 actives à examiner. La v1.3.11 n'est pas publiée dans le dépôt ; la v1.3.2 reste la copie GitHub historique.
+
+
+## Hygiène de l'index documentaire — 30/11/2026
+
+- README d'audit : retours à la ligne Markdown normalisés ; une ancienne entrée de contrôle des renvois retirée au profit de l'entrée mise à jour ; deux entrées du même addendum EXT05 regroupées en une seule référence couvrant R38–R41.
+- Tableau de pilotage : retours à la ligne littéraux `\\n` convertis en vrais séparateurs Markdown ; les références répétées dans des sections différentes ont été conservées lorsqu'elles servent de renvoi contextuel.
+- Contrôle après mise à jour : aucun `\\n` littéral restant dans les deux fichiers ; les liens des nouveaux rapports restent présents. Aucun statut métier ou technique modifié.
