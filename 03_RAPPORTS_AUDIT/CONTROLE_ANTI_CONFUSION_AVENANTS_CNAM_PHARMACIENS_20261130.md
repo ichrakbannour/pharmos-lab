@@ -68,3 +68,16 @@ Ne pas substituer à ces pièces une convention collective de travail, un avenan
 - Aucune conclusion juridique consolidée ni autorisation d'intégration n'est produite par ce contrôle.
 
 **Conclusion :** la recherche publique confirme l'existence de sources portant des numéros d'avenants voisins mais de périmètres différents. Elle renforce la nécessité d'obtenir la chaîne contractuelle CNAM–SPOT complète plutôt que de compléter les numéros manquants par analogie.
+
+
+## 6. Précision sur le numéro 2 historique et les faux positifs de recherche
+
+Une vérification complémentaire impose une distinction supplémentaire :
+
+- Le JORT n°84/2015 contient un **avenant n°2 à la convention sectorielle des pharmaciens d'officine** (arrêté du 12/10/2015, avenant conclu le 17/08/2015). Il appartient à la convention antérieure de 2007, que l'article 98 de la convention de 2019 indique remplacer. Il ne faut donc pas le compter comme avenant n°2 de la nouvelle convention du 14/02/2019.
+- Le JORT n°48 du 28/05/2020 confirme explicitement, dans son sommaire officiel, l'arrêté du 22/05/2020 approuvant l'avenant n°1 à la convention sectorielle CNAM–SPOT des pharmaciens d'officine de détail.
+- Le JORT n°9 du 24/01/2025 confirme l'avenant n°6 à la convention sectorielle des **médecins libéraux**, et non à celle des pharmaciens.
+- Le JORT n°46 du 17/04/2025 confirme l'avenant n°17 à la convention collective sectorielle des pharmacies d'officines, dans le champ du Code du travail, et non à la convention CNAM–SPOT.
+- Une fiche Juridoc confirme l'intitulé de l'avenant n°2 CNAM–SPOT des pharmaciens, mais le contrôle de son acte d'approbation et de sa date doit rester rattaché à la convention postérieure à 2019 ; le numéro 2 du JORT 2015 ne convient pas à cette identification.
+
+**Conséquence :** la séquence de référence postérieure à la convention 2019 est établie ici par les avenants n°1 (2020), n°3 (2022), n°4 (2023) et n°7 (document SPOT 2026), avec l'avenant n°2 de la nouvelle convention signalé par une fiche documentaire à contrôler sur son JORT officiel. Les avenants n°5 et n°6 de cette convention demeurent non établis par les pièces consultées. Il ne faut pas conclure qu'ils n'existent pas.
