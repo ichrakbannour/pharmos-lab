@@ -21,6 +21,8 @@ La matrice D1–D86 **v1.3.6** est candidate dans cette branche ; `main` conserv
 
 **EXT05 — clarification éditoriale (30/11/2026) :** le titre doublonné de la matrice §5.2 a été corrigé ; l’intitulé unique et la réserve « indicative — non arbitrée et non activée » sont conservés. Les coches ne constituent aucune attribution réelle. Aucun droit ni statut D/R n’a été modifié.
 
+**EXT03 / EXT04 — clarification éditoriale (30/11/2026) :** les matrices de permissions §5.2 sont explicitement indicatives, non arbitrées et non activées ; leurs coches ne valent pas attribution réelle. Les doublons de titre de la matrice EXT04 ont été supprimés. Aucun droit, rôle, statut D ou périmètre fonctionnel n'a été modifié.
+
 ## Copies actuellement publiées dans ce dossier
 
 **Hiérarchie de lecture (mise à jour 30/11/2026) :** le dossier consolidé `../01_CONCEPTION/CONCEPTION_PHARMOS_v1.2.1.md` est la base de conception courante, sous réserve de ses addenda ; la matrice PO v1.3.5 et les décisions PO datées prévalent pour les arbitrages. Les renvois internes aux versions v1.1/v1.0 dans les extensions sont des références historiques, sauf indication expresse contraire.
