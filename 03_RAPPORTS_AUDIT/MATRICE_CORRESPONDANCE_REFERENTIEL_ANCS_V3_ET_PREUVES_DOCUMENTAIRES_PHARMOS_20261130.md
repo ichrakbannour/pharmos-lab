@@ -150,3 +150,8 @@ Le corpus PHARM’OS contient des exigences de sécurité précises : cloisonnem
 - Aucun contact, demande, devis, contrat ou dépense.
 - Aucun statut D1–D86, R1–R55, VEF, ARB, A-PRO, aucun GO P0/GO STOCK ni décision PO modifié.
 - Ce rapport est une matrice documentaire préparatoire ; il ne constitue ni attestation, ni audit, ni avis juridique.
+
+
+## 10. Références aux actions de sécurité déjà ouvertes (30/11/2026)
+
+Les lacunes recensées dans cette matrice ne sont pas des actions nouvellement découvertes. Les sources PHARM’OS contiennent déjà les risques S-01 à S-07 dans le rapport d'audit final v1.3.3 et les actions correspondantes dans le registre v1.3.3 : A-SEC-01 à A-SEC-05 (toutes ouvertes), A-PRO-04/A-JUR-03 pour l'accès exceptionnel éditeur et A-JUR-08 pour la notification de violation. A-SEC-01 (politique de gestion des clés) et A-SEC-05 (analyse de menaces) sont des prérequis du dossier A-TEC-17 et de la validation d'architecture A-PRO-21. A-SEC-02/03/04 restent P2 ; elles ne sont pas remontées artificiellement en P0. Voir le rapport RECONCILIATION_GOUVERNANCE_SECURITE_ARCHIVE_DEPOT_ASEC01_ASEC05_20261130.md. Cette matrice ANCS n'ajoute aucun identifiant d'action et ne change aucun statut.
