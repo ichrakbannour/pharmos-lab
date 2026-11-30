@@ -230,3 +230,34 @@ Le résultat reste « pièces non retrouvées dans le corpus public consulté »
 - Aucun contact, courrier, demande, dépense ou engagement externe.
 - Aucun statut D/R/VEF/ARB/A-PRO modifié ; Option B inchangée, aucun flux CNAM/mutuelle activé.
 - Aucun choix d'architecture, audit technique, code, test, build, prototype, migration, déploiement, service ou DEMO effectué.
+
+
+## 14. Recherche complémentaire des référentiels et agréments — 30/11/2026
+
+### 14.1 Référence institutionnelle INPDP sur les structures et ressources d'hébergement
+
+Le PDF institutionnel INPDP `liens_structures.pdf` a été ouvert et contrôlé : https://www.inpdp.tn/liens_structures.pdf. Il s'agit d'une page de ressources/références destinée au secteur hospitalier, et non d'un registre d'hébergeurs agréés. La page mentionne, dans une note de contexte, que l'hébergement du secteur public de santé tunisien est assuré par le Centre Informatique du Ministère de la Santé (CIMS). Elle renvoie aussi à des contrats types/référentiels d'hébergement et à un exemple français de certification d'hébergeurs de données de santé.
+
+**Portée probante limitée :** cette référence ne prouve ni que CIMS est agréé selon l'article 16 pour tous les usages, ni qu'il accueille des opérateurs privés ou PHARM’OS, ni qu'un fournisseur privé est agréé. Elle ne contient pas la décision conjointe INPDP/ANCS/INEAS, le cahier des charges conjoint, une liste d'hébergeurs privés qualifiés, ni des décisions individuelles d'agrément.
+
+### 14.2 Recherche ciblée ANCS et INEAS après substitution de l'ANSI
+
+Une recherche ciblée sur les domaines institutionnels ANCS et INEAS, avec les termes « hébergement données de santé », « décision commune », « cahier des charges », « hébergeur agréé » et équivalents arabes, n'a pas permis de retrouver le référentiel conjoint santé ni un registre d'hébergeurs de santé. Les ressources ANCS retrouvées concernent notamment le cadre général de l'audit cyber et les labels cloud N-Cloud/G-Cloud ; ces dispositifs restent distincts de la qualification santé de l'article 16.
+
+La substitution légale ANSI → ANCS depuis le 11/09/2023 (décret-loi n°2023-17, art.27 et 29–30) conduit à rechercher le document conjoint auprès de l'ANCS plutôt que de l'ANSI historique. L'INEAS reste le troisième organisme désigné par l'article 14. Aucune preuve publique examinée dans ce lot n'établit qu'une décision conjointe actualisée a été adoptée après cette substitution.
+
+### 14.3 Sources et distinctions
+
+- Référence INPDP « Hôpitaux publics et privés », page 27 : https://www.inpdp.tn/liens_structures.pdf — référence CIMS pour le secteur public et pistes documentaires, sans statut d'agrément santé démontré.
+- Recueil INPDP du 10/10/2021 : https://www.inpdp.tn/Receuil_INPDP.pdf — texte arabe de la décision n°4/2018, art.14 et 16.
+- Cadre ANCS d'audit réglementaire : https://www.ancs.tn/audit-reglementaire — concerne l'audit de cybersécurité, non le référentiel conjoint santé.
+- Liste cloud ANCS version 6.1 du 17/09/2026 : https://www.ancs.tn/sites/default/files/2026-10/liste-label-cloud-ANCS-fr-071026.pdf — labels cloud, non agrément d'hébergement de données de santé.
+- Annuaire officiel de la Présidence du Gouvernement pour l'INPDP : https://pm.gov.tn/fr/details-administration/919 — coordonnées institutionnelles disponibles pour une éventuelle saisine ultérieure, sans qu'aucune saisine ne soit faite ici.
+
+### 14.4 Conclusion actualisée
+
+Au 30/11/2026, le cahier des charges conjoint INPDP/ANCS/INEAS, la décision conjointe d'adoption ou de révision, le registre officiel d'hébergeurs de données de santé et les décisions individuelles d'agrément restent **non retrouvés dans les sources publiques institutionnelles consultées**. Cette formulation décrit le résultat de la recherche et ne permet pas de conclure à l'inexistence des pièces ou à l'absence d'hébergeurs agréés.
+
+Les prochaines preuves nécessaires sont : copie officielle du cahier des charges et de ses versions, référence/date/JORT éventuel de la décision conjointe, liste actuelle des hébergeurs qualifiés/agréés santé, décision individuelle couvrant le prestataire envisagé, et confirmation du périmètre d'accès distant/support. Ces éléments devront être obtenus avant toute conclusion sur une architecture SaaS/On-Prem ou un fournisseur PHARM’OS.
+
+Aucun organisme contacté, aucune demande d'accès à l'information envoyée, aucun courrier, aucun formulaire, aucune dépense et aucun engagement externe. Aucun choix d'hébergeur, aucune architecture et aucun flux n'ont été validés.
