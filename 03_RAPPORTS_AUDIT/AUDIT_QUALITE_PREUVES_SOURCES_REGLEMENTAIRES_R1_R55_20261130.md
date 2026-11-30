@@ -30,19 +30,21 @@ Le contrôle distingue quatre niveaux :
 
 **Qualification :** texte législatif primaire repéré ; procédure officielle repérée ; autorisation/position propre au traitement PHARM'OS absente. R1/R10/R16/R20/R22/R29/R50/R52/R53/R55 restent ouverts.
 
-### 2.2 Convention sectorielle CNAM–pharmaciens du 14/02/2019
+### 2.2 Convention sectorielle CNAM–pharmaciens : chaîne d'avenants 2019–2023 et statut 2026
 
-Le JORT n°34 du 26 avril 2019 (pages 1281 et suivantes) contient l'arrêté d'approbation et le texte de la convention sectorielle des pharmaciens d'officine. Le PDF français porte la mention « traduction française pour information ».
+Le JORT n°34 du 26 avril 2019 publie la convention sectorielle conclue le 14 février 2019. Son article 92 prévoit une échéance au 31 janvier 2020 et une reconduction par avenant ; l'article 93 prévoyait des concertations avant le 31 décembre 2019. Le PDF français du JORT porte la mention « traduction française pour information » : le texte arabe officiel doit être contrôlé pour toute interprétation juridique.
 
-**Constat déterminant à intégrer dans tous les dossiers concernés :**
-- Article 92 : la convention prend fin le **31 janvier 2020** et sa reconduction doit s'effectuer par avenant entre les deux parties, au moins un mois avant l'échéance.
-- Article 93 : les parties prévoyaient des concertations en vue d'un avenant avant le 31/12/2019.
-- Article 98 : la convention 2019 remplace la convention du 26 avril 2007 et ses avenants 1 et 2.
-- Aucun avenant de reconduction ou texte de remplacement couvrant 2020–2026 n'a été retrouvé dans le dossier documentaire consulté.
+**Correction issue d'une recherche complémentaire du 30/11/2026 :** contrairement au constat initial de cet audit, plusieurs avenants postérieurs ont été retrouvés :
+- **Avenant n°1** : conclu le 6 avril 2020 ; arrêté d'approbation du 22 mai 2020 ; JORT n°48 du 28 mai 2020. Une notice de texte JORT et la transcription de l'arrêté ont été retrouvées ; récupérer et archiver le PDF JORT arabe ainsi que l'intégralité de l'avenant pour la preuve primaire définitive.
+- **Avenant n°2** : conclu le 24 décembre 2020 ; arrêté d'approbation du 12 février 2021 ; publié au JORT n°17 du 16 février 2021 (pages 455–456 selon la copie consultée). Une copie PDF du JORT a été retrouvée via un miroir documentaire ; obtenir le PDF depuis le portail officiel et contrôler le texte arabe.
+- **Avenant n°3** : arrêté d'approbation du 17 janvier 2022 ; avenant signé le 27 décembre 2021 ; publication annoncée au JORT n°9 du 21 janvier 2022. Notice informative retrouvée ; PDF officiel JORT et texte arabe intégral à archiver.
+- **Avenant n°4** : arrêté du 12 septembre 2023 ; publication référencée au JORT n°107 du 19 septembre 2023. Notice institutionnelle/agrégateur retrouvée ; PDF officiel JORT et texte arabe intégral à archiver.
 
-**Conclusion de preuve :** le texte 2019 prouve le contenu et l'échéance de la convention initiale ; il ne prouve pas une convention en vigueur au 30/11/2026. La reconduction ultérieure et la situation actuelle restent non établies. Il faut une réponse écrite CNAM/ministère et les avenants/actes pertinents. L'annonce SPOT d'octobre 2026 demeure une information professionnelle rapportée, pas l'acte officiel établissant le statut contractuel.
+**Limite importante :** ces références prouvent qu'il existe des actes d'approbation/avenants au-delà de 2019, mais l'audit n'a pas encore reconstitué leur contenu intégral, leurs dates d'effet, leurs clauses de durée/reconduction, ni la chaîne consolidée en vigueur au 30/11/2026. Il serait donc erroné d'affirmer soit « aucun avenant post-2019 », soit « convention en vigueur au 30/11/2026 » sur la seule base de ces références.
 
-R23 reste ouvert ; R24–R33 restent ouverts. Option B demeure : tiers payant CNAM/mutuelles hors V1, sans activation.
+La TAP rapporte par ailleurs la décision syndicale de ne pas renouveler la convention pour 2026 (25/10/2025) et une annonce de suspension du tiers payant à compter du 01/11/2026 (30/10/2026). Ces annonces sont des signaux opérationnels ; elles ne remplacent ni les avenants officiels ni une confirmation CNAM/Ministère du statut juridique et des effets individuels.
+
+**Conclusion de preuve révisée :** chaîne d'avenants 1 à 4 repérée pour 2020–2023 ; consolidation juridique et statut contractuel/opérationnel au 30/11/2026 non établis. Obtenir les textes JORT arabes complets, annexes et avenants signés, une confirmation écrite CNAM/ministère, ainsi que les actes/instructions relatifs à la suspension annoncée. R23 et R24–R33 restent ouverts. Option B demeure : tiers payant CNAM/mutuelles hors V1, sans activation.
 
 ### 2.3 Fiscalité 2026
 
@@ -70,7 +72,7 @@ R2–R9, R14–R19, R34–R37 et R42–R43 restent ouverts.
 | Loi 2004-63, PDF ministère Justice/JORT | A | Texte publié au JORT n°61/2004 | Vérifier modifications, textes d'application et portée exacte du traitement PHARM'OS |
 | Formulaires INPDP santé et transfert | B — formulaires officiels | Existence des procédures/formulaires préalables et informations demandées | Ne prouve aucun dépôt ni autorisation PHARM'OS ; obtenir récépissé/décision écrite |
 | Décret 2007-3004, transcription legislation-securite.tn | C | Repérage du texte et de son objet | Obtenir copie JORT authentique et vérifier version consolidée |
-| Convention CNAM 2019, JORT n°34 | A pour le texte initial ; traduction FR informative | Contenu conventionnel initial, articles 92/93/98 et échéance 31/01/2020 | Obtenir avenants postérieurs et confirmation écrite de la situation 2026 ; contrôler le texte arabe |
+| Convention CNAM 2019 + avenants 1–4 (2020–2023) | A pour la convention initiale ; références d'approbation des avenants repérées, copies primaires complètes encore à archiver ; traduction FR informative | Existence d'actes d'approbation postérieurs ; contenu consolidé et dates d'effet non encore vérifiés | Récupérer les PDF JORT arabes, annexes signées, dates d'effet et confirmation CNAM/Ministère de la situation 2026 |
 | Annonce SPOT 30/10/2026 et presse | C | Signal d'une suspension opérationnelle annoncée au 01/11/2026 | Ne prouve ni résiliation ni statut juridique ; demander acte/notification CNAM |
 | Loi 2025-17, JORT n°148 | A | Texte de loi de finances 2026 publié | Lire les articles précis et dispositions d'entrée en vigueur ; confronter aux textes fiscaux consolidés |
 | FAQ ministère des Finances | B | Doctrine administrative publiée sur les questions traitées | Portée de la réponse, date et cas officinal à confirmer ; pas de généralisation hors champ |
@@ -96,7 +98,7 @@ R2–R9, R14–R19, R34–R37 et R42–R43 restent ouverts.
 - **R14/R15 :** position DPM/Ordre sur retours et effet sur l'ordonnance.
 
 ### 4.2 R23–R33 — CNAM, mutuelles et remboursements
-- Avenants postérieurs à 2019 et confirmation du statut contractuel actuel.
+- Reconstituer la chaîne complète des avenants 1–4 (2020–2023), vérifier les textes JORT arabes et annexes, puis obtenir confirmation écrite du statut 2026.
 - Acte/notification officielle relatif à la suspension annoncée en 2026.
 - Procédure de remboursement assuré datée, formulaires, pièces, délais et recours.
 - Documentation d'API et habilitation de vérification des droits.
@@ -136,7 +138,7 @@ Cet ordre est une priorisation de collecte, pas une autorisation d'implémenter 
 
 | ID | Action | Responsable attendu | Critère de sortie |
 |---|---|---|---|
-| SRC-01 | Obtenir de la CNAM/ministère les avenants de reconduction/remplacement 2020–2026 et la situation au 30/11/2026 | PO / interlocuteur institutionnel | Copies officielles datées + réponse écrite ; article 92 résolu |
+| SRC-01 | Archiver les avenants 1–4 repérés (2020–2023), retrouver tout avenant ultérieur et obtenir de la CNAM/ministère la confirmation du statut au 30/11/2026 | PO / interlocuteur institutionnel | Copies officielles datées + réponse écrite ; article 92 résolu |
 | SRC-02 | Constituer le dossier INPDP PHARM'OS : traitement, données santé, transferts, sous-traitants et hébergeur | PO / juriste / APEX | Dossier déposé si requis, récépissé et décision/avis archivé |
 | SRC-03 | Obtenir JORT authentique des textes pharmaceutiques consolidés et des modifications | Audit documentaire / juriste | Table de concordance articles/versions/dates d'effet |
 | SRC-04 | Actualiser les répertoires AMM/génériques/prix depuis sources officielles | Référentiels métier | Fichiers signés/datés, empreintes et procédure d'actualisation |
@@ -170,3 +172,8 @@ Les sources secondaires restent conservées comme indices et contexte, avec éti
 - Aucun GO P0, GO STOCK, validation juridique, flux CNAM/mutuelle, prototype, test, build, migration ou déploiement n'est autorisé par ce rapport.
 
 **Conclusion :** la prochaine étape n'est plus d'accumuler indistinctement des liens, mais d'obtenir les quelques preuves institutionnelles manquantes qui conditionnent réellement la qualification des traitements et des fonctions. Les constats ci-dessus doivent être intégrés aux dossiers sources sans transformer les décisions de conception en autorisations réglementaires.
+
+
+## 8. Rectification de l'audit CNAM — 30/11/2026
+
+Une recherche complémentaire a identifié les avenants 1 à 4 à la convention sectorielle des pharmaciens : avenant 1 (arrêté du 22/05/2020, JORT n°48), avenant 2 (arrêté du 12/02/2021, JORT n°17), avenant 3 (arrêté du 17/01/2022, JORT n°9) et avenant 4 (arrêté du 12/09/2023, JORT n°107). La formulation antérieure « aucun avenant post-2019 retrouvé » est donc retirée et remplacée par « avenants 1–4 repérés, textes primaires intégraux et consolidation restant à vérifier ». Le détail et le plan de collecte sont consignés dans [le plan de collecte des preuves R1–R55 / VEF](PLAN_COLLECTE_PREUVES_REGLEMENTAIRES_R1_R55_VEF_20261130.md) et dans l'addendum CNAM. Aucun statut R n'est modifié et l'option B reste inchangée.
