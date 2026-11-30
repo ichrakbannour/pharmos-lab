@@ -345,3 +345,39 @@ Le texte indexé indique que la CNAM a annoncé le renouvellement de la conventi
 ### Distinction additionnelle — publication SPOT n°7
 
 La page SPOT individualisée « Avenant N 7-15-01-2026 » est maintenant retrouvée sous l'URL https://spot.tn/?id=1288&mayor=articles. Elle expose le titre et la date de modification du 16/01/2026 ; le lecteur intégré est référencé comme iframe, mais l'ouverture de la page HTML ne livre pas le contenu du document. La lecture visuelle du PDF direct consignée en §11 demeure la base de l'analyse de son contenu ; la page HTML seule n'ajoute aucune preuve sur l'approbation administrative ou la consolidation de la convention.
+
+
+## 16. Contrôle du manuel de procédures au regard de l'article 91 et désambiguïsation des avenants (30/11/2026)
+
+### 16.1 Article 91 de la convention sectorielle CNAM–pharmaciens
+
+Le texte publié au JORT n°34/2019, dans sa traduction française informative, comporte un **article 91** qui prévoit que les parties mettent à jour le manuel de procédures détaillant les modalités pratiques :
+- de vérification ;
+- de dispensation ;
+- de traitement ;
+- des moyens d'échange ;
+- du dépôt des décomptes.
+
+Le même article prévoit que le manuel est mis à disposition de tous les pharmaciens, responsables des centres et agents chargés de leur accueil.
+
+Source : JORT n°34 du 26/04/2019, PDF officiel français informatif : https://lake.jort.tn/journal-officiel/fr/2019/034.pdf.
+
+**Portée :** le « Manuel de procédure pour le tiers payant et Ap » affiché par le SPOT le 02/11/2026 peut relever du sujet visé par l'article 91, mais le seul titre ne démontre ni qu'il s'agit de la version mise à jour convenue par les deux parties, ni qu'il a été validé par la CNAM, ni qu'il est actuellement applicable. Il faut comparer le document intégral à l'article 91, identifier son auteur/version/date, ses visas ou signatures, les parties qui l'ont adopté et son mode de diffusion.
+
+### 16.2 Confirmation institutionnelle de l'avenant n°4 — distinction avec la convention collective de travail
+
+La page du Ministère des Affaires sociales déjà repérée confirme l'annonce du renouvellement par avenant n°4 et une durée annoncée d'une année à compter du 31 décembre courant. Une notice Diwan identifie précisément l'arrêté ministériel du 12/09/2023 portant approbation de l'avenant n°4 à la convention sectorielle CNAM–SPOT :
+https://www.diwan.tn/fr/document/card/73095a13-b25e-41dc-9ad5-afdc576d6b32
+
+Cette notice est un index documentaire, non la publication primaire. Elle confirme le titre, la nature d'arrêté ministériel, la date et les parties concernées ; la copie officielle JORT et l'annexe intégrale restent à archiver et vérifier.
+
+**Alerte anti-confusion :** ne pas confondre les avenants n°5/n°6/n°7 de la convention sectorielle CNAM–SPOT (références SPOT 2023–2026) avec les avenants numérotés de la **convention collective sectorielle de travail des pharmacies d'officine**, qui est un instrument juridique différent entre employeurs et travailleurs. Les résultats JORT de 2025 sur l'avenant n°17 à la convention collective de travail ne prouvent rien sur l'avenant n°6 CNAM–SPOT.
+
+### 16.3 État documentaire actualisé
+
+- Article 91 : obligation conventionnelle de mise à jour et de diffusion d'un manuel ; le manuel SPOT du 02/11/2026 reste non récupéré/non authentifié.
+- Avenant n°4 : arrêté du 12/09/2023 confirmé par notice documentaire et page institutionnelle ministérielle ; publication JORT/annexe complète à archiver.
+- Avenants n°5 et n°6 : entrées SPOT confirmées, clauses et approbations non contrôlées.
+- Avenant n°7 : PDF direct SPOT déjà lu visuellement selon §11 ; approbation administrative et consolidation juridique non établies.
+- Délais de paiement : contradiction 14/60 non résolue.
+- R23–R33 ouverts ; Option B inchangée ; aucun flux CNAM/mutuelle actif ou autorisé V1.
