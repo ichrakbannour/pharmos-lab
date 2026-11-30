@@ -200,3 +200,22 @@ Les affiches « suspension CNAM FR/AR » et le « Manuel de procédure pour le t
 | Suspension CNAM | Annonce SPOT rapportée par TAP et presse | Acte/notification CNAM authentifié et procédure applicable |
 
 **Conséquence :** ne pas citer la section 9 antérieure comme preuve du contenu de l'avenant n°7. Obtenir les originaux depuis SPOT/CNAM/ministère, calculer leurs empreintes, vérifier signatures et annexes, puis rechercher les arrêtés d'approbation/JORT. R23–R33 restent ouverts ; option B inchangée ; aucun flux CNAM/mutuelle activé ou autorisé V1.
+
+
+## 11. Rectification de la réserve de lecture du PDF n°7 — contrôle visuel effectué (30/11/2026)
+
+La réserve de la section 10 (« PDF non extrait/lu ») est désormais dépassée. Le PDF SPOT de deux pages a été ouvert et ses deux pages inspectées visuellement :
+- Page 1 : titre « Convention sectorielle des pharmaciens d'officine — Avenant n°7 » ; parties identifiées : CNAM représentée par son PDG et SPOT représenté par son président.
+- Page 2 : article 1 (« premier déposé – premier payé », sauf dérogation exceptionnelle du représentant des pharmaciens signataire) ; article 2 (harmonisation par la CNAM des délais de traitement des demandes d'accord préalable, APCI et maladies ordinaires, sans distinction) ; article 3 (prorogation de la convention du 14/02/2019 pour une année à compter du 15/01/2026). Les signatures/cachets des deux parties sont visuellement présents ; date portée : 15 JAN. 2026.
+
+Sources consultées : [article SPOT du 16/01/2026](https://spot.tn/?id=1288&mayor=articles), [PDF SPOT de l'avenant n°7](https://spot.tn/media/articles/Avenant%20N7-15-01-2026.pdf), [compte rendu La Presse du 16/01/2026 sur la signature](https://www.lapresse.tn/2026/01/16/signature-de-lavenant-n7-a-la-convention-entre-les-pharmacies-privees-et-la-cnam/).
+
+La lecture visuelle établit le contenu apparent du PDF publié et la présence de signatures/cachets ; elle ne vaut pas authentification indépendante des signatures ni preuve d'une éventuelle approbation administrative/JORT. L'échéance exacte, l'articulation avec les avenants n°5 et n°6, les effets de la période antérieure au 15/01/2026 et la situation individuelle des officines doivent être confirmés par CNAM/ministère.
+
+**Rectification expresse :** les lignes de la section 10 qui indiquent que le PDF n°7 n'a pas été lu, que ses signatures et clauses ne sont pas contrôlées ou qu'il faut encore le récupérer pour en lire le contenu sont dépassées par la présente section 11. La section 10 reste une trace historique de la passe précédente, non l'état probatoire courant.
+
+### Contexte de la chronologie
+
+La TAP rapporte que le SPOT avait décidé le 25/10/2025 de ne pas renouveler la convention pour 2026 dans sa forme alors existante. La Presse rapporte la signature de l'avenant n°7 le 15/01/2026 et la reprise annoncée du tiers payant à la suite d'une réunion à Carthage. En octobre/novembre 2026, de nouvelles annonces de suspension et de gel des paiements sont rapportées par les médias. Ces événements sont distincts et ne peuvent être fusionnés en une seule conclusion de résiliation ou de continuité sans actes écrits officiels.
+
+R23–R33 restent ouverts ; option B inchangée ; aucun tiers payant CNAM/mutuelle activé ou autorisé V1.
