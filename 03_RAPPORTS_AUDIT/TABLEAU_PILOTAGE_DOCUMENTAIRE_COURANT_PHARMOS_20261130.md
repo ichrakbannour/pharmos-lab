@@ -233,3 +233,10 @@ Ces opérations sont éditoriales uniquement. Aucun rôle, permission, conventio
 - Source archive v1.3.11 : 99 152 octets, 627 lignes, SHA-256 `3496fe348c205c6ccc652002e7236f6e71c9d9ad2049e65a41c8dfbc8ca10fbc` ; copie publiée suivie : v1.3.2, 496 lignes.
 - Les annotations v1.3.3–v1.3.11 documentent des décisions/clarifications (A2, gouvernance P0, DSP/QPF, limites des validations externes), mais déclarent explicitement ne modifier aucun statut, ne cocher aucune action et ne créer aucune action.
 - La v1.3.11 date du 11/11 et ne reflète pas les décisions PO postérieures des 20–28/11. Pas de remplacement ; le tableau de pilotage du 30/11 reste la vue courante. Aucun statut ni GO technique modifié.
+
+
+### Référentiel commun GO P0 — contrôle d'identité (30/11/2026)
+
+- Livrable : [vérification d'identité RÉF-1 à RÉF-10](VERIFICATION_IDENTITE_REFERENTIEL_COMMUN_GO_P0_4_LIVRABLES_20261130.md).
+- Les quatre copies GitHub v1.3.2 (rapport, plan, registre et synthèse) contiennent un bloc RÉF-1 à RÉF-10 de 20 445 caractères, identique caractère par caractère.
+- Aucun écart rédactionnel dans ce référentiel commun ; le GO P0 demeure non autorisé selon le texte commun. Ce contrôle ne constitue ni une validation des exigences ni une autorisation technique.
