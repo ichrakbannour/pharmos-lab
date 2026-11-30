@@ -1,0 +1,172 @@
+# PHARM'OS — Audit qualité des preuves et sources réglementaires R1–R55
+
+**Date :** 30/11/2026  
+**Version :** candidate v1.0  
+**Périmètre :** revue des dossiers de sources et matrices R1–R55 disponibles sur la branche de réconciliation documentaire ; contrôle ciblé de l'accès à quelques sources primaires en ligne.  
+**Nature :** audit documentaire de provenance, d'autorité, de fraîcheur et de portée. Ce document n'est pas un avis juridique, ne certifie pas l'exhaustivité du droit tunisien et ne clôt aucun point R.
+
+## 1. Résultat exécutif
+
+La collecte documentaire est substantielle : elle a identifié plusieurs textes publiés au JORT, des documents ministériels, des formulaires INPDP et des référentiels DPM/ANMPS. Mais **identifier une source ne signifie pas disposer d'une preuve suffisante pour PHARM'OS**.
+
+Le contrôle distingue quatre niveaux :
+
+- **A — source normative primaire retrouvée :** texte publié au JORT ou texte officiel émis par l'autorité compétente ; la version, les modifications et le champ doivent encore être vérifiés.
+- **B — source institutionnelle/professionnelle :** page, formulaire, guide, note ou document diffusé par une autorité ou un organisme professionnel ; utile pour la procédure et l'interprétation, mais sa force normative doit être qualifiée.
+- **C — source secondaire/de veille :** transcription privée, notice, presse, syndicat, site d'information ou agrégateur ; utile pour repérer et corroborer, jamais substitutif au texte ou à la confirmation de l'autorité.
+- **D — preuve PHARM'OS manquante :** autorisation, avis écrit, convention actuelle, contrat, référentiel signé/versionné, qualification juridique ou test de conformité requis pour le scénario réel.
+
+**Résultat central :** aucune validation réglementaire externe VEF-01 à VEF-13 n'est démontrée par les pièces consultées ; PD-06 « Sources juridiques » reste ouvert ; les R1–R55 restent ouverts.
+
+## 2. Contrôle primaire ciblé et constats déterminants
+
+### 2.1 Loi organique n° 2004-63 — données personnelles
+
+- Le PDF hébergé par le ministère tunisien de la Justice reproduit le JORT n°61 du 30 juillet 2004 et identifie la loi organique n°2004-63 du 27 juillet 2004.
+- L'article 4 couvre l'identification directe ou indirecte ; l'article 6 définit largement les opérations de traitement. Ces dispositions justifient de ne pas considérer automatiquement des agrégats comme anonymes.
+- Les formulaires INPDP « autorisation préalable au traitement de données de santé » et « autorisation préalable de transfert de données vers l'étranger » sont bien des formulaires administratifs officiels publiés sur le site INPDP. Le formulaire santé précise qu'il doit être joint à la déclaration du traitement de données personnelles.
+- **Limite majeure :** la présence d'un formulaire ne prouve ni le dépôt d'un dossier PHARM'OS, ni la recevabilité, ni une autorisation délivrée, ni les conditions imposées à ce projet. Aucun récépissé ou décision INPDP propre à PHARM'OS n'est présent dans les sources examinées.
+- Le décret n°2007-3004 est cité via une transcription secondaire ; il faut obtenir et archiver sa copie JORT authentique, ainsi que les textes modificatifs applicables.
+
+**Qualification :** texte législatif primaire repéré ; procédure officielle repérée ; autorisation/position propre au traitement PHARM'OS absente. R1/R10/R16/R20/R22/R29/R50/R52/R53/R55 restent ouverts.
+
+### 2.2 Convention sectorielle CNAM–pharmaciens du 14/02/2019
+
+Le JORT n°34 du 26 avril 2019 (pages 1281 et suivantes) contient l'arrêté d'approbation et le texte de la convention sectorielle des pharmaciens d'officine. Le PDF français porte la mention « traduction française pour information ».
+
+**Constat déterminant à intégrer dans tous les dossiers concernés :**
+- Article 92 : la convention prend fin le **31 janvier 2020** et sa reconduction doit s'effectuer par avenant entre les deux parties, au moins un mois avant l'échéance.
+- Article 93 : les parties prévoyaient des concertations en vue d'un avenant avant le 31/12/2019.
+- Article 98 : la convention 2019 remplace la convention du 26 avril 2007 et ses avenants 1 et 2.
+- Aucun avenant de reconduction ou texte de remplacement couvrant 2020–2026 n'a été retrouvé dans le dossier documentaire consulté.
+
+**Conclusion de preuve :** le texte 2019 prouve le contenu et l'échéance de la convention initiale ; il ne prouve pas une convention en vigueur au 30/11/2026. La reconduction ultérieure et la situation actuelle restent non établies. Il faut une réponse écrite CNAM/ministère et les avenants/actes pertinents. L'annonce SPOT d'octobre 2026 demeure une information professionnelle rapportée, pas l'acte officiel établissant le statut contractuel.
+
+R23 reste ouvert ; R24–R33 restent ouverts. Option B demeure : tiers payant CNAM/mutuelles hors V1, sans activation.
+
+### 2.3 Fiscalité 2026
+
+- La loi n°2025-17 du 12 décembre 2025, publiée au JORT n°148, est retrouvée sur le portail JORT avec accès au PDF officiel.
+- Les FAQ du ministère des Finances sont des sources administratives utiles pour comprendre la doctrine publiée, mais elles ne remplacent pas le texte fiscal applicable ni une prise de position adaptée au cas de l'officine.
+- Le Code TVA consolidé consulté via lois.tn annonce une consolidation arrêtée au 01/01/2023 : il est insuffisant, seul, pour établir la règle en vigueur fin 2026.
+- Les sources PCT et les circulaires diffusées par SPOT sont utiles pour la veille prix/codes. Une liste de circulaires publiée par un syndicat ou un agrégateur n'est pas un référentiel officiel complet ; chaque circulaire et son champ doivent être archivés, avec date d'effet et distinction humain/vétérinaire.
+
+R44/R49/R51 restent ouverts. La règle PO de champ TVA par produit, 7 % prérempli et modifiable par le titulaire est une règle de conception ; elle ne certifie pas les taux légaux applicables à chaque produit.
+
+### 2.4 Textes pharmaceutiques et référentiels DPM/ANMPS
+
+- Les pages DPM sont des sources institutionnelles utiles pour identifier les textes applicables et les mises à jour.
+- La version consolidée de la loi 73-55 citée dans le dossier est datée de décembre 2013 ; elle ne doit pas être présentée comme une consolidation exhaustive garantie jusqu'en 2026 sans contrôle de toutes les modifications postérieures.
+- Le répertoire ANMPS des groupes génériques repéré est daté de janvier 2024 ; il est trop ancien pour servir de référentiel courant de substitution en novembre 2026 sans confirmation ou nouvelle édition.
+- La liste DPM des AMM en vigueur annoncée mise à jour au 07/10/2026 est plus fraîche, mais chaque import doit conserver date d'extraction, fichier source, empreinte et provenance.
+- Les transcriptions de lois, arrêtés ou circulaires sur des sites privés sont des supports de repérage. Les clauses utilisées dans un moteur de règles doivent être comparées au JORT ou au PDF officiel.
+
+R2–R9, R14–R19, R34–R37 et R42–R43 restent ouverts.
+
+## 3. Classement des principaux dossiers de sources
+
+| Dossier / source | Niveau de preuve | Ce que la source permet d'établir | Limite / action obligatoire |
+|---|---|---|---|
+| Loi 2004-63, PDF ministère Justice/JORT | A | Texte publié au JORT n°61/2004 | Vérifier modifications, textes d'application et portée exacte du traitement PHARM'OS |
+| Formulaires INPDP santé et transfert | B — formulaires officiels | Existence des procédures/formulaires préalables et informations demandées | Ne prouve aucun dépôt ni autorisation PHARM'OS ; obtenir récépissé/décision écrite |
+| Décret 2007-3004, transcription legislation-securite.tn | C | Repérage du texte et de son objet | Obtenir copie JORT authentique et vérifier version consolidée |
+| Convention CNAM 2019, JORT n°34 | A pour le texte initial ; traduction FR informative | Contenu conventionnel initial, articles 92/93/98 et échéance 31/01/2020 | Obtenir avenants postérieurs et confirmation écrite de la situation 2026 ; contrôler le texte arabe |
+| Annonce SPOT 30/10/2026 et presse | C | Signal d'une suspension opérationnelle annoncée au 01/11/2026 | Ne prouve ni résiliation ni statut juridique ; demander acte/notification CNAM |
+| Loi 2025-17, JORT n°148 | A | Texte de loi de finances 2026 publié | Lire les articles précis et dispositions d'entrée en vigueur ; confronter aux textes fiscaux consolidés |
+| FAQ ministère des Finances | B | Doctrine administrative publiée sur les questions traitées | Portée de la réponse, date et cas officinal à confirmer ; pas de généralisation hors champ |
+| Code TVA consolidé lois.tn (01/01/2023) | C | Texte consolidé de consultation | Ancien au regard de 2026 ; reconstituer modifications depuis 2023 à partir du JORT |
+| Loi 73-55 consolidée DPM/CNOPT (déc. 2013) | B/C selon document | Base consolidée professionnelle/institutionnelle | Vérifier chaque modification postérieure et récupérer textes JORT |
+| Arrêtés de substitution et lois 69-54/2009-30 via CNOPT | B/C | Accès pratique à des textes pharmaceutiques | Vérifier copies JORT et mises à jour des tableaux de substances |
+| Répertoire génériques ANMPS (janv. 2024) | B, mais ancien | Contenu d'une édition officielle datée | Ne pas utiliser comme liste actuelle sans version 2026 ou confirmation DPM |
+| Liste AMM DPM (07/10/2026) | B — référentiel institutionnel daté | État publié à la date annoncée | Archiver le fichier exact, version et empreinte ; obtenir cadence et historique |
+| Circulaires PCT repérées via SPOT/agrégateur | B/C selon PDF original | Veille sur codes, disponibilité et prix | Obtenir originaux PCT, champ humain/vétérinaire, date d'effet et historique |
+| Loi 96-112 JORT / NC01-05 OECT | A pour loi ; B pour diffusion normes | Cadre comptable général et immobilisations | Avis écrit expert-comptable sur exports et schéma PHARM'OS |
+| Loi 73-55 / code déontologie / textes d'assistance | A/B/C selon exemplaire | Cadre d'exercice et responsabilités professionnelles | Vérifier versions, modifications, arrêtés et application aux rôles logiciels |
+| Décret-loi cybersécurité 2023-17, PDF ANCS | A/B institutionnel | Texte officiel diffusé par l'agence nationale | Avis sur champ d'application acteur par acteur et obligations PHARM'OS |
+| Contrats bancaires/TPE | D tant que contrats absents | Rien sur le contrat réel de l'officine | Obtenir contrat acquéreur et conditions de remboursement effectives |
+
+## 4. Lacunes de preuve par familles R
+
+### 4.1 R1–R22 — prescriptions, santé, hébergement, traitements
+- **R1/R10/R16/R22 :** cartographie réelle des données, responsables/sous-traitants, pays d'hébergement, support distant, OCR/LLM, sous-traitants ultérieurs ; décision ou avis INPDP propre au montage.
+- **R2/R3/R5/R6/R7/R17/R18 :** corpus JORT à jour par type d'ordonnance, catégorie de médicament, validité, conservation, original/scanné, registre électronique et tableaux de substances.
+- **R4/R43 :** version officielle courante des groupes génériques, AMM et licence/conditions d'utilisation des classifications.
+- **R8/R9/R20/R21 :** base légale et avis sur identifiants prescripteurs, statistiques, droits des personnes et seuils d'anonymisation.
+- **R11/R13 :** restent futurs ; pas de spécification officielle ou dossier pays complet.
+- **R14/R15 :** position DPM/Ordre sur retours et effet sur l'ordonnance.
+
+### 4.2 R23–R33 — CNAM, mutuelles et remboursements
+- Avenants postérieurs à 2019 et confirmation du statut contractuel actuel.
+- Acte/notification officielle relatif à la suspension annoncée en 2026.
+- Procédure de remboursement assuré datée, formulaires, pièces, délais et recours.
+- Documentation d'API et habilitation de vérification des droits.
+- Base légale/autorisation des échanges de données de santé avec chaque organisme.
+- Référentiel officiel de médicaments remboursables et historique de dates d'effet.
+- Avis comptable sur créances, rejets et rapprochements.
+
+### 4.3 R34–R41 — retours, réglementés, avoirs et monétique
+- Procédures officielles par catégorie de médicaments pour retour patient, quarantaine, destruction et registre.
+- Procédure officielle de rectification d'un registre réglementé.
+- Matrice officielle des actes délégables par qualification.
+- Doctrine fiscale actuelle sur avoirs et facturation électronique applicable aux ventes d'officine.
+- Contrat bancaire/acquéreur de l'officine et règles de remboursement TPE.
+- Durées de conservation par type de pièce et sauvegarde.
+
+### 4.4 R42–R55 — référentiels, fiscalité, services, gouvernance et On-Prem
+- Nomenclature officielle exhaustive par catégorie et obligations de vigilance.
+- Référentiels AMM/génériques/prix versionnés et licences.
+- Doctrine DGI et avis expert-comptable sur TVA, immobilisations, comptabilité et clôture.
+- Avis DPM/Ordre/INPDP sur services et traces nominatives.
+- Qualification juridique des rôles titulaire/assistant/gérant/ADMIN.
+- Contrats APEX/officine, sous-traitants, suppression, sauvegardes, assistance et responsabilités On-Prem.
+
+## 5. Ordre de traitement recommandé
+
+| Priorité | Dossier | Sortie probante attendue |
+|---|---|---|
+| P0 juridique SaaS | R1/R10/R16/R20/R22/R52/R53/R55 | Dossier de traitement complet, schéma flux/pays/agents, avis et décisions INPDP nécessaires, contrats et responsabilités |
+| P0 prescription/dispensation | R2–R7/R14–R19/R34–R37 | Corpus JORT consolidé, matrices par produit/opération, réponses écrites DPM/Ordre sur les cas non tranchés |
+| P1 référentiels et fiscalité | R42–R46/R49/R51 | Fichiers officiels datés, doctrine DGI, avis expert-comptable et procédures de mise à jour |
+| P1 services et gouvernance | R47/R48/R54/R55 | Avis professionnel/INPDP et contrats ; périmètre des services et traces nominatives |
+| P2 flux futurs | R11–R13/R23–R33 | Maintien hors V1 tant que conventions, autorisations, spécifications et arbitrages distincts ne sont pas obtenus |
+
+Cet ordre est une priorisation de collecte, pas une autorisation d'implémenter ou d'activer une fonctionnalité.
+
+## 6. Actions documentaires concrètes
+
+| ID | Action | Responsable attendu | Critère de sortie |
+|---|---|---|---|
+| SRC-01 | Obtenir de la CNAM/ministère les avenants de reconduction/remplacement 2020–2026 et la situation au 30/11/2026 | PO / interlocuteur institutionnel | Copies officielles datées + réponse écrite ; article 92 résolu |
+| SRC-02 | Constituer le dossier INPDP PHARM'OS : traitement, données santé, transferts, sous-traitants et hébergeur | PO / juriste / APEX | Dossier déposé si requis, récépissé et décision/avis archivé |
+| SRC-03 | Obtenir JORT authentique des textes pharmaceutiques consolidés et des modifications | Audit documentaire / juriste | Table de concordance articles/versions/dates d'effet |
+| SRC-04 | Actualiser les répertoires AMM/génériques/prix depuis sources officielles | Référentiels métier | Fichiers signés/datés, empreintes et procédure d'actualisation |
+| SRC-05 | Reconstituer la fiscalité 2023–2026 à partir du JORT et obtenir avis sur le cas officinal | Expert-comptable / DGI | Tableau taux/règles par catégorie, date d'effet et source primaire |
+| SRC-06 | Collecter contrats bancaires, contrats On-Prem et contrats sous-traitants | PO / officines pilotes / juriste | Clauses et responsabilités documentées, version signée |
+| SRC-07 | Relier chaque VEF-01 à VEF-13 à sa preuve précise | Audit documentaire | Matrice VEF avec document, émetteur, date, objet, portée et statut de vérification |
+
+## 7. Règle de clôture des preuves
+
+Un point R ne pourra être présenté comme réglementairement confirmé que si son dossier contient :
+1. le texte ou l'acte primaire complet, avec article/annexe exact ;
+2. les modifications et dates d'entrée en vigueur contrôlées ;
+3. la preuve de l'autorité émettrice et du champ d'application ;
+4. une réponse écrite de l'autorité/juriste lorsque le texte ne tranche pas le scénario ;
+5. les contrats ou autorisations propres au montage PHARM'OS, si requis ;
+6. une analyse de portée produit distincte de la source ;
+7. une décision PO séparée si un arbitrage produit reste nécessaire.
+
+Les sources secondaires restent conservées comme indices et contexte, avec étiquette explicite ; elles ne sont jamais promues silencieusement au rang de preuve normative.
+
+## 8. Verdict et limites
+
+- La collecte de sources est **avancée mais non probante pour clôturer les R**.
+- La convention CNAM 2019 a une échéance écrite au 31/01/2020 ; son renouvellement jusqu'en 2026 n'est pas établi dans le dossier consulté.
+- Les formulaires INPDP sont retrouvés, mais aucune autorisation ou décision propre à PHARM'OS n'est produite.
+- Des sources pharmaceutiques importantes sont datées (loi 73-55 consolidée 2013 ; génériques janvier 2024) et nécessitent une mise à jour primaire.
+- Les références fiscales consolidées au 01/01/2023 ne suffisent pas à établir seules l'état de droit fin 2026.
+- VEF-01 à VEF-13 : non obtenues dans le dossier examiné.
+- PD-06 : OUVERT.
+- R1–R55 : aucun statut modifié ; tous restent ouverts.
+- Aucun GO P0, GO STOCK, validation juridique, flux CNAM/mutuelle, prototype, test, build, migration ou déploiement n'est autorisé par ce rapport.
+
+**Conclusion :** la prochaine étape n'est plus d'accumuler indistinctement des liens, mais d'obtenir les quelques preuves institutionnelles manquantes qui conditionnent réellement la qualification des traitements et des fonctions. Les constats ci-dessus doivent être intégrés aux dossiers sources sans transformer les décisions de conception en autorisations réglementaires.
