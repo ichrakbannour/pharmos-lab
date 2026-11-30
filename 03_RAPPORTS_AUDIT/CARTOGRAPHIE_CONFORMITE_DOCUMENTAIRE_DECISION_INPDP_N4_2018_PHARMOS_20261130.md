@@ -40,7 +40,7 @@ La décision n°4/2018 vise explicitement les pharmaciens et les pharmacies (art
 
 Les articles 1 à 27 sont désormais couverts dans la matrice ci-dessus à partir du texte arabe de la décision reproduit dans le recueil INPDP. Les articles 28 à 32 relèvent de la section spécifique à la recherche scientifique ; ils ne sont pas présumés applicables aux traitements officinaux ordinaires, mais une utilisation secondaire des données PHARM’OS à des fins de recherche les ferait entrer dans l'analyse. Les articles 33 à 35 portent sur les données recueillies par des dispositifs électroniques connectés et les garanties associées ; ils deviennent pertinents si PHARM’OS collecte ou intègre des données de tels dispositifs. Aucun module de dispositif connecté ni traitement de recherche n'est réputé activé sur la seule base de cette cartographie.
 
-La couverture documentaire des articles 1–35 est donc complète quant au repérage de leur objet et à leur classement de pertinence, mais l'analyse détaillée des articles 28–35 reste conditionnelle à l'identification d'un traitement PHARM’OS de recherche ou de dispositifs connectés. La présente matrice ne constitue ni une transcription exhaustive ni un avis juridique article par article de ces dispositions conditionnelles.
+La copie autonome de la décision hébergée par le Ministère de la Justice tunisien (PDF complet, articles 1–35) a été ajoutée aux sources contrôlées. La couverture documentaire des articles 1–35 est donc complète quant au repérage de leur objet et à leur classement de pertinence, mais l'analyse détaillée des articles 28–35 reste conditionnelle à l'identification d'un traitement PHARM’OS de recherche ou de dispositifs connectés. La présente matrice ne constitue ni une transcription exhaustive ni un avis juridique article par article de ces dispositions conditionnelles.
 
 ## 4. Dossier de preuve requis par entité et par environnement
 
@@ -124,6 +124,7 @@ Ce constat ne constitue ni une déclaration de non-conformité ni une validation
 
 ## 10. Sources principales
 
+- Copie autonome arabe de la décision INPDP n°4/2018, publiée sur le domaine du Ministère de la Justice tunisien : https://mjs.tn/images/pdf/archive/9.pdf
 - Recueil institutionnel INPDP, décision n°4/2018, texte arabe, pages imprimées 52–60 : https://www.inpdp.tn/Receuil_INPDP.pdf
 - Boîte à outils santé INPDP / Conseil de l'Europe 2021 : https://www.inpdp.tn/bos.pdf
 - Formulaire officiel santé : https://www.inpdp.tn/sante.pdf
