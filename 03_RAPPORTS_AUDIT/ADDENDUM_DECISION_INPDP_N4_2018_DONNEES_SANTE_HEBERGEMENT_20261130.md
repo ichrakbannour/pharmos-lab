@@ -281,3 +281,20 @@ Chaque structure responsable du traitement doit désigner un chargé de protecti
 6. Les obligations de désignation et publication du chargé de protection de l'article 15 s'appliquent-elles séparément à chaque pharmacie responsable, à l'éditeur ou aux deux selon leurs traitements propres ?
 
 **État :** ces questions ne sont pas envoyées. Aucun audit technique, changement de système, correctif, mise à jour, demande INPDP ou contact externe n'a été exécuté dans le cadre de ce travail documentaire.
+
+
+## 12. Corroboration par le recueil INPDP hébergé par le Ministère de la Santé — 30/11/2026
+
+Une troisième copie institutionnelle du corpus a été contrôlée : le **Recueil de la protection des données personnelles, INPDP, août 2019**, hébergé sur le domaine du Ministère de la Santé tunisien : https://www.mehat.gov.tn/wp-content/uploads/2024/02/Receuil2019ProtectionDonneesPersonnelles.pdf.
+
+Son sommaire répertorie explicitement la décision n°4 du 5 septembre 2018 sur les données personnelles de santé. Le texte arabe reproduit les articles 1–35. Cette copie apporte une corroboration institutionnelle supplémentaire, indépendante des deux emplacements déjà examinés (recueil INPDP 2021 et copie autonome Ministère de la Justice).
+
+Le contrôle confirme notamment les dispositions des articles 13–16 :
+- art.13 : sécurité, interdiction de modification du système sans autorisation INPDP, traçabilité, sauvegardes sécurisées et contrôle des mises à jour/suppressions/communications ;
+- art.14 : audit informatique à joindre à la demande d'autorisation, cahier des charges conjoint INPDP/ANSI/INEAS, révision périodique et audit interne ;
+- art.15 : chargé de protection désigné, notification et publication, registre, demandes d'accès, programme d'amélioration et rapport annuel ;
+- art.16 : hébergement local chez un hébergeur qualifié/agréé selon décision conjointe, contrat approuvé, consentement et garanties de restitution et de confidentialité.
+
+**Limite :** cette compilation officielle supplémentaire confirme la reproduction et la diffusion institutionnelle du texte, mais n'établit pas à elle seule si le cahier des charges conjoint a été publié séparément, révisé, ou si des hébergeurs ont effectivement reçu un agrément. La recherche de ces actes spécifiques reste ouverte.
+
+Source complémentaire : https://www.mehat.gov.tn/wp-content/uploads/2024/02/Receuil2019ProtectionDonneesPersonnelles.pdf.
