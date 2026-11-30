@@ -325,3 +325,10 @@ Ces opérations sont éditoriales uniquement. Aucun rôle, permission, conventio
 - Aucun arbitrage, statut, GO ou droit technique modifié.
 
 - **Recontrôle après ajout de rapports :** README 128 liens locaux, tableau 29, soit **157 liens vérifiés et 0 manquant** sur l'arbre Git complet de `main`. Les compteurs initiaux 126/27 du rapport ont été actualisés.
+
+
+## Couverture de l'index des rapports — 30/11/2026
+
+- Contrôle de l'arbre Git complet : **124 fichiers Markdown** dans `03_RAPPORTS_AUDIT/` (README exclu), **124 référencés**, aucun rapport non indexé.
+- Contrôle des liens après les derniers ajouts : README 128 occurrences, tableau 29 occurrences, **157 liens vérifiés, 0 cible manquante**.
+- Rapport de vérification mis à jour : [intégrité des liens et couverture de l'index](VERIFICATION_INTEGRITE_LIENS_INDEX_PILOTAGE_20261130.md).
