@@ -273,3 +273,10 @@ Ces opérations sont éditoriales uniquement. Aucun rôle, permission, conventio
 - Livrable : [addendum de contrôle ARB-03 dans la matrice PO v1.3.5](ADDENDUM_INCOHERENCE_ARB03_CONTROLE_MATRICE_PO_V1_3_5_20261130.md).
 - Le §8 quaterdecies clôt INC-06 côté arbitrage du périmètre, tandis que le §9.1 inclut encore ARB-03 dans « ARB-03 à ARB-14 : ouverts ». Le tableau courant classe déjà ARB-03 comme supersédé. Cette ligne de contrôle est un reliquat textuel à corriger en prochaine version contrôlée de la matrice.
 - ARB-03 est à exclure des arbitrages restant à prendre ; D6/D37/D44 restent arbitrées ; R23–R33 restent ouverts pour les vérifications réglementaires et conventionnelles. Aucun statut ni décision D modifié.
+
+
+## Compteur A-PRO-18 — 30/11/2026
+
+- Livrable : [addendum compteur A-PRO-18](ADDENDUM_COMPTEUR_APRO18_DECISIONS_NON_ARBITREES_20261130.md).
+- A-PRO-18 annonce encore 70 décisions non arbitrées dans le registre v1.3.2 ; la matrice v1.3.5 est à 20 arbitrées / 61 proposées / 3 à réexaminer / 2 caduques. Base active à examiner par lot : 64 (61 + 3) ; D61/D66 sont caduques et ne sont pas à re-arbitrer. Ce compteur n'est pas un blocage global de P0.
+- Correction à intégrer dans une future version contrôlée du registre ; aucun statut D ni décision PO modifié.
