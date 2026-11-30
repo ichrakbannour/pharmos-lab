@@ -81,3 +81,6 @@ Aucune extension ne vaut autorisation de développement, de migration, de test, 
 ## Clarification de l'historique EXT06 — 29/11/2026
 
 Le contrôle de l'historique Git confirme que le fichier `EXT06_CATALOGUE_GOUVERNANCE_FINANCE_v1.1.md` a été explicitement archivé le 27/11/2026 (commit `336c28d55b5d41c7745a5ab5587c960370847e48`). La copie `EXT06_CATALOGUE_GOUVERNANCE_FINANCE (1).md` a ensuite reçu des mises à jour le 27/11 (alignement sur la matrice v1.3.5, commit `aa215f7877ac8b6d55753ef644fbbde4b13b2d68`) et le 28/11 (correction de la référence de matrice, commit `8f2ad9b3fe238ad52a28d4707d96c09ec4d65f1d`). Le fichier `(1)` est donc la copie actuelle réconciliée PO ; le fichier v1.1 est historique. Cette preuve d'historique résout l'ambiguïté signalée dans l'audit v0.57. Le suffixe `(1)` du nom de fichier reste peu lisible, mais aucun renommage n'est effectué ici.
+
+
+**Provenance EXT03 et clarification des versions canoniques (30/11/2026) :** [addendum de provenance EXT03 et de clarification EXT02–EXT06](ADDENDUM_PROVENANCE_EXT03_ET_CLARIFICATION_VERSIONS_CANONIQUES_EXT02_EXT06_20261130.md). Il inventorie les versions sources et empreintes de l'archive complète, clarifie l'étiquette v1.0 de la copie EXT03 et distingue les deux copies EXT06. Aucun statut D/R ni GO n'est modifié.
