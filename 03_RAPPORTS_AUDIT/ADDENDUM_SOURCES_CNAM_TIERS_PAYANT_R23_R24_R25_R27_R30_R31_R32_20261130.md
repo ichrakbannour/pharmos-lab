@@ -117,6 +117,9 @@ La recherche complémentaire invalide le constat antérieur d'absence d'avenants
 | n°3 | avenant signé le 27/12/2021 ; arrêté du 17/01/2022 | n°9 du 21/01/2022 | notice de publication retrouvée ; texte arabe primaire à archiver | récupérer JORT n°9, arrêté et avenant complet |
 | n°4 | arrêté du 12/09/2023 | n°107 du 19/09/2023 | notice informative retrouvée ; texte arabe primaire à archiver | récupérer JORT n°107, arrêté et avenant complet |
 
+
+**Réserve d'interprétation :** l'existence d'un acte intitulé « avenant » ou son approbation ministérielle ne démontre pas à elle seule une reconduction de durée au sens de l'article 92. Tant que le texte intégral de chaque avenant et ses clauses d'effet/durée ne sont pas contrôlés, ces références attestent seulement l'existence d'actes modificatifs approuvés ; elles ne suffisent pas à établir la continuité du conventionnement, son échéance ou son statut en 2026.
+
 Ces quatre références ne permettent pas, à elles seules, de déclarer la convention consolidée en vigueur au 30/11/2026. Il faut reconstituer les dispositions modifiées, les dates d'effet, les clauses de durée/reconduction, les éventuelles suspensions/renonciations individuelles et la situation opérationnelle communiquée par la CNAM. L'annonce syndicale de suspension au 01/11/2026 demeure distincte d'un acte CNAM ou d'une modification conventionnelle formelle.
 
 **Règle produit inchangée :** option B ; CNAM/mutuelles hors V1 ; aucun flux tiers payant activé. R23–R33 restent ouverts.
