@@ -74,3 +74,48 @@ Ces régimes doivent être lus ensemble par un juriste compétent ; aucun transf
 - Aucun test, prototype, build, migration, déploiement ou opération DEMO n’a été réalisé.
 
 **Contrôle effectué :** lecture de l’index du recueil INPDP et des dispositions de la décision n° 4/2018 reproduites dans le PDF institutionnel ; pas d’authentification indépendante de la décision ni de validation juridique de son application à PHARM’OS.
+
+
+## 7. Complément institutionnel — boîte à outils santé INPDP / Conseil de l’Europe (Tunis, 2021)
+
+Une seconde ressource institutionnelle a été retrouvée sur le site de l’INPDP : **« Sensibilisation à la protection des données à caractère personnel dans le secteur de la santé »**, publiée à Tunis en 2021 avec l’appui de l’Union européenne et du Conseil de l’Europe. PDF : https://www.inpdp.tn/bos.pdf
+
+Cette publication n’est pas un texte réglementaire ni une décision d’autorisation ; c’est une boîte à outils de sensibilisation élaborée en collaboration avec l’INPDP. Elle est néanmoins particulièrement pertinente pour PHARM’OS, car elle comporte une section expressément consacrée aux **pharmaciens**.
+
+### 7.1 Correspondance explicite avec l’activité officinale
+
+La section « Pharmaciens » (pagination imprimée autour de la page 15) indique que les pharmacies peuvent traiter des données sensibles dans plusieurs contextes :
+- dossier clients interne, notamment pour le suivi du traitement ou les remises ;
+- dossier pharmaceutique partagé pour vérifier les interactions médicamenteuses ;
+- intervention des assurances santé publiques et privées ;
+- vente en ligne de produits pharmaceutiques, y compris ceux délivrés sur prescription.
+
+Le guide souligne le risque lié à l’usage abusif de données sensibles, financières et d’identification. Ces exemples recoupent plusieurs domaines fonctionnels PHARM’OS (dossier patient, dispensation, interactions, tiers payant et canaux numériques), sans démontrer que toutes ces fonctionnalités sont actuellement activées ni qu’elles relèvent d’un même responsable de traitement.
+
+### 7.2 Hébergement, sous-traitance et sécurité
+
+La boîte à outils reproduit des précautions attendues du responsable de traitement et de l’hébergeur, notamment :
+- ne pas héberger les données de santé hors du territoire national ;
+- recourir en Tunisie à un hébergeur qualifié/agréé selon les mécanismes décrits ;
+- organiser l’hébergement par contrat entre responsable de traitement et hébergeur, avec approbation INPDP selon le guide ;
+- limiter les accès, l’usage des données par l’hébergeur à la finalité d’hébergement et prévoir la restitution des données en cas de cessation d’activité ;
+- signaler les violations de données à l’INPDP et, le cas échéant, aux personnes concernées.
+
+Le guide indique aussi que lorsqu’un pharmacien confie le stockage de dossiers patients à un prestataire sur des serveurs distants, celui-ci doit être qualifié et accrédité pour l’hébergement de données de santé et la relation doit être formalisée par un contrat de sous-traitance.
+
+### 7.3 Valeur et limites probatoires
+
+- **Valeur :** publication institutionnelle de sensibilisation publiée sur le domaine INPDP, élaborée en collaboration avec l’Instance et le Conseil de l’Europe ; très pertinente pour identifier les questions métier à traiter.
+- **Limite :** ce guide ne remplace ni la loi organique, ni la décision n° 4/2018, ni un référentiel d’agrément, ni une décision individuelle de l’INPDP. Il ne prouve pas qu’un prestataire déterminé est agréé, qu’un contrat PHARM’OS a été approuvé, ou qu’une formalité propre à une pharmacie a été accomplie.
+- **Point de prudence :** les formulations du guide doivent être rapprochées du texte arabe de la décision n° 4/2018 et de toute décision/référentiel postérieur avant d’arrêter une architecture ou une règle de produit.
+
+### 7.4 Conséquences opérationnelles documentaires
+
+Ajouter aux pièces à obtenir et vérifier :
+1. le référentiel d’hébergement des données de santé annoncé par la décision n° 4/2018 ;
+2. la liste actuelle des hébergeurs qualifiés/agréés et l’autorité compétente pour leur qualification ;
+3. le modèle ou les exigences officielles du contrat d’hébergement/sous-traitance et la preuve de l’approbation INPDP lorsqu’elle est requise ;
+4. la cartographie réelle des données de santé PHARM’OS, y compris sauvegardes, réplications, journaux, accès de support et outils tiers ;
+5. les preuves propres à chaque pharmacie et à chaque configuration SaaS/On-Prem.
+
+Aucun hébergeur, prestataire ou pays n’est déclaré autorisé ou interdit sur la seule base de ce rapport. Aucun choix d’architecture ni aucune modification des statuts PO n’est effectué.
