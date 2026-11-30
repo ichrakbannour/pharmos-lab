@@ -128,3 +128,56 @@ Pour toute sélection ultérieure, il faudra vérifier séparément :
 - la décision conjointe INPDP/ANCS/INEAS, le contrat d'hébergement approuvé et les obligations propres à chaque responsable de traitement.
 
 **État :** recherche et lecture documentaires seulement ; aucun fournisseur contacté, évalué techniquement, sélectionné ou qualifié pour PHARM’OS.
+
+
+## 10. Vérification du cadre ANCS d'audit réglementaire et articulation avec l'audit santé INPDP — 30/11/2026
+
+### 10.1 Page institutionnelle ANCS actualisée
+
+La page officielle ANCS « Cadre réglementaire de l'audit » (https://www.ancs.tn/index.php/fr/audit-reglementaire) récapitule les catégories de l'article 6 du décret-loi n°2023-17 : organismes publics, opérateurs/fournisseurs télécom, entreprises dont les réseaux sont interconnectés via les réseaux de télécommunications, fournisseurs d'hébergement/cloud, entreprises traitant automatiquement les données personnelles de leurs usagers dans le cadre de services fournis via les réseaux de télécommunications, et infrastructures numériques d'importance vitale. Elle précise que les audits réglementaires doivent être réalisés par des experts certifiés/autorisés par l'ANCS.
+
+La même page indique que l'ANCS peut assister les organismes soumis à l'audit obligatoire dans la préparation du cahier des charges et communiquer les termes de référence sur demande à audit@ancs.tn. Cette possibilité est une procédure d'assistance disponible ; aucune demande n'a été envoyée dans le cadre de la présente mission.
+
+### 10.2 Textes d'application contrôlés
+
+- Arrêté du 12 septembre 2023 fixant les critères techniques d'audit et les modalités de suivi : PDF institutionnel ANCS https://www.ancs.tn/sites/default/files/refancs/arretes-ancs/Arr%C3%AAt%C3%A92023_audit_fr.pdf ; publication JORT n°105 du 14/09/2023, p.2249. L'article premier impose une mission d'évaluation sur site selon le référentiel ANCS ; les articles 2–4 définissent le rapport, son examen et les motifs de rejet/reprise ; l'article 5 prévoit l'alerte immédiate en cas de risque grave.
+- Référentiel d'audit ANCS version 3.0 du 11/09/2023, 101 pages : https://www.ancs.tn/sites/default/files/refancs/Referentiel-Audit.pdf. Il détaille les critères d'évaluation applicables aux organismes soumis à l'obligation d'audit du décret-loi 2023-17 et de ses textes d'application.
+- Page officielle ANCS d'audit : https://www.ancs.tn/index.php/fr/audit-reglementaire.
+
+### 10.3 Portée pour PHARM’OS : assujettissement à qualifier, pas à présumer
+
+Les catégories 3 et 4 de l'article 6 sont particulièrement pertinentes à instruire : le fournisseur cloud/hébergement utilisé par PHARM’OS peut relever de la catégorie des fournisseurs d'hébergement ou de cloud ; l'entité qui exploite PHARM’OS SaaS peut relever de la catégorie des entreprises traitant les données personnelles de leurs usagers dans le cadre de services fournis via les réseaux de télécommunications. La catégorie des entreprises dont les réseaux sont interconnectés par télécommunications mérite également une analyse de périmètre, sans en déduire que toute pharmacie ou tout éditeur est automatiquement assujetti.
+
+La qualification doit identifier l'entité juridique concernée, ses réseaux, les services fournis, les traitements effectués, les catégories de l'article 6 pertinentes, et toute classification ou décision administrative applicable. Le simple fait que le logiciel soit accessible par Internet ne suffit pas, dans ce rapport documentaire, à établir définitivement l'assujettissement de chaque acteur.
+
+### 10.4 Articulation avec l'article 14 de la décision INPDP n°4/2018
+
+Deux obligations de nature et de finalité distinctes doivent être suivies séparément :
+
+| Régime | Source | Objet et preuve | Point d'attention |
+|---|---|---|---|
+| Audit sécurité des traitements de données de santé | Décision INPDP n°4/2018, art.14 | Audit informatique ; copie du rapport à joindre à la demande d'autorisation INPDP ; référentiel de protection santé par décision commune | Le cahier des charges conjoint INPDP/ANCS/INEAS reste non retrouvé ; champ et modalités de l'audit santé doivent être confirmés |
+| Audit cyber réglementaire | Décret-loi n°2023-17, art.6–8 ; arrêté du 12/09/2023 | Audit périodique au moins annuel pour les organismes assujettis ; rapport transmis à l'ANCS sous dix jours ; mise en œuvre des recommandations | Assujettissement de l'éditeur, des pharmacies et des fournisseurs à déterminer acteur par acteur |
+
+Aucun texte examiné ne permet de conclure que les deux rapports sont interchangeables. Un audit réalisé par un expert autorisé ANCS selon le référentiel cyber peut fournir des éléments utiles au dossier INPDP, mais ne remplace pas automatiquement le rapport et les exigences du régime santé. Réciproquement, le rapport de sécurité joint à une demande INPDP ne démontre pas à lui seul l'accomplissement d'un audit cyber réglementaire annuel ni la transmission à l'ANCS.
+
+### 10.5 Indépendance et compétence de l'auditeur
+
+La page ANCS rappelle les exigences d'indépendance : l'expert ne doit pas auditer un système auquel il a participé à l'élaboration, la mise en œuvre ou la maintenance au cours des deux années précédant la mission. Elle recommande également de ne pas regrouper dans un même marché l'audit de sécurité et une mission d'élaboration, de mise en œuvre ou de maintenance de composants du système. Ces conditions doivent être intégrées au futur dossier de consultation si PHARM’OS ou son prestataire est confirmé assujetti.
+
+### 10.6 Actions documentaires complémentaires
+
+| Réf. | Action | État |
+|---|---|---|
+| CYB-07 | Obtenir une position juridique/ANCS sur l'assujettissement de l'éditeur PHARM’OS au titre de l'art.6, catégories pertinentes | Non sollicité |
+| CYB-08 | Déterminer séparément l'assujettissement des pharmacies clientes et des fournisseurs cloud/hébergement | Non qualifié |
+| CYB-09 | Obtenir la liste à jour des experts et organismes autorisés par l'ANCS | Non obtenue dans ce lot |
+| CYB-10 | Obtenir le référentiel complet et les éventuelles mises à jour postérieures à la version 3.0 du 11/09/2023 | Version 3.0 obtenue ; mise à jour ultérieure non établie |
+| CYB-11 | Définir un dossier de preuve distinct pour audit cyber ANCS et audit santé INPDP, avec correspondances sans substitution | À instruire |
+| CYB-12 | Identifier les réseaux, traitements, entités et sous-traitants réels pour établir le périmètre réglementaire | Non effectué |
+
+### 10.7 Conclusion et limites
+
+Les textes institutionnels consultés rendent le cadre d'audit cyber plus concret : arrêté d'application du 12/09/2023, référentiel ANCS v3.0, rapport type et procédure d'assistance sont publiquement accessibles. Ils ne permettent toujours pas de déclarer PHARM’OS, ses pharmacies clientes ou un fournisseur particulier assujetti sans qualification factuelle et juridique. Ils ne résolvent pas non plus l'absence de preuve du cahier des charges conjoint santé INPDP/ANCS/INEAS.
+
+Aucun audit technique, test d'intrusion, revue de configuration, commande d'expertise, consultation ou demande de termes de référence n'a été effectué. Aucun organisme contacté, aucune classification déclarée, aucune décision PO, aucun statut D/R/VEF/ARB/A-PRO ou GO modifié.
