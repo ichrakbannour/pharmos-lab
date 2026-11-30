@@ -18,6 +18,13 @@
 
 ## Copies actuellement publiées dans ce dossier
 
+**Hiérarchie de lecture (mise à jour 30/11/2026) :** le dossier consolidé `../01_CONCEPTION/CONCEPTION_PHARMOS_v1.2.1.md` est la base de conception courante, sous réserve de ses addenda ; la matrice PO v1.3.5 et les décisions PO datées prévalent pour les arbitrages. Les renvois internes aux versions v1.1/v1.0 dans les extensions sont des références historiques, sauf indication expresse contraire.
+
+- **EXT03 :** la copie publiée reste affichée v1.0 (proposition). Pour la lecture réconciliée, consulter la source v1.1 retrouvée dans l'archive et l'[addendum de réconciliation EXT03](EXT03_ADDENDUM_RECONCILIATION_V1_1_MATRICE_PO_V1_3_5_20261129.md) ; l'addendum ne transforme pas les propositions non arbitrées en décisions.
+- **EXT04 / EXT05 :** les en-têtes ont été alignés sur v1.2.1 comme base courante. Leurs tableaux de permissions par rôle §5.2 sont explicitement signalés comme propositions historiques non arbitrées et non activées ; les coches ne créent aucun droit ni convention.
+- **EXT06 :** `EXT06_CATALOGUE_GOUVERNANCE_FINANCE (1).md` est la copie courante réconciliée avec la matrice PO v1.3.5 et les clarifications de fin novembre. `EXT06_CATALOGUE_GOUVERNANCE_FINANCE_v1.1.md` reste une copie historique de revue du 03/11/2026 ; elle ne doit pas servir de référence pour les statuts courants D72–D86 ou la TVA. L'addendum source v1.1.6 reste obligatoire pour les blocs détaillés qui ne sont pas repris intégralement dans la copie courante.
+
+
 Les fichiers présents sont des versions de conception/proposition. Leur présence ne vaut pas autorisation de développement. Pour le statut des décisions, la matrice PO D1–D86 v1.3.5 et les clarifications PO datées prévalent.
 
 - **EXT02 — RH & Team Management** : [fichier publié](EXT02_RH_TEAM_MANAGEMENT.md), version 1.0 (03/11/2026). D17–D26 restent proposés/non arbitrés selon la matrice PO. La version d'archive EXT02 v1.0.6 du 10/11 contient des compléments PO QPF substantiels sur la journée comptable et la clôture des sessions. Leur lecture est rétablie dans l'[addendum QPF du 29/11](EXT02_ADDENDUM_RECONCILIATION_QPF_JOURNEE_COMPTABLE_V1_0_6_20261129.md), sans remplacer la copie v1.0 : QPF-19 (modélisation et permission de clôture) demeure ouvert ; D17–D26 restent proposés. La source complète v1.0.6 a été retrouvée dans l'archive de 1 917 entrées ; la copie courante n'est pas identique octet pour octet et l'addendum QPF ne vaut pas réconciliation exhaustive. Voir [audit v0.59](../03_RAPPORTS_AUDIT/AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.59.md) et l'[addendum de provenance](ADDENDUM_PROVENANCE_RECONCILIATION_SOURCES_EXT02_EXT04_EXT05_EXT06_20261129.md).
