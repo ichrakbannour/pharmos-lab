@@ -19,6 +19,8 @@ La matrice D1–D86 **v1.3.6** est candidate dans cette branche ; `main` conserv
 
 **Audit global de réconciliation :** [v0.67 du 29/11/2026](../03_RAPPORTS_AUDIT/AUDIT_DOCUMENTAIRE_GLOBAL_PHARMOS_v0.67.md) — provenance complète, registre R1–R55, couverture EXT06 v1.1.6 et actions documentaires.
 
+**EXT05 — clarification éditoriale (30/11/2026) :** le titre doublonné de la matrice §5.2 a été corrigé ; l’intitulé unique et la réserve « indicative — non arbitrée et non activée » sont conservés. Les coches ne constituent aucune attribution réelle. Aucun droit ni statut D/R n’a été modifié.
+
 ## Copies actuellement publiées dans ce dossier
 
 **Hiérarchie de lecture (mise à jour 30/11/2026) :** le dossier consolidé `../01_CONCEPTION/CONCEPTION_PHARMOS_v1.2.1.md` est la base de conception courante, sous réserve de ses addenda ; la matrice PO v1.3.5 et les décisions PO datées prévalent pour les arbitrages. Les renvois internes aux versions v1.1/v1.0 dans les extensions sont des références historiques, sauf indication expresse contraire.
