@@ -51,3 +51,8 @@ Avant de la promouvoir comme conception active, il faut :
 4. faire trancher les contradictions et points ouverts restants par le PO.
 
 Aucune version de ce dossier n'autorise à elle seule un développement, une migration ou un déploiement.
+
+
+## Réconciliation détaillée de la source v1.2.16 (30/11/2026)
+
+- [Rapport de réconciliation v1.2.16 — archive vs dépôt](../03_RAPPORTS_AUDIT/RECONCILIATION_CONCEPTION_V1_2_16_ARCHIVE_DEPOT_20261130.md) — confirme que la v1.2.16 est la dernière source retrouvée (23/11), mais que ses blocs hérités v1.2.5–v1.2.15 doivent être réconciliés avec la matrice PO v1.3.5 et les décisions du 20–30/11 avant toute promotion. La v1.2.1 publiée est conservée ; aucune substitution automatique.
