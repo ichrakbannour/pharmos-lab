@@ -154,3 +154,11 @@ L'article 8 prévoit que les demandes d'autorisation contiennent une déclaratio
 ### Baseline des sources maîtresses — archive complète vs dépôt (30/11/2026)
 
 Voir l'[inventaire de baseline](ADDENDUM_BASELINE_SOURCES_MAITRES_ARCHIVE_VS_DEPOT_20261130.md). Il établit les versions d'archive et les copies du dépôt sans les fusionner : conception v1.2.16 et registre d'actions v1.3.11 absents du dépôt ; matrice courante v1.3.5 postérieure à la source v1.3.3 ; EXT02/EXT03/EXT05/EXT06 nécessitent un rapprochement section par section ; EXT04 du dépôt intègre l'option B postérieure ; R1–R55 v1.2.13 est une copie normalisée. Les versions et empreintes ne valent pas preuve d'identité sémantique. Aucun remplacement automatique ni aucun changement de statut.
+
+
+## Réconciliation EXT03 / EXT06 — 30/11/2026
+
+- Livrable : [réconciliation détaillée EXT03–EXT06](RECONCILIATION_DETAILLEE_EXT03_EXT06_BASELINE_VS_DEPOT_20261130.md).
+- EXT03 : grands blocs présents dans la copie ; addendum du 29/11 rétablit les précisions D28/D29/D33/D34/D39 et conserve D36/D37/D40. D37 et D40 sont arbitrées ; les autres décisions concernées restent au statut de la matrice. L’en-tête « version 1.0 » demeure une anomalie documentaire à corriger seulement après concordance intégrale.
+- EXT06 : grands blocs fonctionnels et scénarios S-* présents dans la copie ; matrice PO v1.3.5 prévaut sur les propositions historiques D72–D86, notamment D72/D74/D77/D78/D83. Les tests restent des spécifications non exécutées.
+- Limite : la concordance ligne à ligne des sources d’archive (EXT03 v1.1, EXT06 v1.1.6) n’est pas certifiée par ce livrable ; les écarts de longueur ne sont pas assimilés à des omissions. Aucun statut R, D, ARB, PT, QPF ou VEF n’est modifié.
