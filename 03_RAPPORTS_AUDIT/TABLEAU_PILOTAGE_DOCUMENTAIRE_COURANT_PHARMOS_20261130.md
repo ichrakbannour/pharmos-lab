@@ -323,3 +323,5 @@ Ces opérations sont éditoriales uniquement. Aucun rôle, permission, conventio
 - 23 actions A-PRO actives recensées (A-PRO-19 retirée). Les quatre conditions bloquantes d'ouverture P0 sont A-PRO-01, A-PRO-02, A-PRO-20 et A-TEC-02 ; les autres décisions dépendent des prototypes, de l'architecture ou des lots concernés.
 - A-PRO-12 : arbitrage INC-06 du périmètre déjà rendu, reliquat de registre à réconcilier ; A-PRO-18 : compteur historique à corriger, arbitrages toujours à traiter par lot. Les couvertures partielles ARB-04 à ARB-14 ne sont pas déclarées closes.
 - Aucun arbitrage, statut, GO ou droit technique modifié.
+
+- **Recontrôle après ajout de rapports :** README 128 liens locaux, tableau 29, soit **157 liens vérifiés et 0 manquant** sur l'arbre Git complet de `main`. Les compteurs initiaux 126/27 du rapport ont été actualisés.
