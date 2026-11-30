@@ -258,3 +258,11 @@ Ces opérations sont éditoriales uniquement. Aucun rôle, permission, conventio
 - Point à clarifier avant clôture d'A-PRO-20 : répartition nominative et séparation des fonctions rédaction, approbation, relecture et contrôle qualité dans A-TEC-02 / C-04.
 - A-PRO-24 (P2) n'est pas un prérequis d'ouverture P0 ; A-JUR-01 ne bloque pas P0 ni la clôture documentaire de PT-13, mais reste obligatoire avant ARB-01 ; PT-07 reste requis avant Lot 0, sans bloquer la clôture documentaire de PT-13.
 - Aucune action n'est réputée exécutée ; GO P0 non autorisé ; aucun statut D/R/ARB/PT/QPF/HAR/VEF modifié.
+
+
+## Réconciliation ARB-03 / INC-06 après décision PO du 27/11 — 30/11/2026
+
+- Livrable : [addendum d'obsolescence des références ARB-03 / INC-06 dans les livrables v1.3.2](ADDENDUM_OBSOLESCENCE_ARB03_INC06_PLAN_REGISTRE_V1_3_2_20261130.md).
+- La décision PO option B du 27/11 arbitre D6/D37/D44 et clôt INC-06 **côté périmètre** ; ARB-03 ne doit plus être compté comme arbitrage à prendre. Tiers payant CNAM/mutuelles exclu de la v1 ; aucune convention privée active par défaut ; activation CNAM future conditionnée à preuve officielle et validation PO distincte.
+- Reliquat repéré : A-PRO-12 reste « Ouverte » dans le registre v1.3.2 malgré l'arbitrage du périmètre. À réconcilier dans une future version contrôlée du registre ; ne pas modifier rétroactivement v1.3.2.
+- R23–R33, confirmations officielles et modalités de conventions/remboursement restent ouverts ; aucune clôture réglementaire ni activation CNAM.
