@@ -760,7 +760,7 @@ le propriétaire.
 | RECO-07 | Reformuler l'immuabilité du Super Admin en mode B en termes de détection (intégrité signée, journal) | INC-14, S-03 | ARB-05 |
 | RECO-08 | Compléter le registre : responsable, critère de clôture, statut et preuve pour chaque point et prototype | ED-16, ED-17 | — |
 | RECO-09 | Aligner les prérequis du dossier §16.2 sur la colonne « Bloque » du registre | ED-02 | — |
-| RECO-10 | Trancher INC-01, INC-06 (ARB-03) et l'ordre de validation des extensions (ARB-14) avant le Lot 1 | Éviter des migrations sur N bases | RC-09 |
+| RECO-10 | Trancher INC-01 et l'ordre de validation des extensions (ARB-14) avant le Lot 1 ; INC-06 / ARB-03 supersédé par option B | Éviter des migrations sur N bases | RC-09 |
 | RECO-11 | Conduire P0 sur des prototypes jetables, isolés du dépôt applicatif, avec données fictives | Éviter qu'un prototype devienne du code de production sans revue | C-01, C-05 |
 | RECO-12 | Archiver chaque preuve P0 (rapport, mesures, journaux, empreintes, version des outils) | Traçabilité des décisions | C-07 |
 | RECO-13 | Corriger les écarts mineurs ED-03, ED-05, ED-08 à ED-11, ED-13 à ED-15, ED-18 lors de la prochaine version documentaire | Qualité documentaire | — |
@@ -801,7 +801,7 @@ référence (A-TEC-19). L'**exécution** d'un prototype n'en fait pas partie : e
 Autorisation de P0 (C-01) ; scénario de séquencement (C-02) ; désignation des rôles de P0 (A-PRO-20) ; liste des moteurs
 candidats (C-03) ; inscription de PT-13 (A-PRO-22) ; acceptation ou refus des compléments PT-14 à PT-17 (A-PRO-17) ; ARB-08
 (pour PT-07, la mesure du critère local de PT-13 et le Lot 0 ; ni la clôture de PT-13 ni ARB-01) ; interprétation du responsive (A-PRO-23) ;
-ARB-01 (après le rapport PT-13 **et** l'avis R10) ; ARB-03 à ARB-07 et ARB-09 à ARB-14 (avant les lots concernés) ; validation de la proposition INC-27 ; 70
+ARB-01 (après le rapport PT-13 **et** l'avis R10) ; ARB-04 à ARB-07 et ARB-09 à ARB-14 (avant les lots concernés ; ARB-03 supersédé) ; validation de la proposition INC-27 ; 70
 décisions non arbitrées, par lot ; validation séquentielle des extensions.
 
 ### 14.5 Ce qui nécessite une validation juridique
@@ -827,7 +827,7 @@ d'ARB-01 avant le rapport PT-13 et l'avis R10.
 | Catégorie | Éléments | Nombre |
 |---|---|---|
 | Arbitrages à instruire | ARB-01 et ARB-04 à ARB-14 ; ARB-03 supersédé | Statuts selon matrice PO courante |
-| Décisions non arbitrées | 63 proposées, 5 à réexaminer, 2 caduques à confirmer comme telles | 70 |
+| Décisions à examiner par lot | 61 proposées, 3 à réexaminer, 2 caduques exclues | 64 actives (61 + 3) |
 | Contradictions non résolues | 19 PROPOSÉE, 6 OUVERTE (dont 5 bloquantes au total, INC-27 et INC-39 inclus) | 25 |
 | Points réglementaires | R1 à R55 | 55 |
 | Points documentaires | PD-01 à PD-08 (PD-03 partiellement traité) | 8 |
@@ -1056,7 +1056,7 @@ Aucune de ces décisions n'est acquise. Chacune exige une décision écrite et d
 | A-SEC-03 | Évaluer le risque lié à l'identifiant public du Super Admin et proposer des mesures (S-04) | P2 | Aucun |
 | A-SEC-04 | Établir la liste blanche des champs et agrégats transmissibles à un LLM, avec le seuil de petits effectifs (S-05) | P2 | Aucun |
 
-S'y ajoutent : les 70 décisions non arbitrées (A-PRO-18), la validation séquentielle des extensions EXT03 v1.1, EXT04, EXT05 (A-PRO-03), les dépendances incertaines DI-01 à DI-09 et l'acceptation éventuelle des risques maintenus ouverts en cas de refus des compléments PT-14 à PT-17. **D3 et D72 à D86 sont [DÉCIDÉ] et ne figurent pas dans cette liste ; D3 n'est pas réouverte.**
+S'y ajoutent : les 64 décisions actives à examiner par lot (A-PRO-18), la validation séquentielle des extensions EXT03 v1.1, EXT04, EXT05 (A-PRO-03), les dépendances incertaines DI-01 à DI-09 et l'acceptation éventuelle des risques maintenus ouverts en cas de refus des compléments PT-14 à PT-17. **D3 et D72 à D86 sont [DÉCIDÉ] et ne figurent pas dans cette liste ; D3 n'est pas réouverte.**
 
 ---
 
@@ -1064,7 +1064,7 @@ S'y ajoutent : les 70 décisions non arbitrées (A-PRO-18), la validation séque
 
 | Nature | Points | Actions |
 |---|---|---|
-| Décision du propriétaire | Autorisation de P0, scénario, rôles, moteurs candidats, compléments PT-14 à PT-17, ARB-01 et ARB-03 à ARB-14, INC-01, INC-27, interprétation du responsive, inscription de PT-13, 70 décisions, validation de l'architecture | §19 |
+| Décision du propriétaire | Autorisation de P0, scénario, rôles, moteurs candidats, compléments PT-14 à PT-17, ARB-01 et ARB-04 à ARB-14 (ARB-03 supersédé), INC-01, INC-27, interprétation du responsive, inscription de PT-13, 64 décisions actives à examiner par lot, validation de l'architecture | §19 |
 | Avis juridique | R1 à R55 (aucun validé), en priorité R10 et R1 (avant ARB-01), R52, R53, R48, R37 (avant Lot 1), R55 (avant Lot 1b) ; notification de violation ; contrats | A-JUR-01 à A-JUR-11 |
 | Preuve technique | PT-01 à PT-13 ; PT-14 à PT-17 s'ils sont acceptés ; gestion des clés (S-01) ; immuabilité en mode local (S-03) ; analyse de menaces (S-06) ; dépendances incertaines DI-02, DI-03, DI-06, DI-08, DI-09 | A-TEC-*, A-SEC-* |
 | Source officielle | Statut de la convention CNAM (R23, INC-35), taux et listes (R31), textes INPDP (R1, R10), référentiels officiels (R43) ; dossier de sources PD-06 | A-JUR-02, A-JUR-04 |
