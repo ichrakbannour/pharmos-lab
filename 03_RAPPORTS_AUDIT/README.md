@@ -224,3 +224,8 @@ Les dossiers R50 et R52–R55 ont été complétés après vérification des for
 ### Contrôle transversal des permissions EXT02 / EXT05 / EXT06 (30/11/2026)
 
 - [Contrôle transversal des permissions](CONTROLE_TRANSVERSAL_PERMISSIONS_EXT02_EXT05_EXT06_20261130.md) — cohérence du moteur de droits, overrides, délégations, D72–D75/D77 et permissions proposées. Réserve ciblée : la matrice par rôle d’EXT05 §5.2 peut être lue à tort comme une attribution active ; recommandation de clarification éditoriale, sans changement de droits ni arbitrage PO nouveau.
+
+
+### Réconciliation du dossier maître v1.2.16 — 30/11/2026
+
+- [Réconciliation CONCEPTION v1.2.16 — archive vs dépôt](RECONCILIATION_CONCEPTION_V1_2_16_ARCHIVE_DEPOT_20261130.md) — authentification de la source v1.2.16 et comparaison avec v1.2.1/v1.2.15. La v1.2.16 ne corrige que le titre et le pied de page par rapport à v1.2.15 ; celle-ci contient des harmonisations PO substantielles de novembre absentes de v1.2.1. Écarts et anomalies §18 documentés. Aucune substitution ni promotion automatique ; réconciliation avec la matrice PO v1.3.5 et les décisions postérieures requise.
