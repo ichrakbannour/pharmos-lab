@@ -430,3 +430,51 @@ L'avenant n°6 reste, lui, non lu : sa page article SPOT individualisée indique
 - Aucun délai de paiement n'est encodé dans PHARM'OS ; aucun flux CNAM/mutuelle n'est activé ; option B inchangée ; R23–R33 restent ouverts.
 
 **Contrôle effectué :** lecture visuelle des 3 pages du PDF SPOT n°5. Aucune lettre envoyée, aucun contact externe, aucun accès adhérent tenté, aucune action technique ou activation produit.
+
+
+
+## 17. Nouvelle vérification anti-confusion de l'avenant n°6 et du corpus JORT (30/11/2026)
+
+### 17.1 Entrée SPOT n°6 : existence de la publication, contenu non accessible
+
+La page d'archives publique SPOT confirme l'entrée « Avenant N 6-2025 », datée du 03/01/2025 :
+- Archive SPOT : https://spot.tn/index.php?cat=14&mayor=articles&page=4
+- Résultat de liste complémentaire : https://spot.tn/?mayor=articles&page=3&type=art
+- Page article individualisée précédemment repérée : https://spot.tn/index.php?id=1207&mayor=articles
+
+La recherche publique ne livre pas le PDF ni le texte de l'avenant. La page individualisée a précédemment indiqué une restriction d'accès adhérent pour visualiser l'article et une invitation à demander les identifiants au secrétariat. La page d'archive est donc une preuve de métadonnées éditoriales (titre/date), pas une preuve de clauses, de signature, d'approbation ou d'entrée en vigueur. Aucun accès adhérent n'a été sollicité ni contourné.
+
+### 17.2 Contrôle négatif des résultats JORT : éviter le faux avenant n°6
+
+Les recherches ciblées dans les résultats JORT 2025 ont fait remonter un arrêté du 23 janvier 2025 approuvant un « avenant n°6 » à une convention sectorielle, mais le texte indique explicitement qu'il concerne les **médecins libéraux** et le Syndicat tunisien des médecins libéraux, non les pharmaciens. Il ne doit pas être rattaché à la convention CNAM–SPOT :
+- JORT n°9 du 24/01/2025, PDF : https://lake.jort.tn/journal-officiel/fr/2025/009.pdf
+- Résultat documentaire : https://www.juridoc.tn/document/loi-n--2004-71-du-2-aout-2004-portant-institution-d-un-regime-d-assurance-maladie/3266
+
+Autre risque de confusion : le JORT n°46 du 17/04/2025 contient un avenant n°17 à la **convention collective sectorielle des pharmacies d'officines** (relations employeurs/salariés), et non un avenant à la convention CNAM–SPOT de tiers payant. Ce document est hors objet du présent dossier :
+- JORT n°46/2025 : https://lake.jort.tn/journal-officiel/fr/2025/046.pdf
+- Index JORT : https://www.jort.tn/view/journal-officiel/fr/2025/046/
+
+### 17.3 État des preuves consolidé
+
+| Pièce | Source actuellement contrôlée | État probatoire |
+|---|---|---|
+| Convention CNAM–SPOT 2019 | JORT n°34/2019, arrêté d'approbation et convention | Publication officielle contrôlée ; PDF français signalé comme traduction informative |
+| Avenants n°1 à n°4 | Références d'approbation repérées, n°4 arrêté du 12/09/2023 / JORT n°107 | Références administratives identifiées ; conserver le contrôle pièce par pièce |
+| Avenant n°5 | PDF SPOT trois pages, lu visuellement | Texte et signatures/cachets apparents contrôlés ; approbation JORT propre non établie |
+| Avenant n°6 | Entrée SPOT du 03/01/2025 seulement | Texte intégral, annexes, signatures et approbation non contrôlés |
+| Avenant n°7 | PDF SPOT deux pages, lu visuellement | Articles 1–3 et signatures/cachets apparents contrôlés ; approbation administrative/JORT non établie |
+| Affiches suspension FR/AR du 02/11/2026 | Titres indexés SPOT | Fichiers et portée non contrôlés |
+| Manuel tiers payant/AP du 02/11/2026 | Titre indexé SPOT | Texte, version et approbation non contrôlés |
+
+La référence JORT officielle de l'avenant n°4 est l'arrêté du 12/09/2023 publié au JORT n°107 du 19/09/2023 : https://www.lois.tn/doc/62524. Cette référence ne permet pas de déduire le statut administratif des avenants n°5, n°6 ou n°7.
+
+### 17.4 Conséquence de gouvernance
+
+1. Ne pas traiter le résultat JORT « avenant n°6 » médecins comme une pièce pharmaciens.
+2. Ne pas traiter l'avenant n°17 de la convention collective des pharmacies comme un avenant CNAM.
+3. Ne pas supposer que la publication SPOT n°6 équivaut à une approbation JORT.
+4. Le délai contractuel courant applicable après 2024 reste non établi tant que l'avenant n°6 authentifié, ses éventuelles annexes/approbations et la consolidation CNAM ne sont pas obtenus.
+5. Le délai de 14 jours mentionné par le SPOT en novembre 2026 est une position publique syndicale ; il ne remplace pas la vérification consolidée des textes applicables et des éventuelles notifications individuelles.
+6. R23–R33 restent ouverts ; Option B inchangée ; aucun flux CNAM/mutuelle activé ou autorisé V1 ; aucun délai encodé ; aucun courrier ni contact externe.
+
+**Contrôle effectué :** recherches ciblées SPOT/JORT et lecture des métadonnées des résultats. Aucun PDF n°6 récupéré, aucune approbation n°6 attribuée aux pharmaciens, aucune conclusion d'absence d'approbation tirée de l'absence de résultat.
