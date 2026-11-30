@@ -4,7 +4,7 @@
 **Dépôt :** `ichrakbannour/pharmos-lab`  
 **Branche de travail :** `audit/remediation-documentaire-20261130`  
 **Base :** branche `main` au moment de la création de cette branche.  
-**Nature :** proposition de patch documentaire — aucun document maître modifié.
+**Nature :** proposition de patch documentaire — une candidate de matrice v1.3.6 est préparée sur cette branche ; aucun document maître de `main` n'est modifié.
 
 ## 1. Objet
 
@@ -83,8 +83,15 @@ La matrice v1.3.5 confirme dans son en-tête : 20 décisions arbitrées, 61 prop
 
 ## 6. État de cette livraison
 
-**Livré :** plan de patch documentaire contrôlé, publié sur une branche dédiée du dépôt canonique.
+**Livré :**
+- plan de patch documentaire contrôlé, publié sur la branche dédiée ;
+- candidate `04_DECISIONS_PO/MATRICE_DECISIONS_D1_D86_v1.3.6.md`, dérivée de la v1.3.5 ;
+- correction ciblée du seul contrôle §9.1 : ARB-03 n'est plus listé parmi les arbitrages ouverts ;
+- historique de version et README `04_DECISIONS_PO/README.md` mis à jour sur la branche ;
+- vérification de relecture de la candidate : compteurs 20/61/3/2 inchangés, D1–D86 inchangés, R23–R33 toujours ouverts.
 
-**Non effectué :** remplacement du registre maître, création d'une nouvelle matrice, modification de `main`, création ou fusion de PR.
+**Non effectué :** aucune modification de `main`, aucun remplacement du registre maître, aucune fusion de PR.
 
-**Prochaine action interne :** retrouver et vérifier le chemin exact du registre maître, puis préparer les versions candidates sans toucher à `main`.
+**Blocage de localisation du registre :** les emplacements usuels testés (`04_DECISIONS_PO/`, `03_RAPPORTS_AUDIT/`, `01_CONCEPTION/`, `06_PROMPTS_GENSPARK/`, `07_SOURCES_ORIGINALES/` avec les noms v1.3.2 attendus) renvoient 404. La recherche de code GitHub n'a pas fourni de résultat exploitable. Le registre maître n'est donc pas encore localisé avec certitude ; aucun fichier n'est créé sous un nom supposé.
+
+**Prochaine action :** poursuivre l'identification du chemin du registre à partir de l'arborescence Git et des références des rapports, puis préparer sa candidate v1.3.3. La matrice candidate reste non fusionnée.
