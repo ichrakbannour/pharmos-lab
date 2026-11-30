@@ -478,3 +478,44 @@ La référence JORT officielle de l'avenant n°4 est l'arrêté du 12/09/2023 pu
 6. R23–R33 restent ouverts ; Option B inchangée ; aucun flux CNAM/mutuelle activé ou autorisé V1 ; aucun délai encodé ; aucun courrier ni contact externe.
 
 **Contrôle effectué :** recherches ciblées SPOT/JORT et lecture des métadonnées des résultats. Aucun PDF n°6 récupéré, aucune approbation n°6 attribuée aux pharmaciens, aucune conclusion d'absence d'approbation tirée de l'absence de résultat.
+
+
+## 18. Recoupement des annonces de suspension du 1er novembre et du différend sur les paiements (30/11/2026)
+
+### 18.1 Suspension du tiers payant annoncée par le SPOT
+
+La page publique SPOT confirme l'existence de trois publications datées du 02/11/2026 : « Affiche suspension CNAM FR », « Affiche suspension CNAM AR » et « Manuel de procédure pour le tiers payant et Ap… ». Les titres et dates sont visibles dans l'archive publique, mais les fichiers joints n'ont pas été récupérés ni lus dans cette passe.
+
+Des sources de presse indépendantes rapportent que le SPOT a annoncé le 30/10/2026 la suspension du tiers payant en pharmacie privée à compter du 01/11/2026. L'agence TAP rapporte cette annonce le 30/10 ; La Presse du même jour indique que le syndicat avait averti la CNAM le 19/10 et qu'il devait communiquer ultérieurement les informations officielles reçues sur le traitement des dossiers assurés.
+
+- SPOT, archive des publications : https://spot.tn/index.php?cat=14&mayor=articles
+- TAP, 30/10/2026 : https://www.tap.info.tn/fr/Portail-Titres-de-l-actualit%C3%A9/20749684-le-syndicat-des
+- La Presse, 30/10/2026 : https://www.lapresse.tn/2026/10/30/pharmacies-privees-suspension-du-tiers-payant-a-partir-du-1er-novembre/
+- Tunisia Numérique, 31/10/2026 : https://www.tunisienumerique.com/syndicat-des-pharmaciens-prives-suspension-du-tiers-payant-pour-les-assures-de-la-cnam-a-partir-du-dimanche-1er-novembre/
+
+Ces éléments corroborent l'annonce professionnelle et sa date d'effet annoncée ; ils ne constituent pas une décision administrative de la CNAM et ne précisent pas, à eux seuls, les droits individuels ou les procédures de remboursement applicables.
+
+### 18.2 Distinction avec la suspension des paiements dus aux pharmacies
+
+Un article de Business News daté du 06/11/2026 rapporte que le ministre des Affaires sociales aurait déclaré, devant la commission parlementaire de la santé réunissant les deux chambres, avoir ordonné la suspension du versement des sommes dues aux pharmacies privées jusqu'à la reprise du tiers payant. Le même article rapporte que le CNOPT a demandé des clarifications, en présentant les propos attribués au ministre comme restant à confirmer.
+
+Gnet rapporte également, le 06/11/2026, la réaction du CNOPT et le caractère conditionnel des déclarations attribuées au ministre. Ces publications sont des comptes rendus de presse : aucun procès-verbal parlementaire, arrêté, décision CNAM, instruction comptable ou notification écrite signée n'a été récupéré dans cette passe.
+
+- Business News, 06/11/2026 : https://businessnews.com.tn/2026/11/06/cnam-pharmaciens-le-spot-denonce-les-promesses-non-tenues-et-rappelle-letat-a-ses-obligations/1427580/
+- Gnet, 06/11/2026 : https://news.gnet.tn/tiers-payant-le-bras-de-fer-entre-pharmaciens-et-cnam-tourne-a-limpasse/
+
+**Deux objets ne doivent donc pas être confondus :**
+1. la suspension du tiers payant annoncée par le SPOT, qui concerne le mode de prise en charge au comptoir ;
+2. la suspension alléguée du versement des créances dues aux pharmacies, rapportée comme une déclaration ministérielle du 05/11, dont l'acte et la portée administrative ne sont pas établis ici.
+
+### 18.3 Conséquences de gouvernance PHARM'OS
+
+- Ne pas coder une suspension générale de droits CNAM des assurés sur la seule base de l'annonce du SPOT.
+- Ne pas assimiler l'arrêt du tiers payant à l'extinction des droits de remboursement des assurés.
+- Ne pas enregistrer comme décision administrative opposable l'ordre de suspension des paiements rapporté par la presse sans obtenir l'acte, la notification ou une confirmation écrite de l'autorité compétente.
+- Ne pas réutiliser automatiquement la procédure exceptionnelle de remboursement de décembre 2025 pour novembre 2026.
+- Les affiches FR/AR, le manuel du 02/11/2026, le communiqué SPOT du 30/10, la correspondance SPOT du 19/10, toute réponse CNAM et toute instruction ministérielle restent à obtenir et à qualifier séparément.
+
+**État probatoire :** annonce SPOT du 30/10 et date de suspension rapportées par plusieurs médias, dont TAP ; publications SPOT FR/AR et manuel confirmés par titres/date seulement ; suspension des paiements rapportée par la presse comme propos ministériel, acte primaire non obtenu. Aucune conclusion juridique sur les effets individuels ou la validité conventionnelle n'est tirée.
+
+**Garde-fous inchangés :** Option B ; R23–R33 ouverts ; aucun flux CNAM/mutuelle activé ou autorisé V1 ; aucun délai de paiement 2025–2026 encodé ; aucun courrier, contact externe ou action technique.
