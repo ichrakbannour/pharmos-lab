@@ -270,7 +270,7 @@ Les dossiers R50 et R52–R55 ont été complétés après vérification des for
 
 - **[Addendum — compteur obsolète de l'action A-PRO-18](ADDENDUM_COMPTEUR_APRO18_DECISIONS_NON_ARBITREES_20261130.md)** — 30/11/2026 ; le registre v1.3.2 annonce encore 70 décisions non arbitrées, alors que la matrice v1.3.5 compte 20 arbitrées, 61 proposées, 3 à réexaminer et 2 caduques ; 64 décisions actives à examiner par lot, sans blocage global de P0.
 
-- **[Vérification d'intégrité des liens — index et tableau de pilotage](VERIFICATION_INTEGRITE_LIENS_INDEX_PILOTAGE_20261130.md)** — 30/11/2026 ; 129 liens README + 31 liens tableau vérifiés (160, 0 cassé) ; 124/124 rapports Markdown du dossier indexés (125 fichiers avec le README) ; chemins URL-encodés inclus.
+- **[Vérification d'intégrité des liens — index et tableau de pilotage](VERIFICATION_INTEGRITE_LIENS_INDEX_PILOTAGE_20261130.md)** — 30/11/2026 ; baseline initiale 160 liens contrôlés ; recontrôle branche candidate après lot CNAM : 147 liens locaux du README, 0 cassé, 139 cibles uniques ; 231 fichiers Markdown dans l'arbre Git complet.
 
 - **[Cartographie des actions PO A-PRO-01 à A-PRO-24 — état courant](CARTOGRAPHIE_ACTIONS_PO_APRO01_APRO24_ETAT_COURANT_20261130.md)** — 30/11/2026 ; 23 actions actives cartographiées après retrait d'A-PRO-19 ; sépare les 4 conditions bloquantes d'ouverture P0, les dépendances par prototype/lot, les couvertures partielles et les reliquats A-PRO-12/A-PRO-18.
 
