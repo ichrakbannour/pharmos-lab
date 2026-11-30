@@ -204,3 +204,6 @@ Le [contrôle des renvois conception / EXT02–EXT06](CONTROLE_RENVOIS_CONCEPTIO
 - **DOC-XR-05 : réalisé.** EXT05 §5.2 est balisé comme matrice indicative non arbitrée/non activée ; les coches n'attribuent aucun droit. La numérotation §5.2 est préservée pour maintenir les renvois internes.
 
 Ces opérations sont éditoriales uniquement. Aucun rôle, permission, convention, statut D/R/PD/ARB/PT/HAR/QPF/VEF, test, schéma ou autorisation technique n'a été créé ou modifié.
+
+
+**Contrôle des liens internes :** huit fichiers affectés par les corrections DOC-XR ont été vérifiés ; aucun lien interne cassé confirmé dans ce périmètre. Ce contrôle ciblé ne constitue pas un audit de tous les liens du dépôt.
