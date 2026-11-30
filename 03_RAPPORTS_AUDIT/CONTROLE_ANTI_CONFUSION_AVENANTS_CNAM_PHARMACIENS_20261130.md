@@ -46,7 +46,7 @@ Les références d'approbation des avenants 1 à 4 à la convention CNAM–SPOT 
 
 Leur présence dans cette liste est un repérage de références, non une vérification intégrale des textes arabes, annexes, dates d'effet et clauses de durée. Les avenants n°5 et n°6 ne sont pas établis par les pièces actuellement contrôlées ; cette lacune de collecte ne constitue pas une preuve d'inexistence.
 
-Le document SPOT n°7 indique à son article 3 une prorogation d'un an à compter du 15/01/2026. La date d'échéance exacte, l'articulation avec les avenants 5 et 6, les formalités d'approbation/publication éventuellement requises et la situation individuelle des officines doivent être confirmées par écrit auprès de la CNAM et du SPOT.
+Le titre et le lien PDF SPOT du n°7 sont repérés, mais le contenu du PDF n'a pas été extrait dans cette passe. La clause de prorogation, sa durée, la date d'échéance, l'articulation avec les avenants 5 et 6, les formalités d'approbation/publication éventuellement requises et la situation individuelle des officines restent donc à vérifier sur l'original intégral puis auprès de la CNAM et du SPOT.
 
 ## 4. Demande de pièces ciblée — CNAM / SPOT / ministère
 
@@ -102,10 +102,10 @@ Les deux titres sont propres à la chaîne CNAM–pharmaciens dans le contexte d
 
 ### Rectification du tableau de chaîne documentaire
 
-La chaîne CNAM–SPOT 2019 comporte désormais des références documentaires repérées pour les avenants n°1 à n°7 :
+La chaîne CNAM–SPOT 2019 comporte désormais des références de publication repérées pour les avenants n°1 à n°7, sans que cela établisse leur validité juridique respective :
 - n°1 (2020), n°2 (référence documentaire signalée, arrêté/JORT à vérifier), n°3 (2022), n°4 (2023) ;
 - n°5-2024 (entrée SPOT du 28/12/2023) et n°6-2025 (entrée SPOT du 03/01/2025) ;
-- n°7 (document SPOT daté/signé du 15/01/2026).
+- n°7 (entrée SPOT datée du 16/01/2026, intitulée « Avenant N 7-15-01-2026 » ; PDF direct repéré mais non extrait, signatures non vérifiées).
 
 Cette liste est une chaîne de repérage et non une consolidation juridique. Les pièces intégrales, les annexes, les approbations, les dates d'effet, les clauses de durée et l'articulation entre avenants doivent être contrôlées avant toute conclusion sur la continuité conventionnelle. Les points R23–R33 restent ouverts et l'option B reste inchangée.
 
@@ -187,3 +187,29 @@ Références de recherche :
 - Aucune conclusion juridique sur la continuité conventionnelle ne peut être tirée de ces seuls éléments.
 
 **Gouvernance PHARM'OS inchangée :** option B ; aucun tiers payant CNAM/mutuelles activé ou autorisé V1 ; R23–R33 restent ouverts. Cette recherche n'autorise aucun développement, test, migration, activation ni GO.
+
+
+## 10. Vérification complémentaire des pages SPOT n°5 et n°6 — métadonnées confirmées, fichiers toujours non extraits
+
+Une nouvelle recherche indexée sur les pages SPOT confirme précisément les entrées suivantes :
+
+| Pièce | Page indexée | Métadonnées vérifiées | Limite |
+|---|---|---|---|
+| Avenant n°5-2024 | https://spot.tn/index.php?cat=14&mayor=articles&page=6 et https://spot.tn/?mayor=articles&page=5&type=art | Titre « Avenant N 5-2024 », date affichée 28/12/2023 ; entrée distincte « communique CNAM -28-12-2023 -Avenant N 5 » le même jour | Les pages ne livrent pas dans les résultats indexés l'URL du fichier joint ; texte, signatures, annexes et acte d'approbation non contrôlés |
+| Avenant n°6-2025 | https://spot.tn/index.php?cat=14&mayor=articles&page=4 et https://spot.tn/?mayor=articles&page=3&type=art | Titre « Avenant N 6-2025 », date affichée 03/01/2025 | L'URL du fichier joint n'est pas exposée par les résultats indexés ; texte, signatures, annexes et acte d'approbation non contrôlés |
+
+La recherche directe des intitulés avec le domaine spot.tn n'a pas fait ressortir d'URL de PDF exploitable pour les n°5 et n°6. L'ouverture des pages SPOT par le navigateur de recherche a échoué (cache miss) ; il serait incorrect d'en déduire que les pièces n'existent pas ou d'inventer leurs URL.
+
+La page SPOT principale indexée confirme toujours, au 30/11/2026, les titres « Affiche suspension CNAM FR », « Affiche suspension CNAM AR » et « Manuel de procédure pour le tiers payant et Ap », tous datés du 02/11/2026. Les recherches ciblées n'ont pas exposé leurs URL de fichiers joints. Le manuel et les affiches restent donc des publications identifiées par titre/date, non des documents dont le contenu a été lu. Les articles TAP du 30/10/2026 et Mosaïque FM du 06/11/2026 restent des comptes rendus de positions/annonces ; ils ne remplacent pas une décision CNAM authentifiée.
+
+### Rectification probatoire impérative sur l'avenant n°7
+
+Les formulations antérieures de ce rapport qui pouvaient laisser entendre que l'avenant n°7 était « signé » ou que sa clause de prorogation d'un an avait été lue sont rectifiées par le présent addendum. Dans cette passe, seul le titre SPOT, sa date de publication affichée et le lien PDF direct ont été repérés. Le PDF n'a pas été extrait : aucune signature, clause, durée, date d'effet ou approbation n'est donc tenue pour vérifiée.
+
+### Résultat de la passe
+
+- Avenants n°5 et n°6 : entrées SPOT et dates confirmées ; fichiers intégraux et approbations non contrôlés.
+- Avenant n°7 : lien PDF direct repéré ; contenu et signatures non contrôlés.
+- Affiches FR/AR et manuel du 02/11/2026 : titres/dates confirmés ; fichiers et contenu non contrôlés.
+- Aucun acte CNAM authentifié relatif à la suspension ou au gel des paiements obtenu.
+- R23–R33 restent ouverts ; option B inchangée ; aucun flux CNAM/mutuelle activé ou autorisé V1.
