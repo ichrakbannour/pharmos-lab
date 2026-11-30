@@ -124,12 +124,12 @@ Ajouter aux pièces à obtenir et vérifier :
 Aucun hébergeur, prestataire ou pays n’est déclaré autorisé ou interdit sur la seule base de ce rapport. Aucun choix d’architecture ni aucune modification des statuts PO n’est effectué.
 
 
-## 8. Document ciblé « Obligations légales des pharmaciens » attribué à l’INPDP
+## 8. Fiche métier « Obligations légales des pharmaciens » — source CNIL et diffusion professionnelle locale
 
 Une copie PDF de huit pages intitulée **« Protection des données personnelles — obligations légales des pharmaciens »** a été retrouvée sur le site du Conseil régional de l’Ordre des médecins du Centre :  
 https://www.ordremedecins-centre.org.tn/fileadmin/contenu/Communiques_divers/INPDP/INPDP_guide_pharmaciens.pdf
 
-Le document se présente comme une fiche/standard relatif à la gestion informatisée de la pharmacie et à l’analyse statistique de ses ventes. Il cite expressément la loi organique n° 2004-63 et la délibération INPDP n° 4 du 5 septembre 2018. La copie consultée ne provient pas du domaine INPDP ; son origine éditoriale exacte, sa date et son statut de diffusion officielle doivent être confirmés auprès de l’INPDP ou du CNOPT. Elle est donc traitée comme une source professionnelle attribuée à l’INPDP, non comme un acte normatif autonome.
+Le PDF indique explicitement comme source un document de la CNIL française (« Protection des données personnelles — obligations légales des pharmaciens », référence CNIL NS52). La copie consultée est hébergée sur le site du Conseil régional de l’Ordre des médecins du Centre et cite, dans ses références tunisiennes, la loi organique n° 2004-63 et la délibération INPDP n° 4 du 5 septembre 2018. Elle doit donc être qualifiée de fiche métier issue d'une source CNIL et diffusée localement avec références tunisiennes, et non de publication originale de l'INPDP. Son adaptation éventuelle au droit tunisien, sa date et son statut de diffusion restent à confirmer auprès de l'INPDP/CNOPT. Elle n'est ni un acte normatif ni une décision d'autorisation.
 
 ### 8.1 Périmètre métier décrit
 
@@ -157,7 +157,7 @@ Elle demande d’informer les patients de l’identité du responsable, des fina
 
 La fiche mentionne l’authentification forte du pharmacien, le verrouillage automatique, le chiffrement des données sensibles et l’usage d’un mot de passe pour le personnel de la pharmacie.
 
-**Limites :** la copie disponible ne suffit pas à démontrer qu’il s’agit de la version actuellement applicable, ni que ses modalités correspondent à chaque configuration SaaS/On-Prem. Les destinataires et transmissions qu’elle énumère ne constituent pas une autorisation générale de transfert ou de communication. La durée qu’elle évoque doit être lue avec la décision n° 4/2018, la loi organique et toute décision INPDP postérieure.
+**Limites :** la fiche cite explicitement la CNIL NS52 comme source ; elle ne suffit pas à démontrer qu'il s'agit d'une adaptation validée officiellement par l'INPDP, ni qu'elle constitue la version actuellement applicable ou que ses modalités correspondent à chaque configuration SaaS/On-Prem. Les destinataires et transmissions qu’elle énumère ne constituent pas une autorisation générale de transfert ou de communication. La durée qu’elle évoque doit être lue avec la décision n° 4/2018, la loi organique et toute décision INPDP postérieure.
 
 ### 8.4 Rapprochement PHARM’OS à conduire (sans activation)
 
@@ -298,3 +298,12 @@ Le contrôle confirme notamment les dispositions des articles 13–16 :
 **Limite :** cette compilation officielle supplémentaire confirme la reproduction et la diffusion institutionnelle du texte, mais n'établit pas à elle seule si le cahier des charges conjoint a été publié séparément, révisé, ou si des hébergeurs ont effectivement reçu un agrément. La recherche de ces actes spécifiques reste ouverte.
 
 Source complémentaire : https://www.mehat.gov.tn/wp-content/uploads/2024/02/Receuil2019ProtectionDonneesPersonnelles.pdf.
+
+
+## 13. Rectification de provenance de la fiche « obligations légales des pharmaciens »
+
+La lecture directe du PDF de huit pages (https://www.ordremedecins-centre.org.tn/fileadmin/contenu/Communiques_divers/INPDP/INPDP_guide_pharmaciens.pdf) a permis de relever sa ligne de source : **le document renvoie explicitement à la publication CNIL NS52** (« Protection des données personnelles — obligations légales des pharmaciens »). Il cite ensuite la loi tunisienne n°2004-63 et la délibération INPDP n°4/2018 comme références locales.
+
+La désignation antérieure « fiche attribuée à l'INPDP » était donc trop affirmative et est corrigée. La qualification retenue est désormais : **fiche métier de source CNIL, hébergée par un Ordre régional tunisien, comportant des références au droit tunisien ; adaptation et statut local à confirmer**. Elle ne constitue pas un acte officiel INPDP ni une preuve d'autorisation.
+
+La fiche décrit les finalités et données métier d'une pharmacie, les destinataires, l'information des patients et des mesures de sécurité. Elle ne suffit pas à établir les règles d'hébergement distant. Pour l'hébergement, la base documentaire utilisée demeure la décision INPDP n°4/2018 (art.16) ; le guide INPDP de recherche en santé est cité uniquement pour les précisions de son propre contexte.
