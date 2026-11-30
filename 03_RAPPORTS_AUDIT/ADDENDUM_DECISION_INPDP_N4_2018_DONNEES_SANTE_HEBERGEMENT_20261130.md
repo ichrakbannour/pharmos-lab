@@ -307,3 +307,34 @@ La lecture directe du PDF de huit pages (https://www.ordremedecins-centre.org.tn
 La désignation antérieure « fiche attribuée à l'INPDP » était donc trop affirmative et est corrigée. La qualification retenue est désormais : **fiche métier de source CNIL, hébergée par un Ordre régional tunisien, comportant des références au droit tunisien ; adaptation et statut local à confirmer**. Elle ne constitue pas un acte officiel INPDP ni une preuve d'autorisation.
 
 La fiche décrit les finalités et données métier d'une pharmacie, les destinataires, l'information des patients et des mesures de sécurité. Elle ne suffit pas à établir les règles d'hébergement distant. Pour l'hébergement, la base documentaire utilisée demeure la décision INPDP n°4/2018 (art.16) ; le guide INPDP de recherche en santé est cité uniquement pour les précisions de son propre contexte.
+
+
+## 14. Mise à jour de l'autorité compétente : ANSI remplacée par l'ANCS — 30/11/2026
+
+Une vérification complémentaire du JORT n°26 du 11 mars 2023 a identifié le décret-loi n°2023-17 du 11 mars 2023 relatif à la cybersécurité, reproduit en français sur le site officiel de l'Agence nationale de la cybersécurité (ANCS) : https://www.ancs.tn/sites/default/files/D%C3%A9cret-loi2023_17-fr.pdf.
+
+Ses dispositions finales sont déterminantes pour lire la décision INPDP n°4/2018 à la date actuelle :
+- **Article 27 :** l'Agence nationale de la cybersécurité créée par l'article 4 se substitue à l'Agence nationale de la sécurité informatique (ANSI) créée par la loi n°2004-5 ; ses biens, droits et obligations lui sont transférés.
+- **Article 29 :** l'expression « Agence nationale de la sécurité informatique » est remplacée, partout où elle figure dans les textes législatifs et réglementaires, par « Agence nationale de la cybersécurité ».
+- **Article 30 :** entrée en vigueur six mois après la publication au JORT du 11 mars 2023, soit le 11 septembre 2023.
+
+**Conséquence de lecture :** lorsque l'article 14 de la décision INPDP n°4/2018 désigne l'ANSI comme signataire du cahier des charges conjoint avec l'INPDP et l'INEAS, cette référence institutionnelle doit être lue en tenant compte de sa substitution légale par l'ANCS depuis le 11 septembre 2023. Le groupe institutionnel à vérifier aujourd'hui est donc **INPDP + ANCS (successeur légal de l'ANSI) + INEAS**, sous réserve de toute réorganisation ou texte ultérieur.
+
+### Distinction impérative entre deux dispositifs
+Le décret-loi n°2023-17 prévoit aussi des labels **N-Cloud** et **G-Cloud** attribués par l'ANCS aux fournisseurs d'hébergement/cloud, après avis des ministres concernés (art.12), avec publication par l'ANCS d'une liste des fournisseurs labellisés (art.8).
+
+Ces labels de cybersécurité/cloud ne doivent pas être confondus avec :
+1. la qualification/accréditation spécifique d'un hébergeur de données de santé prévue à l'article 16 de la décision INPDP n°4/2018 ;
+2. le cahier des charges conjoint de protection des données de santé prévu à l'article 14 de cette décision ;
+3. l'approbation INPDP du contrat d'hébergement prévue à l'article 16.
+
+Un fournisseur portant un label N-Cloud ou G-Cloud ne doit donc pas être déclaré automatiquement agréé pour héberger des données personnelles de santé. La réciproque ne doit pas non plus être supposée. Les critères, procédures et éventuels cumuls d'exigences restent à confirmer par les autorités.
+
+### Actions de vérification mises à jour
+- obtenir auprès de l'INPDP et de l'ANCS la référence et la version du cahier des charges conjoint prévu à l'article 14 de la décision n°4/2018 ;
+- demander si une décision conjointe INPDP/ANCS/INEAS a été publiée ou révisée depuis septembre 2023 ;
+- obtenir la liste actuelle des hébergeurs qualifiés/agréés spécifiquement pour les données de santé ;
+- obtenir séparément la liste des fournisseurs N-Cloud/G-Cloud et vérifier si un hébergeur de santé y figure, sans assimiler les deux statuts ;
+- clarifier l'articulation des audits et autorisations de l'article 13–14 avec les audits/labels du décret-loi n°2023-17.
+
+**État :** recherches documentaires uniquement. Aucun organisme contacté, aucune demande envoyée, aucun prestataire qualifié, labellisé ou agréé au nom de PHARM’OS.
